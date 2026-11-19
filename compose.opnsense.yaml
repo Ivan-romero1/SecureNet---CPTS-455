@@ -1,0 +1,12 @@
+name: securenet-opnsense-evaluation
+
+# Isolated appliance evaluation only. This image's QEMU/TAP/user-mode WAN and
+# eth0-to-GUI port forward do not make it the router for compose.yaml networks.
+services:
+  opnsense:
+    image: ${OPNSENSE_IMAGE:?Set OPNSENSE_IMAGE to a reviewed published tag}
+    platform: linux/amd64
+    cap_add: [NET_ADMIN]
+    ports:
+      - "127.0.0.1:10443:443"
+    stop_grace_period: 3m

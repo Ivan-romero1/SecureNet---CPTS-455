@@ -1,0 +1,6 @@
+https://web.lab {
+	tls internal
+	root * /srv
+	file_server
+	encode zstd gzip
+}
