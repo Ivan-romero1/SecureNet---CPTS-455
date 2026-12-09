@@ -1,0 +1,124 @@
+Independent read-only verification of recreated lab
+Scope: Docker inspections and temporary --rm read-only host-netns probes only.
+No traffic probes, policy edits, route edits, or existing-network edits performed.
+Unrelated network identifiers/rules omitted below.
+
+NETWORK OPTIONS
+Command:
+docker network inspect securenet-lab_it securenet-lab_server securenet-lab_management securenet-lab_guest --format '{{.Name}} id={{.Id}} internal={{.Internal}} ipv6={{.EnableIPv6}} options={{json .Options}}'
+Observed bridge mapping:
+it         br-36cbe2113b8f
+server     br-3c901c3ed9cc
+management br-a172a12b9e02
+guest      br-cfadc8c67d72
+All four: internal=false ipv6=false
+All four exact options:
+{"com.docker.network.bridge.enable_ip_masquerade":"false","com.docker.network.bridge.inhibit_ipv4":"true","com.docker.network.enable_ipv4":"true"}
+
+HOST IPv4 ADDRESSES, ISOLATION, NAT
+Command:
+docker run --rm --network none --pid host --privileged --read-only --entrypoint nsenter securenet-lab-router -t 1 -n sh -c 'for b in br-36cbe2113b8f br-3c901c3ed9cc br-a172a12b9e02 br-cfadc8c67d72; do echo "BRIDGE $b IPv4:"; ip -4 addr show dev "$b"; done; echo "LAB FILTER RULES:"; iptables-save -t filter | grep -E "br-(36cbe2113b8f|3c901c3ed9cc|a172a12b9e02|cfadc8c67d72)"; echo "LAB NAT RULES (expected none):"; iptables-save -t nat | grep -E "10\.10\.(10|20|30|40)\.|br-(36cbe2113b8f|3c901c3ed9cc|a172a12b9e02|cfadc8c67d72)"; echo "END"'
+IPv4 output:
+BRIDGE br-36cbe2113b8f IPv4:
+BRIDGE br-3c901c3ed9cc IPv4:
+BRIDGE br-a172a12b9e02 IPv4:
+BRIDGE br-cfadc8c67d72 IPv4:
+PASS: no IPv4 addresses on any lab host bridge.
+
+Selected exact filter output:
+-A DOCKER-ISOLATION-STAGE-1 -i br-3c901c3ed9cc ! -o br-3c901c3ed9cc -j DOCKER-ISOLATION-STAGE-2
+-A DOCKER-ISOLATION-STAGE-1 -i br-36cbe2113b8f ! -o br-36cbe2113b8f -j DOCKER-ISOLATION-STAGE-2
+-A DOCKER-ISOLATION-STAGE-1 -i br-a172a12b9e02 ! -o br-a172a12b9e02 -j DOCKER-ISOLATION-STAGE-2
+-A DOCKER-ISOLATION-STAGE-1 -i br-cfadc8c67d72 ! -o br-cfadc8c67d72 -j DOCKER-ISOLATION-STAGE-2
+-A DOCKER-ISOLATION-STAGE-2 -o br-cfadc8c67d72 -j DROP
+-A DOCKER-ISOLATION-STAGE-2 -o br-a172a12b9e02 -j DROP
+-A DOCKER-ISOLATION-STAGE-2 -o br-36cbe2113b8f -j DROP
+-A DOCKER-ISOLATION-STAGE-2 -o br-3c901c3ed9cc -j DROP
+PASS: inter-bridge isolation rules retained.
+
+Exact matching NAT output (IMPORTANT qualification):
+-A POSTROUTING -o br-cfadc8c67d72 -m addrtype --src-type LOCAL -j MASQUERADE
+-A POSTROUTING -o br-a172a12b9e02 -m addrtype --src-type LOCAL -j MASQUERADE
+-A POSTROUTING -o br-36cbe2113b8f -m addrtype --src-type LOCAL -j MASQUERADE
+-A POSTROUTING -o br-3c901c3ed9cc -m addrtype --src-type LOCAL -j MASQUERADE
+PASS: no subnet-source lab outbound MASQUERADE rules found.
+NOT TRUE: literal absence of all lab-related MASQUERADE.
+Docker retains host-local-source masquerading toward lab bridges.
+These rules do not match ordinary lab endpoint source IPs as host-local.
+
+HOST CHAIN ORDER
+Command:
+docker run --rm --network none --pid host --privileged --read-only --entrypoint nsenter securenet-lab-router -t 1 -n sh -c 'iptables -S FORWARD; iptables -S DOCKER-FORWARD; iptables -S DOCKER-USER'
+Selected exact output:
+-P FORWARD ACCEPT
+-A FORWARD -j DOCKER-USER
+-A FORWARD -j DOCKER-FORWARD
+-A DOCKER-FORWARD -j DOCKER-CT
+-A DOCKER-FORWARD -j DOCKER-ISOLATION-STAGE-1
+-A DOCKER-FORWARD -j DOCKER-BRIDGE
+-A DOCKER-FORWARD -i br-3c901c3ed9cc -j ACCEPT
+-A DOCKER-FORWARD -i br-36cbe2113b8f -j ACCEPT
+-A DOCKER-FORWARD -i br-a172a12b9e02 -j ACCEPT
+-A DOCKER-FORWARD -i br-cfadc8c67d72 -j ACCEPT
+DOCKER-USER inspection showed no lab-bridge-specific bypass ACCEPT.
+Its existing host eth0/eth1 ACCEPT and services1 rules remain outside lab scope.
+
+CONTAINER ROUTES
+Command:
+for c in router web iperf it-client management-client guest-client; do echo "CONTAINER $c"; docker exec "securenet-lab-$c-1" ip -4 route; done
+Exact output:
+CONTAINER router
+10.10.10.0/24 dev eth0 scope link 
+10.10.20.0/24 dev eth2 scope link 
+10.10.30.0/24 dev eth1 scope link 
+10.10.40.0/24 dev eth3 scope link 
+CONTAINER web
+default via 10.10.20.1 dev eth0 
+10.10.20.0/24 dev eth0 proto kernel scope link src 10.10.20.10 
+CONTAINER iperf
+default via 10.10.20.1 dev eth0 
+10.10.20.0/24 dev eth0 proto kernel scope link src 10.10.20.11 
+CONTAINER it-client
+default via 10.10.10.1 dev eth0 
+10.10.10.0/24 dev eth0 proto kernel scope link src 10.10.10.10 
+CONTAINER management-client
+default via 10.10.30.1 dev eth0 
+10.10.30.0/24 dev eth0 proto kernel scope link src 10.10.30.10 
+CONTAINER guest-client
+default via 10.10.40.1 dev eth0 
+10.10.40.0/24 dev eth0 proto kernel scope link src 10.10.40.10 
+PASS: router no default; all endpoints default through router .1.
+
+ROUTER POLICY
+Command:
+docker exec securenet-lab-router-1 iptables -S FORWARD
+Exact output:
+-P FORWARD DROP
+-A FORWARD ! -s 10.10.10.0/24 -i eth0 -j DROP
+-A FORWARD ! -s 10.10.20.0/24 -i eth2 -j DROP
+-A FORWARD ! -s 10.10.30.0/24 -i eth1 -j DROP
+-A FORWARD ! -s 10.10.40.0/24 -i eth3 -j DROP
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A FORWARD -s 10.10.10.0/24 -d 10.10.20.10/32 -i eth0 -p tcp -m tcp --dport 443 -j ACCEPT
+-A FORWARD -s 10.10.10.0/24 -d 10.10.20.10/32 -i eth0 -p udp -m udp --dport 443 -j ACCEPT
+-A FORWARD -s 10.10.10.0/24 -d 10.10.20.11/32 -i eth0 -p tcp -m tcp --dport 5201 -j ACCEPT
+-A FORWARD -s 10.10.10.0/24 -d 10.10.20.11/32 -i eth0 -p udp -m udp --dport 5201 -j ACCEPT
+-A FORWARD -s 10.10.30.0/24 -d 10.10.20.10/32 -i eth1 -p tcp -m tcp --dport 443 -j ACCEPT
+-A FORWARD -s 10.10.30.0/24 -d 10.10.20.10/32 -i eth1 -p udp -m udp --dport 443 -j ACCEPT
+-A FORWARD -s 10.10.30.0/24 -d 10.10.20.11/32 -i eth1 -p tcp -m tcp --dport 5201 -j ACCEPT
+-A FORWARD -s 10.10.30.0/24 -d 10.10.20.11/32 -i eth1 -p udp -m udp --dport 5201 -j ACCEPT
+-A FORWARD -s 10.10.40.0/24 -j DROP
+PASS: default DROP, anti-spoof checks, established/related allowance,
+IT/management service allowances, and guest DROP match pre-fix inspection.
+
+THREAT MODEL / CONCERNS
+The fix preserves configured lab routing and router enforcement.
+It is not equivalent to Docker internal-network containment against hostile
+privileged endpoints. Endpoint NET_ADMIN permits networking changes; NET_RAW
+permits crafted packets. Host administration is outside the security boundary.
+No gateway address and no outbound subnet NAT are not firewall denial rules.
+Host bridge egress ACCEPT rules still exist, so do not claim protection against
+deliberately crafted host-gateway bypass or arbitrary alternate routes solely
+from these invariants. Ordinary configured endpoint flows use the router.
+The primary session owns behavioral traffic testing; this report verifies
+configuration read-only and does not claim independent traffic-test completion.

@@ -1,0 +1,76 @@
+Read-only independent host bridge diagnosis
+Workspace: /Users/warrenchristian/Developer/securenet-2026-12-08/local-snapshot
+Scope: No existing lab networks, router policies, host policies, or sysctls changed.
+Probe containers used --rm, --network none, --read-only, --pid host and
+--privileged solely to enter the Docker VM host network namespace for reads.
+Redaction: unrelated Docker network rules omitted; lab identifiers retained.
+
+Latest command:
+docker run --rm --network none --pid host --privileged --read-only --entrypoint nsenter securenet-lab-router -t 1 -n sh -c 'uname -r; cat /proc/sys/net/bridge/bridge-nf-call-iptables; iptables-save -c | grep -E "DOCKER-ISOLATION-STAGE-1.*(10.10.10|10.10.20|10.10.30|10.10.40)"'
+
+Exact latest command output:
+6.12.54-linuxkit
+1
+[0:0] -A DOCKER-ISOLATION-STAGE-1 ! -s 10.10.40.0/24 -o br-fab9b6fcc024 -j DROP
+[0:0] -A DOCKER-ISOLATION-STAGE-1 ! -d 10.10.40.0/24 -i br-fab9b6fcc024 -j DROP
+[0:0] -A DOCKER-ISOLATION-STAGE-1 ! -s 10.10.30.0/24 -o br-8a8c21eab6c2 -j DROP
+[0:0] -A DOCKER-ISOLATION-STAGE-1 ! -d 10.10.30.0/24 -i br-8a8c21eab6c2 -j DROP
+[0:0] -A DOCKER-ISOLATION-STAGE-1 ! -s 10.10.10.0/24 -o br-e70a810903cc -j DROP
+[50:3000] -A DOCKER-ISOLATION-STAGE-1 ! -d 10.10.10.0/24 -i br-e70a810903cc -j DROP
+[0:0] -A DOCKER-ISOLATION-STAGE-1 ! -s 10.10.20.0/24 -o br-1f7b882b2690 -j DROP
+[0:0] -A DOCKER-ISOLATION-STAGE-1 ! -d 10.10.20.0/24 -i br-1f7b882b2690 -j DROP
+
+Earlier controlled before/after probe, transcribed from tool results:
+Before (iptables-save -c, Docker VM timestamp Wed Dec 9 03:49:39 2026):
+[46:2760] -A DOCKER-ISOLATION-STAGE-1 ! -d 10.10.10.0/24 -i br-e70a810903cc -j DROP
+
+Probe command:
+docker exec securenet-lab-it-client-1 curl --resolve web.lab:443:10.10.20.10 --http1.1 -k --connect-timeout 2 -v https://web.lab/
+Selected probe output (progress-meter lines omitted):
+* Added web.lab:443:10.10.20.10 to DNS cache
+* Hostname web.lab was found in DNS cache
+*   Trying 10.10.20.10:443...
+* Connection timed out after 2008 milliseconds
+* closing connection #0
+curl: (28) Connection timed out after 2008 milliseconds
+Exit code: 28
+
+After command:
+docker run --rm --network none --pid host --privileged --read-only --entrypoint nsenter securenet-lab-router -t 1 -n iptables -nvxL DOCKER-ISOLATION-STAGE-1
+Selected exact output row:
+      48     2880 DROP       all  --  br-e70a810903cc *       0.0.0.0/0           !10.10.10.0/24
+
+Post-probe router command:
+docker exec securenet-lab-router-1 iptables -nvxL FORWARD
+Observed: default DROP policy and every FORWARD rule remained at 0 packets,
+0 bytes, including TCP destination 10.10.20.10 port 443 ACCEPT.
+
+Additional read-only command:
+docker run --rm --network none --pid host --privileged --read-only --entrypoint nsenter securenet-lab-router -t 1 -n sh -c 'uname -r; cat /proc/sys/net/bridge/bridge-nf-call-iptables; ip -d link show type bridge'
+Observed: all four lab bridges already had nf_call_iptables 0,
+nf_call_ip6tables 0, nf_call_arptables 0; namespace-wide IPv4 switch was 1.
+Linux v6.12 br_netfilter_hooks.c line 536:
+if (!brnet->call_iptables && !br_opt_get(br, BROPT_NF_CALL_IPTABLES))
+Therefore per-bridge zero does not override namespace-wide one.
+Source:
+https://github.com/torvalds/linux/blob/v6.12/net/bridge/br_netfilter_hooks.c#L536
+
+Conclusion:
+Bridge netfilter evaluates the off-subnet IP destination before the Ethernet
+frame reaches the router container. The internal IT bridge's host DROP counter
+rose by two packets/120 bytes during the failing HTTPS probe.
+
+Proposed, NOT applied or experimentally validated:
+Recreate project bridges internal:false, inhibit_ipv4:true,
+enable_ip_masquerade:false; retain separate bridges and IPv6 disabled.
+Remove router default routes; endpoints retain defaults via router .1.
+This removes internal off-subnet drops while avoiding host bridge gateway
+addresses and project-created outbound NAT. Existing router default-DROP,
+guest denial and Docker inter-bridge isolation must remain.
+This preserves the intended configured routing path, not a claim that
+non-internal networks equal internal isolation against privileged endpoints.
+Verify successful allowed flows, router counters, denied guest flows reaching
+router, absence of .254 bridge addresses/default routes/NAT, and no host bypass.
+Docker documentation:
+https://docs.docker.com/engine/network/drivers/bridge/
+https://docs.docker.com/engine/network/port-publishing/

@@ -1,0 +1,148 @@
+PAGE 1
+SecureNet: segmentation and protocol evaluation
+Warren Christian · Performance and Monitoring
+Local Docker adaptation of the team's VM proposal
+Evidence-driven measurements; VM completion remains separate
+SecureNet | Docker evaluation | 1/23
+
+
+PAGE 2
+Research questions
+Do authorized clients connect while guests remain isolated?
+Does UDP/443 blocking affect verified HTTP/3 while TCP HTTPS works?
+What performance is measured under each tested policy?
+SecureNet | Docker evaluation | 2/23
+
+
+PAGE 3
+Architecture and proposal reconciliation
+IT .10 / server .20 / management .30 / guest .40 subnets
+Four untagged Docker bridges and Linux routing container
+Proposed OPNsense, tagged trunk and external client are not demonstrated
+VM disks missing; VM guest .30 conflicts with proposed .40
+SecureNet | Docker evaluation | 3/23
+
+
+PAGE 4
+Routed teaching-lab architecture
+SecureNet | Docker evaluation | 4/23
+
+
+PAGE 5
+Methods and evidence
+Positive controls before negative tests; preserve negotiated protocol
+Explicit CSV mapping, real UTC timestamps, input SHA-256 manifest
+Failures, execution errors and skipped trials counted separately
+Response time is not RTT; TCP retransmits are not packet-loss percent
+SecureNet | Docker evaluation | 5/23
+
+
+PAGE 6
+Observed connection outcomes
+Authorized connection success: 150/150 (100.0%).
+Expected-deny nonresponse: 72/72 (100.0%); corroborate with captures/counters.
+Unexpected authorized nonresponse: 0; unexpected denied connection success: 0.
+Execution/measurement errors: 0; skipped trials: 0.
+SecureNet | Docker evaluation | 6/23
+
+
+PAGE 7
+HTTP/3 and TCP control findings
+Verified HTTP/3 full-fixture success when allowed: 20/20 (100.0%).
+Authorized-client HTTP/3 nonresponse under block-QUIC: 6/6 (100.0%).
+TCP HTTPS success under block-QUIC: 20/20 (100.0%).
+These are observed outcomes on this host, not statistical significance or proof of causality.
+SecureNet | Docker evaluation | 7/23
+
+
+PAGE 8
+Original failure and repair evidence
+Original observation: client SYN; router/web captures empty
+Routes and local Caddy HTTP/2 control were working
+Host isolation DROP counter increased 46 to 48 during failed curl
+Bridge options changed; router default route removed; policy unchanged
+Post-fix handshake at all three capture points; see runtime update
+SecureNet | Docker evaluation | 8/23
+
+
+PAGE 9
+Limitations and next steps
+Docker results do not establish VirtualBox/OPNsense behavior
+HTTP/3 and loss claims require explicit measured evidence
+Shared-host scheduling and short workloads limit generalization
+Obtain VM disks/recipe; reconcile addressing and policy; repeat controls
+SecureNet | Docker evaluation | 9/23
+
+
+PAGE 10
+Demonstration and source trail
+Show architecture, routes, rules, positive/negative controls and captures
+Trace CSV rows through tables and plots; check manifest hashes
+Sources: proposal pp. 1–5; branch assessment; compose and policy scripts
+Consult final-report.md for references and runtime completion status
+SecureNet | Docker evaluation | 10/23
+
+
+PAGE 11
+Appendix: Fresh-connection TTFB (ms)
+SecureNet | Docker evaluation | 11/23
+
+
+PAGE 12
+Appendix: Full fixture completion time (ms)
+SecureNet | Docker evaluation | 12/23
+
+
+PAGE 13
+Appendix: Application throughput (Mbit/s)
+SecureNet | Docker evaluation | 13/23
+
+
+PAGE 14
+Appendix: TCP iperf receiver throughput (Mbit/s)
+SecureNet | Docker evaluation | 14/23
+
+
+PAGE 15
+Appendix: TCP iperf sender throughput (Mbit/s)
+SecureNet | Docker evaluation | 15/23
+
+
+PAGE 16
+Appendix: UDP receiver packet loss (%)
+SecureNet | Docker evaluation | 16/23
+
+
+PAGE 17
+Appendix: UDP receiver jitter (ms)
+SecureNet | Docker evaluation | 17/23
+
+
+PAGE 18
+Appendix: UDP receiver throughput (Mbit/s)
+SecureNet | Docker evaluation | 18/23
+
+
+PAGE 19
+Appendix: Authorized connection success: it-client
+SecureNet | Docker evaluation | 19/23
+
+
+PAGE 20
+Appendix: Authorized connection success: management-client
+SecureNet | Docker evaluation | 20/23
+
+
+PAGE 21
+Appendix: Expected-deny network nonresponse: guest-client
+SecureNet | Docker evaluation | 21/23
+
+
+PAGE 22
+Appendix: Expected-deny network nonresponse: it-client
+SecureNet | Docker evaluation | 22/23
+
+
+PAGE 23
+Appendix: Expected-deny network nonresponse: management-client
+SecureNet | Docker evaluation | 23/23

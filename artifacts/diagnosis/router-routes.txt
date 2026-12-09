@@ -1,0 +1,21 @@
+['docker', 'exec', 'securenet-lab-router-1', 'sh', '-c', 'ip -br addr; ip route; ip neigh']
+exit=0
+lo               UNKNOWN        127.0.0.1/8 
+tunl0@NONE       DOWN           
+gre0@NONE        DOWN           
+gretap0@NONE     DOWN           
+erspan0@NONE     DOWN           
+ip_vti0@NONE     DOWN           
+ip6_vti0@NONE    DOWN           
+sit0@NONE        DOWN           
+ip6tnl0@NONE     DOWN           
+ip6gre0@NONE     DOWN           
+eth0@if52        UP             10.10.10.1/24 
+eth1@if53        UP             10.10.30.1/24 
+eth2@if54        UP             10.10.20.1/24 
+eth3@if55        UP             10.10.40.1/24 
+10.10.10.0/24 dev eth0 scope link 
+10.10.20.0/24 dev eth2 scope link 
+10.10.30.0/24 dev eth1 scope link 
+10.10.40.0/24 dev eth3 scope link 
+10.10.10.10 dev eth0 lladdr aa:55:c6:3b:56:a2 STALE 

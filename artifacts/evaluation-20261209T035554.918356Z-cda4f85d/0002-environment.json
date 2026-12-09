@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-09T03:55:55.125039+00:00",
+  "finished_utc": "2026-12-09T03:55:55.293443+00:00",
+  "command": [
+    "docker",
+    "compose",
+    "version"
+  ],
+  "exit_code": 0,
+  "stdout": "Docker Compose version v2.40.3-desktop.1\n",
+  "stderr": "",
+  "host_timeout": false,
+  "wall_time_s": 0.16842308399645844,
+  "raw_log": "0002-environment.json"
+}

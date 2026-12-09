@@ -1,0 +1,37 @@
+{
+  "started_utc": "2026-12-09T03:55:54.918649+00:00",
+  "configuration": {
+    "allowed_trials": 5,
+    "denied_trials": 3,
+    "fixture_path": "/payload.bin",
+    "fixture_bytes": 8388608,
+    "http_timeout": 15,
+    "iperf_seconds": 5,
+    "udp_bitrate": "10M",
+    "capture_helper": null
+  },
+  "policies": [
+    "baseline",
+    "segmented",
+    "block-quic"
+  ],
+  "clients": [
+    "it-client",
+    "management-client",
+    "guest-client"
+  ],
+  "protocols": [
+    "http1.1",
+    "http2",
+    "http3",
+    "http80",
+    "iperf_tcp",
+    "iperf_udp"
+  ],
+  "note": "network_nonresponse is not proof of firewall causality; inspect counter deltas and pcaps",
+  "latency": "TTFB and total include fresh connection/TLS; each trial uses a fresh process",
+  "application_throughput": "fixture bytes / time_total, bytes/second; no compression requested",
+  "udp_note": "iperf UDP uses a TCP control connection; guest denial is a denied TCP control connection, not 100% UDP data loss",
+  "http80_note": "redirect control only, no redirect following or application throughput measurement",
+  "capture": "not requested"
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-09T03:55:56.698367+00:00",
+  "finished_utc": "2026-12-09T03:55:56.813100+00:00",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "compose.yaml",
+    "exec",
+    "-T",
+    "guest-client",
+    "iperf3",
+    "--version"
+  ],
+  "exit_code": 0,
+  "stdout": "iperf 3.19.1 (cJSON 1.7.15)\nLinux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64\nOptional features available: CPU affinity setting, TCP congestion algorithm setting, sendfile / zerocopy, socket pacing, authentication, bind to device, support IPv4 don't fragment, POSIX threads\n",
+  "stderr": "",
+  "host_timeout": false,
+  "wall_time_s": 0.1147596250011702,
+  "raw_log": "0014-guest-client-iperf-version.json"
+}

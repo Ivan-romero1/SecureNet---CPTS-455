@@ -1,0 +1,3285 @@
+{
+  "pdf": {
+    "455 Template.pdf": {
+      "pages": 14,
+      "repaired": false,
+      "checks": [
+        {
+          "page": 1,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 6,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-01.png"
+        },
+        {
+          "page": 2,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 7,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-02.png"
+        },
+        {
+          "page": 3,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 6,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-03.png"
+        },
+        {
+          "page": 4,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 7,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-04.png"
+        },
+        {
+          "page": 5,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 24,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-05.png"
+        },
+        {
+          "page": 6,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 11,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-06.png"
+        },
+        {
+          "page": 7,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 27,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-07.png"
+        },
+        {
+          "page": 8,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 12,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-08.png"
+        },
+        {
+          "page": 9,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 12,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-09.png"
+        },
+        {
+          "page": 10,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 22,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-10.png"
+        },
+        {
+          "page": 11,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 23,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-11.png"
+        },
+        {
+          "page": 12,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 22,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-12.png"
+        },
+        {
+          "page": 13,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 12,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-13.png"
+        },
+        {
+          "page": 14,
+          "width": 720.0,
+          "height": 404.8800048828125,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-page-14.png"
+        }
+      ],
+      "contact_sheets": [
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-contact-01.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-contact-02.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-contact-03.png"
+      ]
+    },
+    "final-report.pdf": {
+      "pages": 17,
+      "repaired": false,
+      "checks": [
+        {
+          "page": 1,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 51,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-01.png"
+        },
+        {
+          "page": 2,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 62,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-02.png"
+        },
+        {
+          "page": 3,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 76,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-03.png"
+        },
+        {
+          "page": 4,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 76,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-04.png"
+        },
+        {
+          "page": 5,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 71,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-05.png"
+        },
+        {
+          "page": 6,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 81,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-06.png"
+        },
+        {
+          "page": 7,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 80,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-07.png"
+        },
+        {
+          "page": 8,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 424,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-08.png"
+        },
+        {
+          "page": 9,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 375,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-09.png"
+        },
+        {
+          "page": 10,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 365,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-10.png"
+        },
+        {
+          "page": 11,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 289,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-11.png"
+        },
+        {
+          "page": 12,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 0,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-12.png"
+        },
+        {
+          "page": 13,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 0,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-13.png"
+        },
+        {
+          "page": 14,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 0,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-14.png"
+        },
+        {
+          "page": 15,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 0,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-15.png"
+        },
+        {
+          "page": 16,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 0,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-16.png"
+        },
+        {
+          "page": 17,
+          "width": 595.2755737304688,
+          "height": 841.8897705078125,
+          "text_spans": 0,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-page-17.png"
+        }
+      ],
+      "contact_sheets": [
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-01.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-02.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-03.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-04.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-05.png"
+      ]
+    },
+    "presentation.pdf": {
+      "pages": 23,
+      "repaired": false,
+      "checks": [
+        {
+          "page": 1,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 5,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-01.png"
+        },
+        {
+          "page": 2,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 5,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-02.png"
+        },
+        {
+          "page": 3,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 6,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-03.png"
+        },
+        {
+          "page": 4,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-04.png"
+        },
+        {
+          "page": 5,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 6,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-05.png"
+        },
+        {
+          "page": 6,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 6,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-06.png"
+        },
+        {
+          "page": 7,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 6,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-07.png"
+        },
+        {
+          "page": 8,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 7,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-08.png"
+        },
+        {
+          "page": 9,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 6,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-09.png"
+        },
+        {
+          "page": 10,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 6,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-10.png"
+        },
+        {
+          "page": 11,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-11.png"
+        },
+        {
+          "page": 12,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-12.png"
+        },
+        {
+          "page": 13,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-13.png"
+        },
+        {
+          "page": 14,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-14.png"
+        },
+        {
+          "page": 15,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-15.png"
+        },
+        {
+          "page": 16,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-16.png"
+        },
+        {
+          "page": 17,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-17.png"
+        },
+        {
+          "page": 18,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-18.png"
+        },
+        {
+          "page": 19,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-19.png"
+        },
+        {
+          "page": 20,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-20.png"
+        },
+        {
+          "page": 21,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-21.png"
+        },
+        {
+          "page": 22,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-22.png"
+        },
+        {
+          "page": 23,
+          "width": 960.0,
+          "height": 540.0,
+          "text_spans": 2,
+          "outside_page": [],
+          "within_5pt_edge": [],
+          "render": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-page-23.png"
+        }
+      ],
+      "contact_sheets": [
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-contact-01.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-contact-02.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-contact-03.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-contact-04.png"
+      ]
+    }
+  },
+  "pptx": {
+    "455 Template.pptx": {
+      "slides": 14,
+      "slide_size_emu": [
+        12192000,
+        6858000
+      ],
+      "zip_crc_error": null,
+      "xml_parts_parsed": 94,
+      "missing_relationship_targets": [],
+      "checks": [
+        {
+          "slide": "ppt/slides/slide1.xml",
+          "shapes": [
+            {
+              "text": "",
+              "bounds_emu": [
+                8344792,
+                0,
+                3847208,
+                6858000
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                9815958,
+                2757486,
+                914401,
+                914401
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                8343204,
+                0,
+                12701,
+                6858000
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "SECURE NET // 2026",
+              "bounds_emu": [
+                761999,
+                685800,
+                8525993,
+                147830
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "TCP / QUIC LAB",
+              "bounds_emu": [
+                9284940,
+                3900487,
+                1976437,
+                172815
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Secure Net",
+              "bounds_emu": [
+                761999,
+                2369193,
+                7261802,
+                678558
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "By: Warren Christian, Ivan Romero, Logan Pooran",
+              "bounds_emu": [
+                762000,
+                3889919,
+                7315200,
+                209669
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Network segmentation, firewall automation and measured protocol behavior",
+              "bounds_emu": [
+                777239,
+                3154679,
+                6912866,
+                714483
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                10068370,
+                3033711,
+                409576,
+                361951
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "SECURE NET // 2026 TCP / QUIC LAB Secure Net By: Warren Christian, Ivan Romero, Logan Pooran Network segmentation, firewall automation and measured protocol behavior"
+        },
+        {
+          "slide": "ppt/slides/slide2.xml",
+          "shapes": [
+            {
+              "text": "Problem and Motivation",
+              "bounds_emu": [
+                463299,
+                378450,
+                11197202,
+                602186
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Separate roles. Verify boundaries.",
+              "bounds_emu": [
+                548640,
+                1417319,
+                10844784,
+                455913
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Enterprise users, servers and guests need different access. A firewall rule is only useful if permitted traffic works and denied traffic stops. TCP HTTPS and QUIC use different transports\u2014test both explicitly.",
+              "bounds_emu": [
+                548639,
+                2377439,
+                10570466,
+                1854160
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Question: can we enforce access policy while preserving authorized application traffic?",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Problem and Motivation Separate roles. Verify boundaries. Enterprise users, servers and guests need different access. A firewall rule is only useful if permitted traffic works and denied traffic stops. TCP HTTPS and QUIC use different transports\u2014test both explicitly. Question: can we enforce access policy while preserving authorized application traffic?"
+        },
+        {
+          "slide": "ppt/slides/slide3.xml",
+          "shapes": [
+            {
+              "text": "01 // MOTIVATION",
+              "bounds_emu": [
+                762000,
+                533400,
+                11430000,
+                135546
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Why Segmentation Matters",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "\u2022 Unauthorized access between network segments \u2022 Risks associated with unrestricted internal communication \u2022 Importance of network isolation and firewall policies \u2022 Controlling access based on network roles",
+              "bounds_emu": [
+                502920,
+                1605648,
+                11055111,
+                1687120
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "01 // MOTIVATION Why Segmentation Matters \u2022 Unauthorized access between network segments \u2022 Risks associated with unrestricted internal communication \u2022 Importance of network isolation and firewall policies \u2022 Controlling access based on network roles"
+        },
+        {
+          "slide": "ppt/slides/slide4.xml",
+          "shapes": [
+            {
+              "text": "02 // OBJECTIVES",
+              "bounds_emu": [
+                762000,
+                533399,
+                11430000,
+                135547
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Project Objectives",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "\u2022 Implement four routed network segments with role-based firewall policies \u2022 Control inter-network communication \u2022 Verify permitted and denied traffic \u2022 Investigate TCP HTTPS and HTTP/3 over QUIC under firewall policies \u2022 Automate network testing",
+              "bounds_emu": [
+                502920,
+                1605648,
+                11055111,
+                2030851
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "02 // OBJECTIVES Project Objectives \u2022 Implement four routed network segments with role-based firewall policies \u2022 Control inter-network communication \u2022 Verify permitted and denied traffic \u2022 Investigate TCP HTTPS and HTTP/3 over QUIC under firewall policies \u2022 Automate network testing"
+        },
+        {
+          "slide": "ppt/slides/slide5.xml",
+          "shapes": [
+            {
+              "text": "03 // IMPLEMENTED TOPOLOGY",
+              "bounds_emu": [
+                762000,
+                533399,
+                11430000,
+                135547
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Network Architecture",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Docker adaptation \u2022 four untagged bridges",
+              "bounds_emu": [
+                521207,
+                1508760,
+                10936225,
+                382205
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Linux router / iptables .1 gateway on each subnet",
+              "bounds_emu": [
+                3886200,
+                2212848,
+                4480560,
+                839821
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "\u2502",
+              "bounds_emu": [
+                1801367,
+                3200399,
+                237745,
+                455913
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT",
+              "bounds_emu": [
+                521208,
+                3886199,
+                2569464,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "10.10.10.0/24 Client .10",
+              "bounds_emu": [
+                521208,
+                4480559,
+                2569464,
+                714483
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "\u2502",
+              "bounds_emu": [
+                4681728,
+                3200399,
+                237745,
+                455913
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "SERVERS",
+              "bounds_emu": [
+                3401567,
+                3886199,
+                2569465,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "10.10.20.0/24 Web .10 / iperf .11",
+              "bounds_emu": [
+                3401567,
+                4480559,
+                2569465,
+                714483
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "\u2502",
+              "bounds_emu": [
+                7562087,
+                3200399,
+                237746,
+                455913
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "MANAGEMENT",
+              "bounds_emu": [
+                6281928,
+                3886199,
+                2569465,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "10.10.30.0/24 Client .10",
+              "bounds_emu": [
+                6281928,
+                4480559,
+                2569465,
+                714483
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "\u2502",
+              "bounds_emu": [
+                10442447,
+                3200399,
+                237745,
+                455913
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "GUEST",
+              "bounds_emu": [
+                9162288,
+                3886199,
+                2569464,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "10.10.40.0/24 Client .10",
+              "bounds_emu": [
+                9162288,
+                4480559,
+                2569464,
+                714483
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500",
+              "bounds_emu": [
+                1664208,
+                3017520,
+                9107425,
+                341377
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "No tagged VLANs, OPNsense or WAN client tested. No host bridge IPv4 gateway or router default route.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "03 // IMPLEMENTED TOPOLOGY Network Architecture Docker adaptation \u2022 four untagged bridges Linux router / iptables .1 gateway on each subnet \u2502 IT 10.10.10.0/24 Client .10 \u2502 SERVERS 10.10.20.0/24 Web .10 / iperf .11 \u2502 MANAGEMENT 10.10.30.0/24 Client .10 \u2502 GUEST 10.10.40.0/24 Client .10 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 No tagged VLANs, OPNsense or WAN client tested. No host bridge IPv4 gateway or router default route."
+        },
+        {
+          "slide": "ppt/slides/slide6.xml",
+          "shapes": [
+            {
+              "text": "Workloads and Measurement Method",
+              "bounds_emu": [
+                463299,
+                378450,
+                11197202,
+                602186
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "HTTP / APPLICATION",
+              "bounds_emu": [
+                548639,
+                1417319,
+                10936225,
+                258530
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Fresh connections; 8 MiB per transfer; HTTP/1.1, HTTP/2 and HTTP/3. Record negotiated version, bytes, TTFB and application throughput.",
+              "bounds_emu": [
+                548639,
+                1856232,
+                10936225,
+                814836
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "TCP + UDP / TRANSPORT",
+              "bounds_emu": [
+                548639,
+                2788920,
+                10936225,
+                258529
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "iperf: one stream, five seconds. UDP offers 10 Mbit/s. Record receiver throughput, UDP loss and jitter separately.",
+              "bounds_emu": [
+                548639,
+                3227832,
+                10936225,
+                814836
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "REPETITIONS / OWNERSHIP",
+              "bounds_emu": [
+                548639,
+                4160520,
+                10936225,
+                258529
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT + management: five trials per allowed cell; denied cells: three. Warren: performance monitoring, packet evidence and interpretation.",
+              "bounds_emu": [
+                548639,
+                4599430,
+                10936225,
+                814837
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Policies ran serially: baseline \u2192 segmented \u2192 block-quic. Descriptive results; no significance claim.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Workloads and Measurement Method HTTP / APPLICATION Fresh connections; 8 MiB per transfer; HTTP/1.1, HTTP/2 and HTTP/3. Record negotiated version, bytes, TTFB and application throughput. TCP + UDP / TRANSPORT iperf: one stream, five seconds. UDP offers 10 Mbit/s. Record receiver throughput, UDP loss and jitter separately. REPETITIONS / OWNERSHIP IT + management: five trials per allowed cell; denied cells: three. Warren: performance monitoring, packet evidence and interpretation. Policies ran serially: baseline \u2192 segmented \u2192 block-quic. Descriptive results; no significance claim."
+        },
+        {
+          "slide": "ppt/slides/slide7.xml",
+          "shapes": [
+            {
+              "text": "Policy Matrix",
+              "bounds_emu": [
+                521207,
+                411480,
+                10936225,
+                455912
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Expected behavior for the measured endpoints",
+              "bounds_emu": [
+                548639,
+                1207008,
+                10936225,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Source \u2192 service",
+              "bounds_emu": [
+                548640,
+                1874518,
+                4663440,
+                308083
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Baseline",
+              "bounds_emu": [
+                5303520,
+                1874518,
+                1965960,
+                308083
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Segmented",
+              "bounds_emu": [
+                7360919,
+                1874518,
+                1965960,
+                308083
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Block-quic",
+              "bounds_emu": [
+                9418319,
+                1874518,
+                1965960,
+                308083
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT / mgmt \u2192 TCP 443",
+              "bounds_emu": [
+                548640,
+                2450590,
+                4663440,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Allow",
+              "bounds_emu": [
+                5303520,
+                2450590,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Allow",
+              "bounds_emu": [
+                7360919,
+                2450590,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Allow",
+              "bounds_emu": [
+                9418319,
+                2450590,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT / mgmt \u2192 UDP 443",
+              "bounds_emu": [
+                548640,
+                3044950,
+                4663440,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Allow",
+              "bounds_emu": [
+                5303520,
+                3044950,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Allow",
+              "bounds_emu": [
+                7360919,
+                3044950,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Deny",
+              "bounds_emu": [
+                9418319,
+                3044950,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT / mgmt \u2192 TCP 80",
+              "bounds_emu": [
+                548640,
+                3639310,
+                4663440,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "308 redirect",
+              "bounds_emu": [
+                5303520,
+                3639310,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Deny",
+              "bounds_emu": [
+                7360919,
+                3639310,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Deny",
+              "bounds_emu": [
+                9418319,
+                3639310,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT / mgmt \u2192 iperf",
+              "bounds_emu": [
+                548640,
+                4233671,
+                4663440,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Allow",
+              "bounds_emu": [
+                5303520,
+                4233671,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Allow",
+              "bounds_emu": [
+                7360919,
+                4233671,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Allow",
+              "bounds_emu": [
+                9418319,
+                4233671,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Guest \u2192 tested services",
+              "bounds_emu": [
+                548640,
+                4828030,
+                4663440,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Deny",
+              "bounds_emu": [
+                5303520,
+                4828030,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Deny",
+              "bounds_emu": [
+                7360919,
+                4828030,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Deny",
+              "bounds_emu": [
+                9418319,
+                4828030,
+                1965960,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Baseline is not an unrestricted network: guest denial remains in every policy.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Policy Matrix Expected behavior for the measured endpoints Source \u2192 service Baseline Segmented Block-quic IT / mgmt \u2192 TCP 443 Allow Allow Allow IT / mgmt \u2192 UDP 443 Allow Allow Deny IT / mgmt \u2192 TCP 80 308 redirect Deny Deny IT / mgmt \u2192 iperf Allow Allow Allow Guest \u2192 tested services Deny Deny Deny Baseline is not an unrestricted network: guest denial remains in every policy."
+        },
+        {
+          "slide": "ppt/slides/slide8.xml",
+          "shapes": [
+            {
+              "text": "05 // TROUBLESHOOTING",
+              "bounds_emu": [
+                762000,
+                533399,
+                11430000,
+                135547
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Original HTTPS Failure \u2192 Repair",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "BEFORE",
+              "bounds_emu": [
+                521207,
+                1645920,
+                5266946,
+                295798
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Client sent SYN + retry. Router forwarding stayed at zero. Host isolation DROP: 46 \u2192 48.",
+              "bounds_emu": [
+                521207,
+                2286000,
+                5266946,
+                1385090
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "AFTER",
+              "bounds_emu": [
+                6327647,
+                1645920,
+                5266945,
+                295798
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Changed lab bridge settings. Removed router default route. TCP handshake reached the server.",
+              "bounds_emu": [
+                6327647,
+                2286000,
+                5266945,
+                1385090
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Root cause: a Docker host bridge-path drop before the lab router.",
+              "bounds_emu": [
+                521207,
+                4681728,
+                10936225,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Default DROP and guest denial stayed intact. The repair changes host-isolation semantics.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "05 // TROUBLESHOOTING Original HTTPS Failure \u2192 Repair BEFORE Client sent SYN + retry. Router forwarding stayed at zero. Host isolation DROP: 46 \u2192 48. AFTER Changed lab bridge settings. Removed router default route. TCP handshake reached the server. Root cause: a Docker host bridge-path drop before the lab router. Default DROP and guest denial stayed intact. The repair changes host-isolation semantics."
+        },
+        {
+          "slide": "ppt/slides/slide9.xml",
+          "shapes": [
+            {
+              "text": "06 // FUNCTIONAL RESULTS",
+              "bounds_emu": [
+                762000,
+                533399,
+                11430000,
+                135547
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "All 222 Trials Matched Policy",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "150 / 150",
+              "bounds_emu": [
+                521207,
+                1737360,
+                3621025,
+                566888
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Authorized successes",
+              "bounds_emu": [
+                521207,
+                2606039,
+                3621025,
+                308083
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "72 / 72",
+              "bounds_emu": [
+                4407408,
+                1737360,
+                3621025,
+                566888
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Expected denials",
+              "bounds_emu": [
+                4407408,
+                2606039,
+                3621025,
+                308083
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "20 / 20",
+              "bounds_emu": [
+                8293607,
+                1737360,
+                3621025,
+                566888
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Real HTTP/3 transfers",
+              "bounds_emu": [
+                8293607,
+                2606039,
+                3621025,
+                308083
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Block-quic: 20 TCP HTTPS successes; all 6 authorized HTTP/3 attempts denied. Every permitted HTTP/3 transfer negotiated version 3 and returned 8,388,608 bytes. Zero skips, fallbacks, unexpected successes or allowed-path timeouts.",
+              "bounds_emu": [
+                521207,
+                3657600,
+                11119106,
+                1309720
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Expected denials are correct policy outcomes\u2014not successful connections.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "06 // FUNCTIONAL RESULTS All 222 Trials Matched Policy 150 / 150 Authorized successes 72 / 72 Expected denials 20 / 20 Real HTTP/3 transfers Block-quic: 20 TCP HTTPS successes; all 6 authorized HTTP/3 attempts denied. Every permitted HTTP/3 transfer negotiated version 3 and returned 8,388,608 bytes. Zero skips, fallbacks, unexpected successes or allowed-path timeouts. Expected denials are correct policy outcomes\u2014not successful connections."
+        },
+        {
+          "slide": "ppt/slides/slide10.xml",
+          "shapes": [
+            {
+              "text": "07 // WARREN \u00b7 PERFORMANCE",
+              "bounds_emu": [
+                762000,
+                533399,
+                11430000,
+                135547
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Fresh-Connection TTFB",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT client medians \u2022 milliseconds \u2022 n = 5 per successful cell",
+              "bounds_emu": [
+                521207,
+                1463039,
+                10936225,
+                357637
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Application",
+              "bounds_emu": [
+                548640,
+                2194560,
+                4206240,
+                382205
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Baseline",
+              "bounds_emu": [
+                4846320,
+                2194560,
+                2103121,
+                382205
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Segmented",
+              "bounds_emu": [
+                7040880,
+                2194560,
+                2103121,
+                382205
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Block-quic",
+              "bounds_emu": [
+                9235440,
+                2194560,
+                2103121,
+                382205
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "HTTP/1.1",
+              "bounds_emu": [
+                548640,
+                2770632,
+                4206240,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "2.152",
+              "bounds_emu": [
+                4846320,
+                2770632,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "2.012",
+              "bounds_emu": [
+                7040880,
+                2770632,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "1.755",
+              "bounds_emu": [
+                9235440,
+                2770632,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "HTTP/2",
+              "bounds_emu": [
+                548640,
+                3483862,
+                4206240,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "2.062",
+              "bounds_emu": [
+                4846320,
+                3483862,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "2.146",
+              "bounds_emu": [
+                7040880,
+                3483862,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "2.130",
+              "bounds_emu": [
+                9235440,
+                3483862,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "HTTP/3",
+              "bounds_emu": [
+                548640,
+                4197096,
+                4206240,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "2.582",
+              "bounds_emu": [
+                4846320,
+                4197096,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "2.352",
+              "bounds_emu": [
+                7040880,
+                4197096,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Denied",
+              "bounds_emu": [
+                9235440,
+                4197096,
+                2103121,
+                394490
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "These small samples describe this host and workload. They do not establish statistical firewall overhead or general protocol superiority.",
+              "bounds_emu": [
+                521207,
+                5166359,
+                11119106,
+                764452
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "TTFB includes fresh-connection/application work; it is not pure path RTT. Full client tables accompany the deck.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "07 // WARREN \u00b7 PERFORMANCE Fresh-Connection TTFB IT client medians \u2022 milliseconds \u2022 n = 5 per successful cell Application Baseline Segmented Block-quic HTTP/1.1 2.152 2.012 1.755 HTTP/2 2.062 2.146 2.130 HTTP/3 2.582 2.352 Denied These small samples describe this host and workload. They do not establish statistical firewall overhead or general protocol superiority. TTFB includes fresh-connection/application work; it is not pure path RTT. Full client tables accompany the deck."
+        },
+        {
+          "slide": "ppt/slides/slide11.xml",
+          "shapes": [
+            {
+              "text": "08 // WARREN \u00b7 PERFORMANCE",
+              "bounds_emu": [
+                762000,
+                533399,
+                11430000,
+                135547
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Throughput and UDP Loss",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT medians \u2022 n = 5 per successful cell \u2022 keep measurement layers separate",
+              "bounds_emu": [
+                521207,
+                1417319,
+                11119106,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Metric",
+              "bounds_emu": [
+                548640,
+                2057400,
+                4206240,
+                332651
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Baseline",
+              "bounds_emu": [
+                4846320,
+                2057400,
+                2103121,
+                332651
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Segmented",
+              "bounds_emu": [
+                7040880,
+                2057400,
+                2103121,
+                332651
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Block-quic",
+              "bounds_emu": [
+                9235440,
+                2057400,
+                2103121,
+                332651
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "HTTP/1.1 \u00b7 Mbit/s",
+              "bounds_emu": [
+                548640,
+                2633472,
+                4206240,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "4,245.784",
+              "bounds_emu": [
+                4846320,
+                2633472,
+                2103121,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "4,467.967",
+              "bounds_emu": [
+                7040880,
+                2633472,
+                2103121,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "4,931.212",
+              "bounds_emu": [
+                9235440,
+                2633472,
+                2103121,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "HTTP/3 \u00b7 Mbit/s",
+              "bounds_emu": [
+                548640,
+                3273552,
+                4206240,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "3,482.557",
+              "bounds_emu": [
+                4846320,
+                3273552,
+                2103121,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "3,148.581",
+              "bounds_emu": [
+                7040880,
+                3273552,
+                2103121,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Denied",
+              "bounds_emu": [
+                9235440,
+                3273552,
+                2103121,
+                357636
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "TCP iperf receiver \u00b7 Gbit/s",
+              "bounds_emu": [
+                548640,
+                3913630,
+                4206240,
+                357637
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "78.481",
+              "bounds_emu": [
+                4846320,
+                3913630,
+                2103121,
+                357637
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "79.395",
+              "bounds_emu": [
+                7040880,
+                3913630,
+                2103121,
+                357637
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "78.657",
+              "bounds_emu": [
+                9235440,
+                3913630,
+                2103121,
+                357637
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "UDP: 0 / 129,554 datagrams lost across 30 authorized trials.",
+              "bounds_emu": [
+                521207,
+                4782311,
+                11027666,
+                382206
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "10 Mbit/s offered for 5 s, one stream: no observed loss at light load. The 78\u201379 Gbit/s TCP path is virtual memory/networking\u2014not physical NIC capacity.",
+              "bounds_emu": [
+                521207,
+                5458967,
+                11119106,
+                714483
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "HTTP application throughput is not TCP iperf throughput. Guest UDP control failures provide no UDP loss rate.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "08 // WARREN \u00b7 PERFORMANCE Throughput and UDP Loss IT medians \u2022 n = 5 per successful cell \u2022 keep measurement layers separate Metric Baseline Segmented Block-quic HTTP/1.1 \u00b7 Mbit/s 4,245.784 4,467.967 4,931.212 HTTP/3 \u00b7 Mbit/s 3,482.557 3,148.581 Denied TCP iperf receiver \u00b7 Gbit/s 78.481 79.395 78.657 UDP: 0 / 129,554 datagrams lost across 30 authorized trials. 10 Mbit/s offered for 5 s, one stream: no observed loss at light load. The 78\u201379 Gbit/s TCP path is virtual memory/networking\u2014not physical NIC capacity. HTTP application throughput is not TCP iperf throughput. Guest UDP control failures provide no UDP loss rate."
+        },
+        {
+          "slide": "ppt/slides/slide12.xml",
+          "shapes": [
+            {
+              "text": "09 // WARREN \u00b7 PACKET EVIDENCE",
+              "bounds_emu": [
+                762000,
+                533399,
+                11430000,
+                135547
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Packets Corroborate Enforcement",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Capture",
+              "bounds_emu": [
+                548639,
+                1737360,
+                3154681,
+                308082
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Frames",
+              "bounds_emu": [
+                3794759,
+                1737360,
+                1737360,
+                308082
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Observed behavior",
+              "bounds_emu": [
+                5623559,
+                1737360,
+                6035041,
+                308082
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "baseline.pcap",
+              "bounds_emu": [
+                548639,
+                2313432,
+                3154681,
+                320367
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "31\u201334",
+              "bounds_emu": [
+                3794759,
+                2313432,
+                1737360,
+                320367
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT QUIC Initial, both directions",
+              "bounds_emu": [
+                5623559,
+                2313432,
+                6035041,
+                320367
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "segmented.pcap",
+              "bounds_emu": [
+                548639,
+                2907790,
+                3154681,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "37\u201340",
+              "bounds_emu": [
+                3794759,
+                2907790,
+                1737360,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT QUIC Initial, both directions",
+              "bounds_emu": [
+                5623559,
+                2907790,
+                6035041,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "segmented.pcap",
+              "bounds_emu": [
+                548639,
+                3502152,
+                3154681,
+                320367
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "129\u2013133",
+              "bounds_emu": [
+                3794759,
+                3502152,
+                1737360,
+                320367
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Guest TCP / QUIC: ingress only",
+              "bounds_emu": [
+                5623559,
+                3502152,
+                6035041,
+                320367
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "block-quic.pcap",
+              "bounds_emu": [
+                548639,
+                4096511,
+                3154681,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "33\u201334",
+              "bounds_emu": [
+                3794759,
+                4096511,
+                1737360,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT QUIC: ingress only",
+              "bounds_emu": [
+                5623559,
+                4096511,
+                6035041,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "block-quic.pcap",
+              "bounds_emu": [
+                548639,
+                4690871,
+                3154681,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "1 / 3 / 5",
+              "bounds_emu": [
+                3794759,
+                4690871,
+                1737360,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "TCP HTTPS handshake still routed",
+              "bounds_emu": [
+                5623559,
+                4690871,
+                6035041,
+                320368
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "18 / 18 demo probes passed with matching ACCEPT / DROP deltas.",
+              "bounds_emu": [
+                521207,
+                5532120,
+                10936225,
+                369921
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "QUIC packets establish transport evidence; negotiated HTTP version + complete bytes establish HTTP/3 success.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "09 // WARREN \u00b7 PACKET EVIDENCE Packets Corroborate Enforcement Capture Frames Observed behavior baseline.pcap 31\u201334 IT QUIC Initial, both directions segmented.pcap 37\u201340 IT QUIC Initial, both directions segmented.pcap 129\u2013133 Guest TCP / QUIC: ingress only block-quic.pcap 33\u201334 IT QUIC: ingress only block-quic.pcap 1 / 3 / 5 TCP HTTPS handshake still routed 18 / 18 demo probes passed with matching ACCEPT / DROP deltas. QUIC packets establish transport evidence; negotiated HTTP version + complete bytes establish HTTP/3 success."
+        },
+        {
+          "slide": "ppt/slides/slide13.xml",
+          "shapes": [
+            {
+              "text": "10 // CONCLUSION",
+              "bounds_emu": [
+                762000,
+                533399,
+                11430000,
+                135547
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Scope, Limits and Short Demo",
+              "bounds_emu": [
+                227449,
+                827649,
+                11430001,
+                419337
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "WHAT WE ESTABLISHED",
+              "bounds_emu": [
+                521207,
+                1554480,
+                10936225,
+                283513
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "A working Docker adaptation with verified TCP / QUIC policy behavior and reproducible application, transport and packet evidence.",
+              "bounds_emu": [
+                521207,
+                1965960,
+                11027666,
+                839821
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "WHAT REMAINS OPEN",
+              "bounds_emu": [
+                521207,
+                2971799,
+                10936225,
+                283514
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "VirtualBox / OPNsense / tagged VLANs / WAN were not tested. Instructor acceptance of the substitution remains unresolved.",
+              "bounds_emu": [
+                521207,
+                3383279,
+                11027666,
+                839821
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "DEMO IN THREE STEPS",
+              "bounds_emu": [
+                521207,
+                4389120,
+                10936225,
+                283513
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Run python3 demo.py \u2192 inspect all 18 verdicts \u2192 open the three pcaps. Compare allowed QUIC with block-quic while TCP HTTPS still works.",
+              "bounds_emu": [
+                521207,
+                4800600,
+                11027666,
+                839820
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Next experiment: randomized repeats, controlled host load, saturation / injected loss, then validated VM equivalence.",
+              "bounds_emu": [
+                521208,
+                6364223,
+                11073384,
+                172123
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "10 // CONCLUSION Scope, Limits and Short Demo WHAT WE ESTABLISHED A working Docker adaptation with verified TCP / QUIC policy behavior and reproducible application, transport and packet evidence. WHAT REMAINS OPEN VirtualBox / OPNsense / tagged VLANs / WAN were not tested. Instructor acceptance of the substitution remains unresolved. DEMO IN THREE STEPS Run python3 demo.py \u2192 inspect all 18 verdicts \u2192 open the three pcaps. Compare allowed QUIC with block-quic while TCP HTTPS still works. Next experiment: randomized repeats, controlled host load, saturation / injected loss, then validated VM equivalence."
+        },
+        {
+          "slide": "ppt/slides/slide14.xml",
+          "shapes": [
+            {
+              "text": "",
+              "bounds_emu": [
+                6029325,
+                2033586,
+                133350,
+                133351
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Questions & Next Steps",
+              "bounds_emu": [
+                320039,
+                2433636,
+                11521442,
+                666689
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                3108960,
+                3995737,
+                6400801,
+                221953
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Secure Net  //  Warren \u00b7 Ivan \u00b7 Logan",
+              "bounds_emu": [
+                3337559,
+                4605337,
+                5943601,
+                185099
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Questions & Next Steps Secure Net  //  Warren \u00b7 Ivan \u00b7 Logan"
+        }
+      ],
+      "limitation": "Structural checks only; no native PPTX rendering or font-layout validation."
+    },
+    "presentation.pptx": {
+      "slides": 23,
+      "slide_size_emu": [
+        12191695,
+        6858000
+      ],
+      "zip_crc_error": null,
+      "xml_parts_parsed": 80,
+      "missing_relationship_targets": [],
+      "checks": [
+        {
+          "slide": "ppt/slides/slide1.xml",
+          "shapes": [
+            {
+              "text": "SecureNet: segmentation and protocol evaluation",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Warren Christian \u00b7 Performance and Monitoring Local Docker adaptation of the team's VM proposal Evidence-driven measurements; VM completion remains separate",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "SecureNet: segmentation and protocol evaluation Warren Christian \u00b7 Performance and Monitoring Local Docker adaptation of the team's VM proposal Evidence-driven measurements; VM completion remains separate"
+        },
+        {
+          "slide": "ppt/slides/slide2.xml",
+          "shapes": [
+            {
+              "text": "Research questions",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Do authorized clients connect while guests remain isolated? Does UDP/443 blocking affect verified HTTP/3 while TCP HTTPS works? What performance is measured under each tested policy?",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Research questions Do authorized clients connect while guests remain isolated? Does UDP/443 blocking affect verified HTTP/3 while TCP HTTPS works? What performance is measured under each tested policy?"
+        },
+        {
+          "slide": "ppt/slides/slide3.xml",
+          "shapes": [
+            {
+              "text": "Architecture and proposal reconciliation",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "IT .10 / server .20 / management .30 / guest .40 subnets Four untagged Docker bridges and Linux routing container Proposed OPNsense, tagged trunk and external client are not demonstrated VM disks missing; VM guest .30 conflicts with proposed .40",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Architecture and proposal reconciliation IT .10 / server .20 / management .30 / guest .40 subnets Four untagged Docker bridges and Linux routing container Proposed OPNsense, tagged trunk and external client are not demonstrated VM disks missing; VM guest .30 conflicts with proposed .40"
+        },
+        {
+          "slide": "ppt/slides/slide4.xml",
+          "shapes": [
+            {
+              "text": "Routed teaching-lab architecture",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                10570463,
+                4663440
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Routed teaching-lab architecture"
+        },
+        {
+          "slide": "ppt/slides/slide5.xml",
+          "shapes": [
+            {
+              "text": "Methods and evidence",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Positive controls before negative tests; preserve negotiated protocol Explicit CSV mapping, real UTC timestamps, input SHA-256 manifest Failures, execution errors and skipped trials counted separately Response time is not RTT; TCP retransmits are not packet-loss percent",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Methods and evidence Positive controls before negative tests; preserve negotiated protocol Explicit CSV mapping, real UTC timestamps, input SHA-256 manifest Failures, execution errors and skipped trials counted separately Response time is not RTT; TCP retransmits are not packet-loss percent"
+        },
+        {
+          "slide": "ppt/slides/slide6.xml",
+          "shapes": [
+            {
+              "text": "Observed connection outcomes",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Authorized connection success: 150/150 (100.0%). Expected-deny nonresponse: 72/72 (100.0%); corroborate with captures/counters. Unexpected authorized nonresponse: 0; unexpected denied connection success: 0. Execution/measurement errors: 0; skipped trials: 0.",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Observed connection outcomes Authorized connection success: 150/150 (100.0%). Expected-deny nonresponse: 72/72 (100.0%); corroborate with captures/counters. Unexpected authorized nonresponse: 0; unexpected denied connection success: 0. Execution/measurement errors: 0; skipped trials: 0."
+        },
+        {
+          "slide": "ppt/slides/slide7.xml",
+          "shapes": [
+            {
+              "text": "HTTP/3 and TCP control findings",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Verified HTTP/3 full-fixture success when allowed: 20/20 (100.0%). Authorized-client HTTP/3 nonresponse under block-QUIC: 6/6 (100.0%). TCP HTTPS success under block-QUIC: 20/20 (100.0%). These are observed outcomes on this host, not statistical significance or proof of causality.",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "HTTP/3 and TCP control findings Verified HTTP/3 full-fixture success when allowed: 20/20 (100.0%). Authorized-client HTTP/3 nonresponse under block-QUIC: 6/6 (100.0%). TCP HTTPS success under block-QUIC: 20/20 (100.0%). These are observed outcomes on this host, not statistical significance or proof of causality."
+        },
+        {
+          "slide": "ppt/slides/slide8.xml",
+          "shapes": [
+            {
+              "text": "Original failure and repair evidence",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Original observation: client SYN; router/web captures empty Routes and local Caddy HTTP/2 control were working Host isolation DROP counter increased 46 to 48 during failed curl Bridge options changed; router default route removed; policy unchanged Post-fix handshake at all three capture points; see runtime update",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Original failure and repair evidence Original observation: client SYN; router/web captures empty Routes and local Caddy HTTP/2 control were working Host isolation DROP counter increased 46 to 48 during failed curl Bridge options changed; router default route removed; policy unchanged Post-fix handshake at all three capture points; see runtime update"
+        },
+        {
+          "slide": "ppt/slides/slide9.xml",
+          "shapes": [
+            {
+              "text": "Limitations and next steps",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Docker results do not establish VirtualBox/OPNsense behavior HTTP/3 and loss claims require explicit measured evidence Shared-host scheduling and short workloads limit generalization Obtain VM disks/recipe; reconcile addressing and policy; repeat controls",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Limitations and next steps Docker results do not establish VirtualBox/OPNsense behavior HTTP/3 and loss claims require explicit measured evidence Shared-host scheduling and short workloads limit generalization Obtain VM disks/recipe; reconcile addressing and policy; repeat controls"
+        },
+        {
+          "slide": "ppt/slides/slide10.xml",
+          "shapes": [
+            {
+              "text": "Demonstration and source trail",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "Show architecture, routes, rules, positive/negative controls and captures Trace CSV rows through tables and plots; check manifest hashes Sources: proposal pp. 1\u20135; branch assessment; compose and policy scripts Consult final-report.md for references and runtime completion status",
+              "bounds_emu": [
+                594360,
+                1508760,
+                10972800,
+                4480560
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Demonstration and source trail Show architecture, routes, rules, positive/negative controls and captures Trace CSV rows through tables and plots; check manifest hashes Sources: proposal pp. 1\u20135; branch assessment; compose and policy scripts Consult final-report.md for references and runtime completion status"
+        },
+        {
+          "slide": "ppt/slides/slide11.xml",
+          "shapes": [
+            {
+              "text": "Appendix: Fresh-connection TTFB (ms)",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                6076143,
+                4663440
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: Fresh-connection TTFB (ms)"
+        },
+        {
+          "slide": "ppt/slides/slide12.xml",
+          "shapes": [
+            {
+              "text": "Appendix: Full fixture completion time (ms)",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                6076143,
+                4663440
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: Full fixture completion time (ms)"
+        },
+        {
+          "slide": "ppt/slides/slide13.xml",
+          "shapes": [
+            {
+              "text": "Appendix: Application throughput (Mbit/s)",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                6076143,
+                4663440
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: Application throughput (Mbit/s)"
+        },
+        {
+          "slide": "ppt/slides/slide14.xml",
+          "shapes": [
+            {
+              "text": "Appendix: TCP iperf receiver throughput (Mbit/s)",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                10972800,
+                3840480
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: TCP iperf receiver throughput (Mbit/s)"
+        },
+        {
+          "slide": "ppt/slides/slide15.xml",
+          "shapes": [
+            {
+              "text": "Appendix: TCP iperf sender throughput (Mbit/s)",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                10972800,
+                3840480
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: TCP iperf sender throughput (Mbit/s)"
+        },
+        {
+          "slide": "ppt/slides/slide16.xml",
+          "shapes": [
+            {
+              "text": "Appendix: UDP receiver packet loss (%)",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                10972800,
+                3840480
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: UDP receiver packet loss (%)"
+        },
+        {
+          "slide": "ppt/slides/slide17.xml",
+          "shapes": [
+            {
+              "text": "Appendix: UDP receiver jitter (ms)",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                10972800,
+                3840480
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: UDP receiver jitter (ms)"
+        },
+        {
+          "slide": "ppt/slides/slide18.xml",
+          "shapes": [
+            {
+              "text": "Appendix: UDP receiver throughput (Mbit/s)",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                10972800,
+                3840480
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: UDP receiver throughput (Mbit/s)"
+        },
+        {
+          "slide": "ppt/slides/slide19.xml",
+          "shapes": [
+            {
+              "text": "Appendix: Authorized connection success: it-client",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                7772400,
+                4663440
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: Authorized connection success: it-client"
+        },
+        {
+          "slide": "ppt/slides/slide20.xml",
+          "shapes": [
+            {
+              "text": "Appendix: Authorized connection success: management-client",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                7772400,
+                4663440
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: Authorized connection success: management-client"
+        },
+        {
+          "slide": "ppt/slides/slide21.xml",
+          "shapes": [
+            {
+              "text": "Appendix: Expected-deny network nonresponse: guest-client",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                6477000,
+                4663440
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: Expected-deny network nonresponse: guest-client"
+        },
+        {
+          "slide": "ppt/slides/slide22.xml",
+          "shapes": [
+            {
+              "text": "Appendix: Expected-deny network nonresponse: it-client",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                10972800,
+                3840480
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: Expected-deny network nonresponse: it-client"
+        },
+        {
+          "slide": "ppt/slides/slide23.xml",
+          "shapes": [
+            {
+              "text": "Appendix: Expected-deny network nonresponse: management-client",
+              "bounds_emu": [
+                502920,
+                320040,
+                11155680,
+                822960
+              ],
+              "outside_slide": false
+            },
+            {
+              "text": "",
+              "bounds_emu": [
+                594360,
+                1280160,
+                10972800,
+                3840480
+              ],
+              "outside_slide": false
+            }
+          ],
+          "text": "Appendix: Expected-deny network nonresponse: management-client"
+        }
+      ],
+      "limitation": "Structural checks only; no native PPTX rendering or font-layout validation."
+    }
+  },
+  "svg": {
+    "architecture.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "1020",
+      "height": "450",
+      "viewBox": "0 0 1020 450"
+    },
+    "metric-01.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "552.96pt",
+      "viewBox": "0 0 720 552.96"
+    },
+    "metric-02.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "552.96pt",
+      "viewBox": "0 0 720 552.96"
+    },
+    "metric-03.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "552.96pt",
+      "viewBox": "0 0 720 552.96"
+    },
+    "metric-04.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "252pt",
+      "viewBox": "0 0 720 252"
+    },
+    "metric-05.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "252pt",
+      "viewBox": "0 0 720 252"
+    },
+    "metric-06.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "252pt",
+      "viewBox": "0 0 720 252"
+    },
+    "metric-07.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "252pt",
+      "viewBox": "0 0 720 252"
+    },
+    "metric-08.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "252pt",
+      "viewBox": "0 0 720 252"
+    },
+    "outcomes-allow-it-client.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "432pt",
+      "viewBox": "0 0 720 432"
+    },
+    "outcomes-allow-management-client.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "432pt",
+      "viewBox": "0 0 720 432"
+    },
+    "outcomes-deny-guest-client.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "518.4pt",
+      "viewBox": "0 0 720 518.4"
+    },
+    "outcomes-deny-it-client.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "252pt",
+      "viewBox": "0 0 720 252"
+    },
+    "outcomes-deny-management-client.svg": {
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "width": "720pt",
+      "height": "252pt",
+      "viewBox": "0 0 720 252"
+    }
+  },
+  "png": {
+    "architecture.png": {
+      "width": 2176,
+      "height": 960,
+      "channels": 4
+    },
+    "metric-01.png": {
+      "width": 1600,
+      "height": 1228,
+      "channels": 4
+    },
+    "metric-02.png": {
+      "width": 1600,
+      "height": 1228,
+      "channels": 4
+    },
+    "metric-03.png": {
+      "width": 1600,
+      "height": 1228,
+      "channels": 4
+    },
+    "metric-04.png": {
+      "width": 1600,
+      "height": 560,
+      "channels": 4
+    },
+    "metric-05.png": {
+      "width": 1600,
+      "height": 560,
+      "channels": 4
+    },
+    "metric-06.png": {
+      "width": 1600,
+      "height": 560,
+      "channels": 4
+    },
+    "metric-07.png": {
+      "width": 1600,
+      "height": 560,
+      "channels": 4
+    },
+    "metric-08.png": {
+      "width": 1600,
+      "height": 560,
+      "channels": 4
+    },
+    "outcomes-allow-it-client.png": {
+      "width": 1600,
+      "height": 960,
+      "channels": 4
+    },
+    "outcomes-allow-management-client.png": {
+      "width": 1600,
+      "height": 960,
+      "channels": 4
+    },
+    "outcomes-deny-guest-client.png": {
+      "width": 1600,
+      "height": 1152,
+      "channels": 4
+    },
+    "outcomes-deny-it-client.png": {
+      "width": 1600,
+      "height": 560,
+      "channels": 4
+    },
+    "outcomes-deny-management-client.png": {
+      "width": 1600,
+      "height": 560,
+      "channels": 4
+    }
+  },
+  "csv": {
+    "connection-outcomes.csv": {
+      "rows": 54,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "success",
+        "failure",
+        "error",
+        "skipped",
+        "attempted",
+        "success_pct"
+      ],
+      "inconsistent_rows": []
+    },
+    "metric-01.csv": {
+      "rows": 16,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "n",
+        "mean",
+        "median",
+        "min",
+        "max",
+        "sample_sd"
+      ],
+      "inconsistent_rows": []
+    },
+    "metric-02.csv": {
+      "rows": 16,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "n",
+        "mean",
+        "median",
+        "min",
+        "max",
+        "sample_sd"
+      ],
+      "inconsistent_rows": []
+    },
+    "metric-03.csv": {
+      "rows": 16,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "n",
+        "mean",
+        "median",
+        "min",
+        "max",
+        "sample_sd"
+      ],
+      "inconsistent_rows": []
+    },
+    "metric-04.csv": {
+      "rows": 6,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "n",
+        "mean",
+        "median",
+        "min",
+        "max",
+        "sample_sd"
+      ],
+      "inconsistent_rows": []
+    },
+    "metric-05.csv": {
+      "rows": 6,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "n",
+        "mean",
+        "median",
+        "min",
+        "max",
+        "sample_sd"
+      ],
+      "inconsistent_rows": []
+    },
+    "metric-06.csv": {
+      "rows": 6,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "n",
+        "mean",
+        "median",
+        "min",
+        "max",
+        "sample_sd"
+      ],
+      "inconsistent_rows": []
+    },
+    "metric-07.csv": {
+      "rows": 6,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "n",
+        "mean",
+        "median",
+        "min",
+        "max",
+        "sample_sd"
+      ],
+      "inconsistent_rows": []
+    },
+    "metric-08.csv": {
+      "rows": 6,
+      "columns": [
+        "policy",
+        "source",
+        "protocol",
+        "expected",
+        "n",
+        "mean",
+        "median",
+        "min",
+        "max",
+        "sample_sd"
+      ],
+      "inconsistent_rows": []
+    }
+  },
+  "json": {
+    "build-manifest.json": {
+      "type": "dict",
+      "keys": [
+        "built_at_utc",
+        "environment",
+        "input_sha256",
+        "dependencies",
+        "mapping",
+        "outputs_sha256"
+      ]
+    },
+    "summary.json": {
+      "type": "list",
+      "keys": null
+    }
+  },
+  "inputs_unchanged": true,
+  "input_sha256": {
+    "final-report.pdf": "163a752d1388ae838945dd34c9f40a1300536b44141609bf9ca9e6aece38eb2d",
+    "summary.json": "a022996b141510dca351ca8e2a33f05bc5eb328f3b89bb6aa9c9fe64b6a0675a",
+    "metric-08.svg": "f7d180554d4340d3a406119d819df46977d56f4d0a46859efbfcdb040ba91f74",
+    "final-report.md": "b965610ddd4b59859d4f676d9b63823e031515fb2ae341390dffb8f97f520170",
+    "connection-outcomes.csv": "5370efff0a772a29cabc269a83be132750fc8ffaa5d70b927716efaef1bf0aaf",
+    "metric-05.csv": "2df1c9ea3071773a0af2dfd023738237196ebdf3d79d8ff30aa9ce02396006ba",
+    "presentation.pdf": "ec71602cc8bf2bcc6e83fcb5e6a53379b9892ad803b35efb3445891b4d094917",
+    "metric-04.csv": "65561bbf61dcd65b6a94016c3fa2d572a368eca8d28c6c366632a76cb1caf2e7",
+    "metric-06.csv": "45a8401732a7a26c58d1fda56553f4f5f83d2dedaf63d02eb19be32e20d2c91b",
+    "metric-07.csv": "2107344f3a27a7284df707e1c4396793ad5b8ce20a48df473ccc91651766d66a",
+    "455 Template.pptx": "9daa8a39d846900b2a34f3402cffbf0c322a27568b202a16f8980ddc7f57379c",
+    "metric-03.csv": "72e5e830a0122d7cfcbfe7ced03028ea722a8fdeb53f67af890dbcfcb406a67c",
+    "metric-08.png": "ed7d23d6c5140b68efc837ac567fe570b35cfe799553ab972ad608be0e947b82",
+    "build-manifest.json": "a2113c182c582e57450041ca999e70f47cea7ffe103e9628b97252966b95d652",
+    "metric-02.csv": "07863479259267ac6802b2d1234d54ff57b52dcbd789b2112e17917216bc1d9c",
+    "metric-01.csv": "b1b5a1c3e83b834ffa7506cb4e04513bfbdd170f55e079e88e97774ce5d6536e",
+    "architecture.svg": "0031d05a434e2dbad9f0c311874a893aa42adef0601c2cefbbed69dd7105bab9",
+    "outcomes-deny-guest-client.png": "38d4cd82db8454e8db57bbfea493105e57470ea205c0c9e6f568f04715b3c698",
+    "metric-07.png": "3a453e47283cecb58a7f1dc2eabf73ce5bb896868ec87a8eba1af4804cc29784",
+    "metric-06.png": "a5fdf57a3098e503d4fc44f914c4500e57dc07f3a0082cb39be3b053490b6b23",
+    "outcomes-allow-management-client.svg": "bd176c5ddcdcca80f7f80369104dd23d239d74ef571fee96a09086c4fa9d6e38",
+    "metric-04.png": "0a562ba76a762e676d1b777e837086e28ba52d0f8018043a881ed0b9cf7eec43",
+    "metric-05.png": "1ce0d2bc96c5a0d705b750e85e4bd71c23b7071c30637a5a141acb653eadd61c",
+    "presentation.pptx": "f350c48bb0bee7ecd8634d0ad2e35d36de780fd613217283c0a5a922cf27e8b3",
+    "outcomes-allow-it-client.png": "9138788092f08291b550171936e15c66e53cf8ff3c386054db9d78a988a87725",
+    "metric-01.png": "95f718f2e87280776f686958edc2ca5bb6892ab91343f508be97eba8fd566114",
+    "outcomes-deny-management-client.svg": "2a98dbf25a181ba3a852276be8c358aa263d959b37be3e0ab54f2eca0b52bd21",
+    "outcomes-deny-it-client.png": "7e273662abe832bc1f7d42bd5676c5f3660f34781f1fba5b5f0b119ec0d4c6e2",
+    "metric-02.png": "df797e1b81dc598192fa3ce72746e8f1f7244ac881562aacc45063979455e107",
+    "metric-03.png": "b7dc8c2f4e8a0bfab579b9787dd77dc06b98cb0596fd19a2477022e536dbb633",
+    "metric-08.csv": "7113e28a42fbdc0d1e8300690894b1e4ff607b7ee0ef927dab6d61e21719e360",
+    "metric-03.svg": "89ed1112ec7bb9c553a40c85081ea7fae9bae720219a66a73006cd63b72096b9",
+    "metric-02.svg": "ebbfea95b46e223972e9ae976e613c660dacd93784d3274b2cd19751fc43e218",
+    "outcomes-deny-it-client.svg": "261434dc3600a7852b805d7507194b0313d0fe22b2011f822970f4bbf3dca771",
+    "outcomes-deny-management-client.png": "5d2a20916b450b05d974970972d7aaa357c187c049d61d2620f866ab0bb30710",
+    "metric-01.svg": "566dbc9e8b9975593c3c3d0ae0d7c6ca3a060a615acab0130e42b1d3c34afeca",
+    "outcomes-allow-it-client.svg": "70892526eb095547b96cc9459922b8b03b633944dd56658e8d1e20b58726cef7",
+    "metric-05.svg": "03ab60bf6dead1ce7102a0205438508cf9029b7256997c30343e9b75133ed3ed",
+    "metric-04.svg": "fb437c44661d7c3b61c6d5dff1222f7fac0ee0be804835c2697074a1652cd768",
+    "outcomes-allow-management-client.png": "8e6a8e6e7f5a91a77a952d400a89b8c8be8042b1e74bb29594452ebfb56852b2",
+    "metric-06.svg": "a78325e0354e843ffeb445441a2586edd068427614620dab32f633800ea2f00c",
+    "metric-07.svg": "05381ceb8181d2e0c30ba025781fe0cc88b78f1f446f9017bd12ee11c3d88ace",
+    "455 Template.pdf": "853a57e1c22d2e6bcfe0919398c359fc99b5432e81f6b12749e2b5375d9112bd",
+    "architecture.png": "49344c22946d7851b30afa59207fc4a78e6a4b5b32bf077ab9670dfb229e8537",
+    "outcomes-deny-guest-client.svg": "945aa10166868687e1428854b1da7c74533536e1eed42d77859dedb0c87e95e3"
+  }
+}

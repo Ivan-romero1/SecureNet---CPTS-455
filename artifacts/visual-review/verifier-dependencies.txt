@@ -1,0 +1,2 @@
+Verification-only dependency (not part of deliverable build):
+PyMuPDF==1.28.2

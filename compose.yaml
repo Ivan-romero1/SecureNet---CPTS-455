@@ -106,27 +106,38 @@ services:
     depends_on: [router]
 
 networks:
+  # Docker internal bridge rules can drop off-subnet frames before the router.
+  # Keep L2 segments separate, with no host IPv4 gateway and no outbound NAT.
+  # The router's default-DROP firewall is the inter-segment enforcement point.
   it:
     driver: bridge
-    internal: true
+    driver_opts:
+      com.docker.network.bridge.inhibit_ipv4: "true"
+      com.docker.network.bridge.enable_ip_masquerade: "false"
     enable_ipv6: false
     ipam:
       config: [{subnet: 10.10.10.0/24, gateway: 10.10.10.254}]
   server:
     driver: bridge
-    internal: true
+    driver_opts:
+      com.docker.network.bridge.inhibit_ipv4: "true"
+      com.docker.network.bridge.enable_ip_masquerade: "false"
     enable_ipv6: false
     ipam:
       config: [{subnet: 10.10.20.0/24, gateway: 10.10.20.254}]
   management:
     driver: bridge
-    internal: true
+    driver_opts:
+      com.docker.network.bridge.inhibit_ipv4: "true"
+      com.docker.network.bridge.enable_ip_masquerade: "false"
     enable_ipv6: false
     ipam:
       config: [{subnet: 10.10.30.0/24, gateway: 10.10.30.254}]
   guest:
     driver: bridge
-    internal: true
+    driver_opts:
+      com.docker.network.bridge.inhibit_ipv4: "true"
+      com.docker.network.bridge.enable_ip_masquerade: "false"
     enable_ipv6: false
     ipam:
       config: [{subnet: 10.10.40.0/24, gateway: 10.10.40.254}]

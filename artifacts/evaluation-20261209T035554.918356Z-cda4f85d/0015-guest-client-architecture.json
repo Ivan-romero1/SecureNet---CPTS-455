@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-09T03:55:56.813434+00:00",
+  "finished_utc": "2026-12-09T03:55:56.927985+00:00",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "compose.yaml",
+    "exec",
+    "-T",
+    "guest-client",
+    "uname",
+    "-m"
+  ],
+  "exit_code": 0,
+  "stdout": "aarch64\n",
+  "stderr": "",
+  "host_timeout": false,
+  "wall_time_s": 0.11457429100119043,
+  "raw_log": "0015-guest-client-architecture.json"
+}

@@ -1,0 +1,117 @@
+[
+  {
+    "timestamp_utc": "2026-12-09T04:00:37.425129+00:00",
+    "command": [
+      "sw_vers"
+    ],
+    "exit_code": 0,
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.3\nBuildVersion:\t\t25D125\n",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:37.428696+00:00",
+    "command": [
+      "uname",
+      "-m"
+    ],
+    "exit_code": 0,
+    "stdout": "arm64\n",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:37.431916+00:00",
+    "command": [
+      "sysctl",
+      "-n",
+      "hw.memsize"
+    ],
+    "exit_code": 0,
+    "stdout": "25769803776\n",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:37.433869+00:00",
+    "command": [
+      "sysctl",
+      "-n",
+      "hw.ncpu"
+    ],
+    "exit_code": 0,
+    "stdout": "10\n",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:37.810642+00:00",
+    "command": [
+      "docker",
+      "info",
+      "--format",
+      "{{json .}}"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"ServerVersion\": \"28.5.2\",\n  \"KernelVersion\": \"6.12.54-linuxkit\",\n  \"OperatingSystem\": \"Docker Desktop\",\n  \"OSType\": \"linux\",\n  \"Architecture\": \"aarch64\",\n  \"NCPU\": 10,\n  \"MemTotal\": 16748421120,\n  \"Driver\": \"overlayfs\",\n  \"CgroupVersion\": \"2\"\n}",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:37.918303+00:00",
+    "command": [
+      "docker",
+      "exec",
+      "securenet-lab-web-1",
+      "caddy",
+      "version"
+    ],
+    "exit_code": 0,
+    "stdout": "v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=\n",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:37.977383+00:00",
+    "command": [
+      "docker",
+      "exec",
+      "securenet-lab-iperf-1",
+      "iperf3",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "iperf 3.17.1 (cJSON 1.7.15)\nLinux iperf 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64\nOptional features available: CPU affinity setting, TCP congestion algorithm setting, sendfile / zerocopy, socket pacing, authentication, bind to device, support IPv4 don't fragment, POSIX threads\n",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:38.036679+00:00",
+    "command": [
+      "docker",
+      "exec",
+      "securenet-lab-router-1",
+      "iptables",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "iptables v1.8.11 (nf_tables)\n",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:38.095133+00:00",
+    "command": [
+      "docker",
+      "exec",
+      "securenet-lab-router-1",
+      "uname",
+      "-a"
+    ],
+    "exit_code": 0,
+    "stdout": "Linux router 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64 Linux\n",
+    "stderr": ""
+  },
+  {
+    "timestamp_utc": "2026-12-09T04:00:38.408923+00:00",
+    "command": [
+      "/Applications/Wireshark.app/Contents/MacOS/tshark",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "TShark (Wireshark) 4.6.8 (v4.6.8-0-ge677bf052328).\n\nCopyright 1998-2026 Gerald Combs <gerald@wireshark.org> and contributors.\nLicensed under the terms of the GNU General Public License (version 2 or later).\nThis is free software; see the file named COPYING in the distribution. There is\nNO WARRANTY; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\nCompile-time info:\n Bit width: 64-bit\n  Compiler: Clang 17.0.0 (clang-1700.0.13.5)\n      GLib: 2.86.3\n With:\n  +brotli                     +MaxMind\n  +Gcrypt 1.12.2              +nghttp2 1.65.0\n  +GnuTLS 3.8.13 and PKCS#11  +nghttp3 1.9.0\n  +Kerberos (MIT)             +PCRE2 10.45 2025-02-05\n  +libpcap                    +Snappy 1.2.2\n  +libsmi 0.4.8               +xxhash 0.8.3\n  +libxml2 2.15.1             +zlib 1.2.12\n  +Lua 5.4.7                  +zlib-ng 2.2.4\n  +LZ4 1.10.0                 +Zstandard 1.5.7\n Without:\n  -POSIX capabilities\n\nRuntime info:\n      OS: macOS 26.3, build 25D125 (Darwin 25.3.0)\n     CPU: Apple M4\n  Memory: 24576 MB of physical memory\n    GLib: 2.86.3\n  Locale: LC_TYPE=C.UTF-8\n Plugins: supported, 0 loaded\n With:\n  +brotli 1.2.0            +libsmi 0.4.8            +xxhash 803\n  +c-ares 1.34.6           +LZ4 1.10.0              +zlib 1.2.12\n  +Gcrypt 1.12.2           +nghttp2 1.65.0          +Zstandard 1.5.7\n  +GnuTLS 3.8.13           +nghttp3 1.9.0\n  +libpcap 1.10.1          +PCRE2 10.45 2025-02-05\n",
+    "stderr": ""
+  }
+]

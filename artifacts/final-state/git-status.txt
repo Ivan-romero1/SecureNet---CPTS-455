@@ -1,0 +1,30 @@
+git status --short
+exit=0
+ M .gitignore
+ M README.md
+ M client/Dockerfile
+ M compose.yaml
+ M router/scripts/router-entrypoint.sh
+ M test_lab.py
+?? analyze_packets.py
+?? build_deliverables.py
+?? deliverables/
+?? demo.py
+?? diagnose.py
+?? docs/BUILD.md
+?? docs/DEMO.md
+?? docs/PACKET-ANALYSIS.md
+?? docs/REPORT-NOTES.md
+?? docs/RUNTIME-RESULTS.md
+?? docs/branch-assessment.md
+?? docs/snapshot-manifest.json
+?? evaluation.py
+?? make_evidence_page.py
+?? prepare_fixture.py
+?? requirements-deliverables.txt
+?? test_demo.py
+?? test_evaluation.py
+?? test_validate_results.py
+?? validate_results.py
+?? verify_deliverables.py
+?? verify_isolation.py

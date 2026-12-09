@@ -1,0 +1,12 @@
+['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '--headless', '--user-data-dir=/var/folders/83/v3yzlx1513538xhx901rkdh40000gn/T/securenet-chrome-lbkxzp28', '--no-pdf-header-footer', '--timeout=10000', '--print-to-pdf=/Users/warrenchristian/Developer/securenet-2026-12-08/project/deliverables/455 Template.pdf', 'file:///Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-huzbky9j/455%20Template.pptx.qlpreview/PrintPreview.html']
+[44564:1336962:1208/204051.139412:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44564:1337042:1208/204051.139662:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44564:1336962:1208/204051.141432:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44564:1337042:1208/204051.141488:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44564:1336962:1208/204051.146655:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44564:1337042:1208/204051.146725:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44564:1336962:1208/204051.165881:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44564:1337042:1208/204051.165915:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[44558:1336890:1208/204051.260500:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:179] Invalid first_paint 0.037 s for first_image_paint 0.031 s
+606706 bytes written to file /Users/warrenchristian/Developer/securenet-2026-12-08/project/deliverables/455 Template.pdf

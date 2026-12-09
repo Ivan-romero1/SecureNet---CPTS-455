@@ -1,19 +1,70 @@
 # SecureNet — CPTS 455
 
-This repository is a small Docker lab for learning and checking routed firewall
-rules between IT, management, server, and guest networks. It is scaffolding for
-experiments—not a finished enterprise network, production firewall, or VLAN lab.
+This repository is a Docker lab for measuring routed firewall rules between IT,
+management, server, and guest networks, including real HTTP/3 over QUIC.
+It is a controlled teaching experiment, not a production firewall or VLAN lab.
 
 The [original project proposal](docs/project-proposal.pdf) describes the team's
-goals and initial VM-based plan. The Docker scaffolding below is a starting
-point for that work, not a completed implementation of the proposal.
+goals and initial VM-based plan. Docker results and the incomplete VM assets are
+assessed separately in [the branch assessment](docs/branch-assessment.md).
 
 **Know the current limits:** the default router is a Linux container; it is not
 OPNsense and the optional OPNsense setup is not integrated with this lab.
-Caddy is configured for HTTP/3, but the stock client curl usually has no HTTP/3
-support. The test reports `SKIP` for QUIC in that case; HTTP/3 policy is not
-fully tested or implemented by the default client. Docker bridges here are
-separate networks, not VLAN-tagged links.
+The client builds curl 8.23.0 with ngtcp2/GnuTLS and HTTP/3 support natively
+on ARM64. Tests require negotiated version `3`, not HTTP/2 fallback.
+Docker bridges here are separate networks, not VLAN-tagged links.
+Instructor acceptance of a Docker substitute for VirtualBox/OPNsense/802.1Q
+is still a submission decision; no approval is assumed.
+
+## Final evaluation and demo
+
+```sh
+python3 prepare_fixture.py
+python3 lab.py config
+python3 lab.py up
+python3 -m unittest -v
+python3 demo.py
+python3 evaluation.py
+```
+
+The demo is the normal live-presentation entry point; see
+[the walkthrough](docs/DEMO.md). It saves small packet captures and explicit
+protocol/counter evidence. Evaluation takes several minutes and writes 222
+trials to a unique `artifacts/evaluation-*` directory. Both restore segmented
+policy. Run them serially with exclusive use of the lab.
+
+Final report, presentation, architecture, graphs and tables are generated under
+`deliverables/`. The report identifies its exact source dataset. Original
+failure captures and host-rule evidence are in `artifacts/diagnosis/`; the
+post-fix handshake is in `artifacts/diagnosis-20261209T035405Z/`.
+To reproduce the download fixture, `prepare_fixture.py` writes exactly
+8,388,608 bytes with SHA-256
+`05bf98809cea0b50c341aeca895653a9d6e8389dcb3ffca4a2e5dd4df2ce2582`.
+
+### Recorded run and presentation files
+
+The measured run is `artifacts/evaluation-20261209T035554.918356Z-cda4f85d/`:
+222 trials, 150 authorized successes and 72 expected denials, with no skips.
+`python3 validate_results.py artifacts/evaluation-20261209T035554.918356Z-cda4f85d`
+rechecks its raw evidence offline without altering the measurements.
+
+The team's supplied presentation is `455 Template.pptx`. Its revised project
+copy is `deliverables/455 Template.pptx`; use this deck for the presentation.
+The automatically generated `presentation.pptx`/`presentation.pdf` remain
+reference drafts, rather than replacements for the team's template.
+The original supplied template is preserved at
+`artifacts/existing-slides/455 Template.original.pptx`.
+
+Packet analysis: `docs/PACKET-ANALYSIS.md`.
+The checked-in evidence snapshot contains only this synthetic lab's test
+traffic. Its raw CSVs, packet captures and command logs support the report;
+new capture sessions should likewise avoid credentials or personal payloads.
+Additional guest-isolation checks: `python3 verify_isolation.py`.
+Report build instructions: `docs/BUILD.md`.
+Measured-results screenshot: `artifacts/screenshots/`.
+All work and running Compose services use
+`/Users/warrenchristian/Developer/securenet-2026-12-08/project`;
+the starting Documents snapshot is preserved separately.
 
 ## 1. Install the prerequisites
 
@@ -127,7 +178,10 @@ You may see this explicit limitation:
 SKIP: curl lacks a compiled-in HTTP/3 feature; QUIC checks are unavailable, not passed.
 ```
 
-That is expected with the stock client image: it is not a QUIC pass. The test
+That indicates a stale or substituted client image: it is not a QUIC pass.
+Rebuild the clients with `docker compose build it-client management-client guest-client`
+and recreate them with `docker compose up -d --no-deps it-client management-client guest-client`.
+`demo.py` fails if HTTP/3 is unavailable. The smoke test
 changes policies while running and always leaves the lab in `segmented` policy.
 
 ## 5. Stop the lab
@@ -149,11 +203,29 @@ volumes or files in `artifacts/`.
 
 ## What the lab connects
 
-Each network is a separate internal Docker bridge. The router container has an
+Each network is a separate Docker bridge. The router container has an
 interface on each network and applies Linux forwarding rules. Endpoints have
 routes through the router so their inter-network traffic crosses those rules.
 These are **not VLANs**, and the lab is not a host-security boundary: a Docker
-host administrator can bypass container policy.
+host administrator can bypass container policy. Endpoints also retain
+`NET_ADMIN` for route setup and `NET_RAW`; adversarial use of these privileges
+is outside the tested isolation model.
+
+The bridges use `inhibit_ipv4=true` (no host gateway address) and
+`enable_ip_masquerade=false` (no lab-subnet outbound masquerading). The router
+has no default route. Docker's host-local-source NAT rules may still exist.
+These settings are not equivalent to `internal:true` for hostile privileged
+endpoints. Normal cross-segment paths are enforced by the router's unchanged
+default-DROP firewall, with guest denial verified by packets and counters.
+
+**Why not `internal:true`?** On this Docker Desktop host, bridge netfilter sent
+off-subnet client frames through Docker's internal-network isolation rule
+before delivery to the router. Client SYNs were captured but router/web
+captures were empty. A host isolation DROP counter rose by two per probe.
+The fix changes only lab bridge settings and removes the router's external
+default route; no global Docker firewall rules are changed.
+Run `python3 diagnose.py` to reproduce a three-point capture of a bounded
+HTTPS probe.
 
 | Network | Subnet | Router | Endpoint |
 |---|---|---|---|
@@ -240,7 +312,37 @@ python3 lab.py test
 python3 lab.py capture stop
 ```
 
-## Optional: sample measurements
+## Repeatable performance evaluation
+
+```sh
+python3 prepare_fixture.py
+python3 evaluation.py --allowed-trials 5 --denied-trials 3
+```
+
+The 54 policy/client/protocol combinations cover baseline, segmented and
+block-quic; IT, management and guest; HTTP/1.1, HTTP/2, HTTP/3, TCP/80,
+TCP iperf and UDP iperf. Every allowed HTTPS trial must return HTTP 200,
+the requested negotiated version, and all 8 MiB. TCP/80 must return a 308
+redirect in baseline, and fail in segmented/block-quic. Guests remain denied
+under every policy. Expected nonresponses are not counted as successful
+connections.
+
+Raw `results.csv`, `results.json`, `metadata.json` and per-command JSON logs
+record endpoints, exact commands, errors, versions and counters. Successful
+HTTP TTFB and total time include a fresh connection/TLS exchange; application
+throughput is bytes divided by total seconds. It is separate from TCP iperf
+receiver bits/second. UDP iperf uses 10 Mbit/s for five seconds and records
+receiver loss and jitter; its guest failure is a denied TCP control connection,
+not a measurement of 100% UDP data loss. QUIC wire packet-loss rates are not
+inferred from encrypted captures or TCP retransmissions.
+
+These are short serial trials on one shared Docker Desktop host, with policy
+order fixed and no injected loss. They establish repeatability and policy
+behavior, not statistical proof of relative protocol performance or hardware
+wire speed. Do not run captures or other experiments concurrently with a
+performance evaluation.
+
+## Legacy exploratory measurements
 
 `measure` writes a timestamped CSV under `artifacts/` (for example,
 `artifacts/measurements-20261118T120000Z.csv`). Current samples cover TCP HTTP
@@ -268,8 +370,8 @@ python3 lab.py measure
   `docker compose logs --tail 50 router web iperf`
 - **Guest curl times out:** that is the expected denied-access result. IT curl
   should return the fixture text.
-- **HTTP/3 says `SKIP`:** expected with the stock client curl; it means QUIC
-  was not tested, not that it passed.
+- **HTTP/3 says `SKIP`:** rebuild/recreate the clients from this Dockerfile.
+  It means QUIC was not tested, not that it passed.
 - **Docker cannot create a network:** a VPN or another Docker network may
   already use one of the lab subnets. Ask your course team before changing
   subnets; the addresses are referenced in several files and scripts.
@@ -278,7 +380,8 @@ python3 lab.py measure
 - **Port 10443:** this is only for the separate optional OPNsense GUI, not the
   normal lab web service.
 
-The lab has been exercised on macOS with OrbStack. Windows and Linux host
+The revised lab has been exercised on Apple Silicon macOS with Docker Desktop
+(`desktop-linux`). Windows and Linux host
 setups have not been verified here, so this guide does not promise identical
 behavior on every machine.
 

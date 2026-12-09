@@ -1,0 +1,236 @@
+PAGE 1
+ 
+ 
+SECURE NET // 2026
+TCP / QUIC LAB
+Secure Net
+By: Warren Christian, Ivan Romero, Logan Pooran
+Network segmentation, firewall automation
+and measured protocol behavior
+
+
+PAGE 2
+Problem and Motivation
+Separate roles. Verify boundaries.
+Enterprise users, servers and guests need different access.
+A firewall rule is only useful if permitted traffic works and denied
+traffic stops.
+TCP HTTPS and QUIC use different transports—test both explicitly.
+Question: can we enforce access policy while preserving authorized application traffic?
+
+
+PAGE 3
+01 // MOTIVATION
+Why Segmentation Matters
+• Unauthorized access between network segments
+• Risks associated with unrestricted internal communication
+• Importance of network isolation and firewall policies
+• Controlling access based on network roles
+
+
+PAGE 4
+02 // OBJECTIVES
+Project Objectives
+• Implement four routed network segments with role-based firewall policies
+• Control inter-network communication
+• Verify permitted and denied traffic
+• Investigate TCP HTTPS and HTTP/3 over QUIC under firewall policies
+• Automate network testing
+
+
+PAGE 5
+03 // IMPLEMENTED TOPOLOGY
+Network Architecture
+Docker adaptation • four untagged bridges
+Linux router / iptables
+.1 gateway on each subnet
+│
+IT
+10.10.10.0/24
+Client .10
+│
+SERVERS
+10.10.20.0/24
+Web .10 / iperf .11
+│
+MANAGEMENT
+10.10.30.0/24
+Client .10
+│
+GUEST
+10.10.40.0/24
+Client .10
+──────────────────────────────────────────────────
+───────
+No tagged VLANs, OPNsense or WAN client tested. No host bridge IPv4 gateway or router default route.
+
+
+PAGE 6
+Workloads and Measurement Method
+HTTP / APPLICATION
+Fresh connections; 8 MiB per transfer; HTTP/1.1, HTTP/2 and HTTP/3.
+Record negotiated version, bytes, TTFB and application throughput.
+TCP + UDP / TRANSPORT
+iperf: one stream, five seconds. UDP offers 10 Mbit/s.
+Record receiver throughput, UDP loss and jitter separately.
+REPETITIONS / OWNERSHIP
+IT + management: five trials per allowed cell; denied cells: three.
+Warren: performance monitoring, packet evidence and interpretation.
+Policies ran serially: baseline → segmented → block-quic. Descriptive results; no significance claim.
+
+
+PAGE 7
+Policy Matrix
+Expected behavior for the measured endpoints
+Source → service
+Baseline
+Segmented
+Block-quic
+IT / mgmt → TCP 443
+Allow
+Allow
+Allow
+IT / mgmt → UDP 443
+Allow
+Allow
+Deny
+IT / mgmt → TCP 80
+308 redirect
+Deny
+Deny
+IT / mgmt → iperf
+Allow
+Allow
+Allow
+Guest → tested services
+Deny
+Deny
+Deny
+Baseline is not an unrestricted network: guest denial remains in every policy.
+
+
+PAGE 8
+05 // TROUBLESHOOTING
+Original HTTPS Failure → Repair
+BEFORE
+Client sent SYN + retry.
+Router forwarding stayed at zero.
+Host isolation DROP: 46 → 48.
+AFTER
+Changed lab bridge settings.
+Removed router default route.
+TCP handshake reached the server.
+Root cause: a Docker host bridge-path drop before the lab router.
+Default DROP and guest denial stayed intact. The repair changes host-isolation semantics.
+
+
+PAGE 9
+06 // FUNCTIONAL RESULTS
+All 222 Trials Matched Policy
+150 / 150
+Authorized successes
+72 / 72
+Expected denials
+20 / 20
+Real HTTP/3 transfers
+Block-quic: 20 TCP HTTPS successes; all 6 authorized HTTP/3 attempts denied.
+Every permitted HTTP/3 transfer negotiated version 3 and returned 8,388,608 bytes.
+Zero skips, fallbacks, unexpected successes or allowed-path timeouts.
+Expected denials are correct policy outcomes—not successful connections.
+
+
+PAGE 10
+07 // WARREN · PERFORMANCE
+Fresh-Connection TTFB
+IT client medians • milliseconds • n = 5 per successful cell
+Application
+Baseline
+Segmented
+Block-quic
+HTTP/1.1
+2.152
+2.012
+1.755
+HTTP/2
+2.062
+2.146
+2.130
+HTTP/3
+2.582
+2.352
+Denied
+These small samples describe this host and workload.
+They do not establish statistical firewall overhead or general protocol superiority.
+TTFB includes fresh-connection/application work; it is not pure path RTT. Full client tables accompany the deck.
+
+
+PAGE 11
+08 // WARREN · PERFORMANCE
+Throughput and UDP Loss
+IT medians • n = 5 per successful cell • keep measurement layers separate
+Metric
+Baseline
+Segmented
+Block-quic
+HTTP/1.1 · Mbit/s
+4,245.784
+4,467.967
+4,931.212
+HTTP/3 · Mbit/s
+3,482.557
+3,148.581
+Denied
+TCP iperf receiver · Gbit/s
+78.481
+79.395
+78.657
+UDP: 0 / 129,554 datagrams lost across 30 authorized trials.
+10 Mbit/s offered for 5 s, one stream: no observed loss at light load.
+The 78–79 Gbit/s TCP path is virtual memory/networking—not physical NIC capacity.
+HTTP application throughput is not TCP iperf throughput. Guest UDP control failures provide no UDP loss rate.
+
+
+PAGE 12
+09 // WARREN · PACKET EVIDENCE
+Packets Corroborate Enforcement
+Capture
+Frames
+Observed behavior
+baseline.pcap
+31–34
+IT QUIC Initial, both directions
+segmented.pcap
+37–40
+IT QUIC Initial, both directions
+segmented.pcap
+129–133
+Guest TCP / QUIC: ingress only
+block-quic.pcap
+33–34
+IT QUIC: ingress only
+block-quic.pcap
+1 / 3 / 5
+TCP HTTPS handshake still routed
+18 / 18 demo probes passed with matching ACCEPT / DROP deltas.
+QUIC packets establish transport evidence; negotiated HTTP version + complete bytes establish HTTP/3 success.
+
+
+PAGE 13
+10 // CONCLUSION
+Scope, Limits and Short Demo
+WHAT WE ESTABLISHED
+A working Docker adaptation with verified TCP / QUIC policy behavior
+and reproducible application, transport and packet evidence.
+WHAT REMAINS OPEN
+VirtualBox / OPNsense / tagged VLANs / WAN were not tested.
+Instructor acceptance of the substitution remains unresolved.
+DEMO IN THREE STEPS
+Run python3 demo.py → inspect all 18 verdicts → open the three pcaps.
+Compare allowed QUIC with block-quic while TCP HTTPS still works.
+Next experiment: randomized repeats, controlled host load, saturation / injected loss, then validated VM equivalence.
+
+
+PAGE 14
+Questions & Next Steps
+ 
+Secure Net  //  Warren · Ivan · Logan

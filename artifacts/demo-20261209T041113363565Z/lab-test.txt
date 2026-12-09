@@ -1,0 +1,20 @@
+Client curl 8.23.0 (aarch64-unknown-linux-musl) libcurl/8.23.0 GnuTLS/3.8.14 zlib/1.3.2 brotli/1.2.1 zstd/1.6.0 libidn2/2.3.8 nghttp2/1.69.0 ngtcp2/1.22.1 nghttp3/1.13.1
+Starting from segmented policy; test always leaves segmented policy applied.
+FORWARD counters after allowed/denied smoke traffic:
+Chain FORWARD (policy DROP 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DROP       all  --  eth0   *      !10.10.10.0/24        0.0.0.0/0           
+       0        0 DROP       all  --  eth2   *      !10.10.20.0/24        0.0.0.0/0           
+       0        0 DROP       all  --  eth1   *      !10.10.30.0/24        0.0.0.0/0           
+       0        0 DROP       all  --  eth3   *      !10.10.40.0/24        0.0.0.0/0           
+  292587 9589785229 ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED
+       2      120 ACCEPT     tcp  --  eth0   *       10.10.10.0/24        10.10.20.10          tcp dpt:443
+       1     1228 ACCEPT     udp  --  eth0   *       10.10.10.0/24        10.10.20.10          udp dpt:443
+       2      120 ACCEPT     tcp  --  eth0   *       10.10.10.0/24        10.10.20.11          tcp dpt:5201
+       0        0 ACCEPT     udp  --  eth0   *       10.10.10.0/24        10.10.20.11          udp dpt:5201
+       2      120 ACCEPT     tcp  --  eth1   *       10.10.30.0/24        10.10.20.10          tcp dpt:443
+       0        0 ACCEPT     udp  --  eth1   *       10.10.30.0/24        10.10.20.10          udp dpt:443
+       0        0 ACCEPT     tcp  --  eth1   *       10.10.30.0/24        10.10.20.11          tcp dpt:5201
+       0        0 ACCEPT     udp  --  eth1   *       10.10.30.0/24        10.10.20.11          udp dpt:5201
+       6      360 DROP       all  --  *      *       10.10.40.0/24        0.0.0.0/0           
+PASS: required policy smoke checks completed

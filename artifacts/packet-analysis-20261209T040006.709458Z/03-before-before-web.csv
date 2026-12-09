@@ -1,0 +1,1 @@
+frame.number,frame.time_epoch,frame.len,frame.interface_id,sll.ifindex,sll.pkttype,ip.src,ip.dst,ip.ttl,tcp.stream,tcp.srcport,tcp.dstport,tcp.flags.syn,tcp.flags.ack,tcp.flags.reset,tcp.seq_raw,tcp.ack_raw,tcp.len,tcp.analysis.retransmission,udp.srcport,udp.dstport,quic.version,quic.long.packet_type,_ws.col.info

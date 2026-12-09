@@ -1,0 +1,15 @@
+['docker', 'exec', 'securenet-lab-iperf-1', 'sh', '-c', 'ip -br addr; ip route; ip neigh']
+exit=0
+lo               UNKNOWN        127.0.0.1/8 
+tunl0@NONE       DOWN           
+gre0@NONE        DOWN           
+gretap0@NONE     DOWN           
+erspan0@NONE     DOWN           
+ip_vti0@NONE     DOWN           
+ip6_vti0@NONE    DOWN           
+sit0@NONE        DOWN           
+ip6tnl0@NONE     DOWN           
+ip6gre0@NONE     DOWN           
+eth0@if56        UP             10.10.20.11/24 
+default via 10.10.20.1 dev eth0 
+10.10.20.0/24 dev eth0 proto kernel scope link src 10.10.20.11 

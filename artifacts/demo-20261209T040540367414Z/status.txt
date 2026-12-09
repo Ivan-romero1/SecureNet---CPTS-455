@@ -1,0 +1,7 @@
+NAME                                IMAGE                             COMMAND                  SERVICE             CREATED          STATUS          PORTS
+securenet-lab-guest-client-1        securenet-lab-guest-client        "/bin/sh /scripts/cl…"   guest-client        10 minutes ago   Up 10 minutes   
+securenet-lab-iperf-1               securenet-lab-iperf               "/bin/sh /scripts/se…"   iperf               11 minutes ago   Up 11 minutes   
+securenet-lab-it-client-1           securenet-lab-it-client           "/bin/sh /scripts/cl…"   it-client           10 minutes ago   Up 10 minutes   
+securenet-lab-management-client-1   securenet-lab-management-client   "/bin/sh /scripts/cl…"   management-client   10 minutes ago   Up 10 minutes   
+securenet-lab-router-1              securenet-lab-router              "/bin/sh /scripts/ro…"   router              11 minutes ago   Up 11 minutes   
+securenet-lab-web-1                 securenet-lab-web                 "/bin/sh /scripts/se…"   web                 11 minutes ago   Up 11 minutes   80/tcp, 443/tcp, 2019/tcp, 443/udp

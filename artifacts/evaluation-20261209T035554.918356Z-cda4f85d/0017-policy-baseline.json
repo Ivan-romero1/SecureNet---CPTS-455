@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-09T03:55:57.057611+00:00",
+  "finished_utc": "2026-12-09T03:55:57.231836+00:00",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "compose.yaml",
+    "exec",
+    "-T",
+    "router",
+    "/bin/sh",
+    "/scripts/set-policy.sh",
+    "baseline"
+  ],
+  "exit_code": 0,
+  "stdout": "Applied policy: baseline (FORWARD default DROP; conntrack flushed)\n",
+  "stderr": "conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.\n",
+  "host_timeout": false,
+  "wall_time_s": 0.17425208300119266,
+  "raw_log": "0017-policy-baseline.json"
+}

@@ -1,0 +1,4214 @@
+[
+  {
+    "policy": "baseline",
+    "source": "guest-client",
+    "protocol": "http1.1",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "guest-client",
+    "protocol": "http2",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "guest-client",
+    "protocol": "http3",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "guest-client",
+    "protocol": "http80",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "guest-client",
+    "protocol": "iperf_tcp",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "guest-client",
+    "protocol": "iperf_udp",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "it-client",
+    "protocol": "http1.1",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 3.217,
+        "median": 2.1519999999999997,
+        "min": 1.9940000000000002,
+        "max": 7.696,
+        "sample_sd": 2.5061242985933476
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 17.1086,
+        "median": 15.806000000000001,
+        "min": 14.9,
+        "max": 22.949,
+        "sample_sd": 3.30784443406881
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4019.6388475350604,
+        "median": 4245.78413260787,
+        "min": 2924.2609264020216,
+        "max": 4503.950604026846,
+        "sample_sd": 629.5719382428663
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "it-client",
+    "protocol": "http2",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.2144,
+        "median": 2.062,
+        "min": 2.022,
+        "max": 2.548,
+        "sample_sd": 0.23841832983225103
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 16.108,
+        "median": 16.299999999999997,
+        "min": 15.363999999999999,
+        "max": 16.512,
+        "sample_sd": 0.4682162961709046
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4169.065154541874,
+        "median": 4117.108220858896,
+        "min": 4064.2480620155043,
+        "max": 4367.929185108044,
+        "sample_sd": 123.99629256657785
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "it-client",
+    "protocol": "http3",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.5708,
+        "median": 2.5820000000000003,
+        "min": 2.195,
+        "max": 2.895,
+        "sample_sd": 0.2720040440875834
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 20.0062,
+        "median": 19.27,
+        "min": 18.887,
+        "max": 21.947000000000003,
+        "sample_sd": 1.3160405388892862
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 3365.6349814618898,
+        "median": 3482.5565127140635,
+        "min": 3057.769353442384,
+        "max": 3553.177529517657,
+        "sample_sd": 213.54504051473833
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "it-client",
+    "protocol": "http80",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 0.40540000000000004,
+        "median": 0.321,
+        "min": 0.314,
+        "max": 0.664,
+        "sample_sd": 0.15016424341367024
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 0.4566,
+        "median": 0.37,
+        "min": 0.35100000000000003,
+        "max": 0.758,
+        "sample_sd": 0.17223182052106398
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "it-client",
+    "protocol": "iperf_tcp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 5,
+        "mean": 78246.4116747992,
+        "median": 78480.60680224767,
+        "min": 75733.58235848109,
+        "max": 80066.21364496354,
+        "sample_sd": 1753.4633476427068
+      },
+      "tcp_sender_bps": {
+        "n": 5,
+        "mean": 78247.13126055387,
+        "median": 78481.35928164405,
+        "min": 75734.00835109441,
+        "max": 80067.0924611663,
+        "sample_sd": 1753.581500846331
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "it-client",
+    "protocol": "iperf_udp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_sd": 0.0
+      },
+      "udp_jitter_ms": {
+        "n": 5,
+        "mean": 0.10022284357519907,
+        "median": 0.04336512789498784,
+        "min": 0.017649063118702433,
+        "max": 0.35977293161403623,
+        "sample_sd": 0.14564657089466615
+      },
+      "udp_receiver_bps": {
+        "n": 5,
+        "mean": 9.999174164790423,
+        "median": 9.999192783427869,
+        "min": 9.99850236186766,
+        "max": 9.999770495749173,
+        "sample_sd": 0.0005187041128998634
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "management-client",
+    "protocol": "http1.1",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 1.9656,
+        "median": 1.657,
+        "min": 1.5610000000000002,
+        "max": 3.282,
+        "sample_sd": 0.7393526222310975
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 13.1508,
+        "median": 12.290000000000001,
+        "min": 12.085,
+        "max": 16.429,
+        "sample_sd": 1.8462526100184655
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 5172.12204047087,
+        "median": 5460.444589096826,
+        "min": 4084.780814413537,
+        "max": 5553.0710798510545,
+        "sample_sd": 615.6560621596577
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "management-client",
+    "protocol": "http2",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 1.9512,
+        "median": 1.908,
+        "min": 1.77,
+        "max": 2.1719999999999997,
+        "sample_sd": 0.18747053101754418
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 14.9772,
+        "median": 14.142999999999999,
+        "min": 13.018,
+        "max": 19.84,
+        "sample_sd": 2.757942657126866
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4582.333649269864,
+        "median": 4745.023262391289,
+        "min": 3382.5032258064516,
+        "max": 5155.08250115225,
+        "sample_sd": 691.767091260772
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "management-client",
+    "protocol": "http3",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.0362,
+        "median": 2.028,
+        "min": 1.938,
+        "max": 2.2300000000000004,
+        "sample_sd": 0.11852088423564873
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 18.4746,
+        "median": 17.991,
+        "min": 17.328,
+        "max": 21.334,
+        "sample_sd": 1.6247613055461407
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 3652.9090663880797,
+        "median": 3730.1352898671553,
+        "min": 3145.629699071904,
+        "max": 3872.856879039705,
+        "sample_sd": 290.36698530032436
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "management-client",
+    "protocol": "http80",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 0.3434,
+        "median": 0.317,
+        "min": 0.255,
+        "max": 0.484,
+        "sample_sd": 0.08662736288263656
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 0.38880000000000003,
+        "median": 0.34600000000000003,
+        "min": 0.29,
+        "max": 0.558,
+        "sample_sd": 0.10357943811394231
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "management-client",
+    "protocol": "iperf_tcp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 5,
+        "mean": 78035.92923201645,
+        "median": 77753.73997552006,
+        "min": 77135.77367774464,
+        "max": 78880.17026319916,
+        "sample_sd": 791.060418734065
+      },
+      "tcp_sender_bps": {
+        "n": 5,
+        "mean": 78039.81359851328,
+        "median": 77769.54305583965,
+        "min": 77136.66767565632,
+        "max": 78881.37916886031,
+        "sample_sd": 789.7342667377369
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "baseline",
+    "source": "management-client",
+    "protocol": "iperf_udp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_sd": 0.0
+      },
+      "udp_jitter_ms": {
+        "n": 5,
+        "mean": 0.059930756001797786,
+        "median": 0.0647380089889968,
+        "min": 0.02509748144635415,
+        "max": 0.10884364072278087,
+        "sample_sd": 0.032677483387969664
+      },
+      "udp_receiver_bps": {
+        "n": 5,
+        "mean": 9.999169581276073,
+        "median": 9.999085855807046,
+        "min": 9.998620014823544,
+        "max": 9.99977164233751,
+        "sample_sd": 0.0004405164245847018
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "guest-client",
+    "protocol": "http1.1",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "guest-client",
+    "protocol": "http2",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "guest-client",
+    "protocol": "http3",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "guest-client",
+    "protocol": "http80",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "guest-client",
+    "protocol": "iperf_tcp",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "guest-client",
+    "protocol": "iperf_udp",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "it-client",
+    "protocol": "http1.1",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 1.921,
+        "median": 1.7550000000000001,
+        "min": 1.64,
+        "max": 2.693,
+        "sample_sd": 0.43455091761495573
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 13.9166,
+        "median": 13.609,
+        "min": 12.264000000000001,
+        "max": 17.211000000000002,
+        "sample_sd": 1.9760200656875937
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4892.563904062936,
+        "median": 4931.211992064075,
+        "min": 3899.184475045029,
+        "max": 5472.020874103066,
+        "sample_sd": 622.2577864532832
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "it-client",
+    "protocol": "http2",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.2958,
+        "median": 2.13,
+        "min": 2.018,
+        "max": 2.627,
+        "sample_sd": 0.29740578340039053
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 16.3232,
+        "median": 16.070999999999998,
+        "min": 15.72,
+        "max": 17.367,
+        "sample_sd": 0.6329361737173823
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4116.049793119088,
+        "median": 4175.774002862298,
+        "min": 3864.1598433811246,
+        "max": 4269.011704834605,
+        "sample_sd": 154.57884872963345
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "it-client",
+    "protocol": "http3",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "it-client",
+    "protocol": "http80",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "it-client",
+    "protocol": "iperf_tcp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 5,
+        "mean": 79020.29110433286,
+        "median": 78657.0388886969,
+        "min": 77938.52980399887,
+        "max": 80487.00663548309,
+        "sample_sd": 1018.1941288112723
+      },
+      "tcp_sender_bps": {
+        "n": 5,
+        "mean": 79021.04181126597,
+        "median": 78657.9187102751,
+        "min": 77939.2083089017,
+        "max": 80487.4563537483,
+        "sample_sd": 1017.9960710384826
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "it-client",
+    "protocol": "iperf_udp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_sd": 0.0
+      },
+      "udp_jitter_ms": {
+        "n": 5,
+        "mean": 0.03729996632670471,
+        "median": 0.03619774659463119,
+        "min": 0.033633559019471244,
+        "max": 0.045232189534058616,
+        "sample_sd": 0.00461259382511717
+      },
+      "udp_receiver_bps": {
+        "n": 5,
+        "mean": 9.998723607912435,
+        "median": 9.998459871996829,
+        "min": 9.99745743847117,
+        "max": 9.999866454433173,
+        "sample_sd": 0.0009874439222987905
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "management-client",
+    "protocol": "http1.1",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.217,
+        "median": 2.098,
+        "min": 1.863,
+        "max": 2.9160000000000004,
+        "sample_sd": 0.413188213771884
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 15.7432,
+        "median": 15.553,
+        "min": 14.762,
+        "max": 17.885,
+        "sample_sd": 1.250176267571898
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4282.675117475292,
+        "median": 4314.85012537774,
+        "min": 3752.242885099245,
+        "max": 4546.055006096734,
+        "sample_sd": 314.4587257448026
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "management-client",
+    "protocol": "http2",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.1356,
+        "median": 2.076,
+        "min": 2.0460000000000003,
+        "max": 2.248,
+        "sample_sd": 0.09707110795700234
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 16.7648,
+        "median": 16.972,
+        "min": 15.93,
+        "max": 17.441000000000003,
+        "sample_sd": 0.6935889993360633
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4008.5073957410127,
+        "median": 3954.092858826302,
+        "min": 3847.764692391491,
+        "max": 4212.734714375392,
+        "sample_sd": 167.56195099917161
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "management-client",
+    "protocol": "http3",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "management-client",
+    "protocol": "http80",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "management-client",
+    "protocol": "iperf_tcp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 5,
+        "mean": 78930.17235432849,
+        "median": 79042.02523320765,
+        "min": 77598.64870368993,
+        "max": 79930.97353824227,
+        "sample_sd": 903.0857432022623
+      },
+      "tcp_sender_bps": {
+        "n": 5,
+        "mean": 78931.39020990937,
+        "median": 79042.46349265754,
+        "min": 77601.832900854,
+        "max": 79931.38670636577,
+        "sample_sd": 902.2130448816857
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "block-quic",
+    "source": "management-client",
+    "protocol": "iperf_udp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_sd": 0.0
+      },
+      "udp_jitter_ms": {
+        "n": 5,
+        "mean": 0.09615805978858635,
+        "median": 0.041166990434659746,
+        "min": 0.027308386467832763,
+        "max": 0.32044806044769775,
+        "sample_sd": 0.1260147191105837
+      },
+      "udp_receiver_bps": {
+        "n": 5,
+        "mean": 9.999716705459392,
+        "median": 9.999089830818905,
+        "min": 9.998667994007373,
+        "max": 10.001370530084895,
+        "sample_sd": 0.0011890026675929883
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "guest-client",
+    "protocol": "http1.1",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "guest-client",
+    "protocol": "http2",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "guest-client",
+    "protocol": "http3",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "guest-client",
+    "protocol": "http80",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "guest-client",
+    "protocol": "iperf_tcp",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "guest-client",
+    "protocol": "iperf_udp",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "it-client",
+    "protocol": "http1.1",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.349,
+        "median": 2.012,
+        "min": 1.774,
+        "max": 3.9240000000000004,
+        "sample_sd": 0.8872609537221844
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 15.316600000000001,
+        "median": 15.02,
+        "min": 13.691,
+        "max": 16.865000000000002,
+        "sample_sd": 1.458875011781339
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4413.239502009281,
+        "median": 4467.966977363515,
+        "min": 3979.179602727542,
+        "max": 4901.677306259586,
+        "sample_sd": 417.72354013479395
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "it-client",
+    "protocol": "http2",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.3489999999999998,
+        "median": 2.146,
+        "min": 1.7149999999999999,
+        "max": 3.749,
+        "sample_sd": 0.8056416697266845
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 15.6986,
+        "median": 15.646,
+        "min": 13.911,
+        "max": 18.148,
+        "sample_sd": 1.8510269582045529
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4322.059197599411,
+        "median": 4289.202607695257,
+        "min": 3697.865549922856,
+        "max": 4824.158148228021,
+        "sample_sd": 501.94770475410985
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "it-client",
+    "protocol": "http3",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.3680000000000003,
+        "median": 2.352,
+        "min": 2.1670000000000003,
+        "max": 2.5170000000000003,
+        "sample_sd": 0.13933054223679753
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 25.9378,
+        "median": 21.314,
+        "min": 18.628,
+        "max": 48.20399999999999,
+        "sample_sd": 12.511175572263381
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 2924.2085242704293,
+        "median": 3148.5814018954675,
+        "min": 1392.1845490000828,
+        "max": 3602.5802018466825,
+        "sample_sd": 881.4285247976178
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "it-client",
+    "protocol": "http80",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "it-client",
+    "protocol": "iperf_tcp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 5,
+        "mean": 77430.86133645762,
+        "median": 79395.0392602571,
+        "min": 71714.66490995171,
+        "max": 79815.67236023913,
+        "sample_sd": 3467.4456881557926
+      },
+      "tcp_sender_bps": {
+        "n": 5,
+        "mean": 77433.51382083258,
+        "median": 79395.63914614097,
+        "min": 71715.28630737223,
+        "max": 79816.69055340496,
+        "sample_sd": 3469.1017831337977
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "it-client",
+    "protocol": "iperf_udp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_sd": 0.0
+      },
+      "udp_jitter_ms": {
+        "n": 5,
+        "mean": 0.034043897193266615,
+        "median": 0.03369735240790432,
+        "min": 0.02872415407561979,
+        "max": 0.038886616270268036,
+        "sample_sd": 0.004579559770346971
+      },
+      "udp_receiver_bps": {
+        "n": 5,
+        "mean": 9.999886157906099,
+        "median": 10.000282296679414,
+        "min": 9.99782573021825,
+        "max": 10.000760158117686,
+        "sample_sd": 0.0011814454933957617
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "management-client",
+    "protocol": "http1.1",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.4888,
+        "median": 2.036,
+        "min": 2.028,
+        "max": 3.282,
+        "sample_sd": 0.6313831641721214
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 16.6734,
+        "median": 16.724,
+        "min": 15.011,
+        "max": 18.789,
+        "sample_sd": 1.5856926877551032
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 4053.865943264339,
+        "median": 4012.7280554891177,
+        "min": 3571.7102560008516,
+        "max": 4470.64579308507,
+        "sample_sd": 381.3602687999367
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "management-client",
+    "protocol": "http2",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 2.5442,
+        "median": 2.352,
+        "min": 2.18,
+        "max": 3.499,
+        "sample_sd": 0.5484566527994715
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 18.0664,
+        "median": 18.396,
+        "min": 16.351000000000003,
+        "max": 19.502,
+        "sample_sd": 1.1643780743383985
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 3727.2674095477423,
+        "median": 3648.013916068711,
+        "min": 3441.1272689980515,
+        "max": 4104.266650357776,
+        "sample_sd": 246.74360509932433
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "management-client",
+    "protocol": "http3",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 5,
+        "mean": 4.0356,
+        "median": 3.196,
+        "min": 2.235,
+        "max": 8.388,
+        "sample_sd": 2.529343254680946
+      },
+      "total_s": {
+        "n": 5,
+        "mean": 26.2384,
+        "median": 24.272,
+        "min": 21.006,
+        "max": 37.883,
+        "sample_sd": 6.761666902473089
+      },
+      "application_throughput_Bps": {
+        "n": 5,
+        "mean": 2669.9754204035485,
+        "median": 2764.8675016479897,
+        "min": 1771.4770213552251,
+        "max": 3194.7474055031894,
+        "sample_sd": 551.0933324580179
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "management-client",
+    "protocol": "http80",
+    "expected": "deny",
+    "success": 0,
+    "failure": 3,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 3,
+    "success_pct": 0.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "management-client",
+    "protocol": "iperf_tcp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 5,
+        "mean": 78895.43776071683,
+        "median": 79267.1386498665,
+        "min": 77051.9976191157,
+        "max": 80013.43694948155,
+        "sample_sd": 1210.476303281561
+      },
+      "tcp_sender_bps": {
+        "n": 5,
+        "mean": 78896.03334423034,
+        "median": 79267.91464635536,
+        "min": 77052.60447910105,
+        "max": 80013.9153374012,
+        "sample_sd": 1210.4747367720117
+      },
+      "udp_loss_percent": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_jitter_ms": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      }
+    }
+  },
+  {
+    "policy": "segmented",
+    "source": "management-client",
+    "protocol": "iperf_udp",
+    "expected": "allow",
+    "success": 5,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0,
+    "attempted": 5,
+    "success_pct": 100.0,
+    "metrics": {
+      "ttfb_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "total_s": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "application_throughput_Bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_receiver_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "tcp_sender_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "sample_sd": null
+      },
+      "udp_loss_percent": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "sample_sd": 0.0
+      },
+      "udp_jitter_ms": {
+        "n": 5,
+        "mean": 0.03554691464287131,
+        "median": 0.039051240951249476,
+        "min": 0.02336797231811175,
+        "max": 0.0417609962789318,
+        "sample_sd": 0.007709201990004191
+      },
+      "udp_receiver_bps": {
+        "n": 5,
+        "mean": 9.999130497981568,
+        "median": 9.99933556795056,
+        "min": 9.99770649905237,
+        "max": 10.000251049169659,
+        "sample_sd": 0.001008560807669096
+      }
+    }
+  }
+]

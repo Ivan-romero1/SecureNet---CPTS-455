@@ -1,5 +1,8 @@
 #!/bin/sh
 set -eu
+# Docker may install a default via its reserved .254 IP. These bridges have
+# no host gateway; only the four explicit lab subnets belong on this router.
+while ip route del default 2>/dev/null; do :; done
 for subnet in 10.10.10.0/24 10.10.20.0/24 10.10.30.0/24 10.10.40.0/24; do
   case "$subnet" in
     10.10.10.0/24) address=10.10.10.1 ;;

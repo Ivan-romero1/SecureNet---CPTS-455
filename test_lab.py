@@ -103,6 +103,22 @@ class ProbeTests(unittest.TestCase):
             protocol="tcp", port=443))
 
 
+    # Adapted from Ivan Romero's firewall-verification branch (3013022).
+    def test_firewall_rejects_wrong_destination(self):
+        rules = ("-A FORWARD -s 10.10.10.0/24 -d 10.10.20.99/32 "
+                 "-p tcp --dport 443 -j ACCEPT\n")
+        self.assertFalse(lab.has_forward_permit(
+            rules, source="10.10.10.0/24", destination="10.10.20.10/32",
+            protocol="tcp", port=443))
+
+    def test_firewall_rejects_drop_action(self):
+        rules = ("-A FORWARD -s 10.10.10.0/24 -d 10.10.20.10/32 "
+                 "-p tcp --dport 443 -j DROP\n")
+        self.assertFalse(lab.has_forward_permit(
+            rules, source="10.10.10.0/24", destination="10.10.20.10/32",
+            protocol="tcp", port=443))
+
+
 class CliTests(unittest.TestCase):
     @mock.patch.object(lab, "test")
     def test_test_subcommand_dispatches(self, test_command):

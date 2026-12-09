@@ -1,0 +1,9 @@
+conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.
+Applied policy: baseline (FORWARD default DROP; conntrack flushed)
+conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.
+Applied policy: segmented (FORWARD default DROP; conntrack flushed)
+conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.
+Applied policy: block-quic (FORWARD default DROP; conntrack flushed)
+conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.
+Applied policy: segmented (FORWARD default DROP; conntrack flushed)
+PASS: 12 guest isolation probes; segmented restored; /Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/isolation-20261209T040642239119Z

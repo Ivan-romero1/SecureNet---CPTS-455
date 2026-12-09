@@ -1,0 +1,32 @@
+2026-12-09 04:11:27.928040 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [S], seq 2127357049, win 64240, options [mss 1460,sackOK,TS val 4289230261 ecr 0,nop,wscale 7], length 0
+2026-12-09 04:11:27.928051 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [S], seq 2127357049, win 64240, options [mss 1460,sackOK,TS val 4289230261 ecr 0,nop,wscale 7], length 0
+2026-12-09 04:11:27.928074 ?     In  IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [S.], seq 924195368, ack 2127357050, win 65160, options [mss 1460,sackOK,TS val 3778601170 ecr 4289230261,nop,wscale 7], length 0
+2026-12-09 04:11:27.928076 ?     Out IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [S.], seq 924195368, ack 2127357050, win 65160, options [mss 1460,sackOK,TS val 3778601170 ecr 4289230261,nop,wscale 7], length 0
+2026-12-09 04:11:27.928090 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [.], ack 1, win 502, options [nop,nop,TS val 4289230261 ecr 3778601170], length 0
+2026-12-09 04:11:27.928091 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [.], ack 1, win 502, options [nop,nop,TS val 4289230261 ecr 3778601170], length 0
+2026-12-09 04:11:27.928314 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 1:407, ack 1, win 502, options [nop,nop,TS val 4289230261 ecr 3778601170], length 406
+2026-12-09 04:11:27.928316 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 1:407, ack 1, win 502, options [nop,nop,TS val 4289230261 ecr 3778601170], length 406
+2026-12-09 04:11:27.928326 ?     In  IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [.], ack 407, win 506, options [nop,nop,TS val 3778601170 ecr 4289230261], length 0
+2026-12-09 04:11:27.928327 ?     Out IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [.], ack 407, win 506, options [nop,nop,TS val 3778601170 ecr 4289230261], length 0
+2026-12-09 04:11:27.928546 ?     In  IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [P.], seq 1:1433, ack 407, win 506, options [nop,nop,TS val 3778601170 ecr 4289230261], length 1432
+2026-12-09 04:11:27.928549 ?     Out IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [P.], seq 1:1433, ack 407, win 506, options [nop,nop,TS val 3778601170 ecr 4289230261], length 1432
+2026-12-09 04:11:27.928559 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [.], ack 1433, win 525, options [nop,nop,TS val 4289230261 ecr 3778601170], length 0
+2026-12-09 04:11:27.928560 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [.], ack 1433, win 525, options [nop,nop,TS val 4289230261 ecr 3778601170], length 0
+2026-12-09 04:11:27.928700 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 407:413, ack 1433, win 525, options [nop,nop,TS val 4289230261 ecr 3778601170], length 6
+2026-12-09 04:11:27.928702 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 407:413, ack 1433, win 525, options [nop,nop,TS val 4289230261 ecr 3778601170], length 6
+2026-12-09 04:11:27.929021 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 413:471, ack 1433, win 525, options [nop,nop,TS val 4289230262 ecr 3778601170], length 58
+2026-12-09 04:11:27.929022 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 413:471, ack 1433, win 525, options [nop,nop,TS val 4289230262 ecr 3778601170], length 58
+2026-12-09 04:11:27.929124 ?     In  IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [.], ack 471, win 506, options [nop,nop,TS val 3778601171 ecr 4289230261], length 0
+2026-12-09 04:11:27.929126 ?     Out IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [.], ack 471, win 506, options [nop,nop,TS val 3778601171 ecr 4289230261], length 0
+2026-12-09 04:11:27.929146 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 471:564, ack 1433, win 525, options [nop,nop,TS val 4289230262 ecr 3778601171], length 93
+2026-12-09 04:11:27.929147 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 471:564, ack 1433, win 525, options [nop,nop,TS val 4289230262 ecr 3778601171], length 93
+2026-12-09 04:11:27.929653 ?     In  IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [P.], seq 1433:1814, ack 564, win 506, options [nop,nop,TS val 3778601171 ecr 4289230262], length 381
+2026-12-09 04:11:27.929655 ?     Out IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [P.], seq 1433:1814, ack 564, win 506, options [nop,nop,TS val 3778601171 ecr 4289230262], length 381
+2026-12-09 04:11:27.929820 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 564:588, ack 1814, win 548, options [nop,nop,TS val 4289230262 ecr 3778601171], length 24
+2026-12-09 04:11:27.929821 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [P.], seq 564:588, ack 1814, win 548, options [nop,nop,TS val 4289230262 ecr 3778601171], length 24
+2026-12-09 04:11:27.929854 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [F.], seq 588, ack 1814, win 548, options [nop,nop,TS val 4289230262 ecr 3778601171], length 0
+2026-12-09 04:11:27.929854 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [F.], seq 588, ack 1814, win 548, options [nop,nop,TS val 4289230262 ecr 3778601171], length 0
+2026-12-09 04:11:27.929878 ?     In  IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [P.], seq 1814:1838, ack 589, win 506, options [nop,nop,TS val 3778601171 ecr 4289230262], length 24
+2026-12-09 04:11:27.929880 ?     Out IP 10.10.20.10.443 > 10.10.10.10.44224: Flags [P.], seq 1814:1838, ack 589, win 506, options [nop,nop,TS val 3778601171 ecr 4289230262], length 24
+2026-12-09 04:11:27.929893 ?     In  IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [R], seq 2127357638, win 0, length 0
+2026-12-09 04:11:27.929894 ?     Out IP 10.10.10.10.44224 > 10.10.20.10.443: Flags [R], seq 2127357638, win 0, length 0

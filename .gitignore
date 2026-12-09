@@ -3,3 +3,6 @@ artifacts/*
 !artifacts/.gitkeep
 opnsense-data/
 __pycache__/
+.DS_Store
+/.venv-deliverables/
+/caddy/site/payload.bin

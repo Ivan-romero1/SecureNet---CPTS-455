@@ -1,0 +1,11 @@
+['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '--headless', '--user-data-dir=/var/folders/83/v3yzlx1513538xhx901rkdh40000gn/T/securenet-chrome-sbit6xoq', '--no-pdf-header-footer', '--timeout=10000', '--print-to-pdf=/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/concurrent-render.pdf', 'file:///Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-rofr57by/455%20Template.concurrent-044333.pptx.qlpreview/PrintPreview.html']
+[44879:1345547:1208/204522.053615:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44879:1345603:1208/204522.053902:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44879:1345547:1208/204522.054448:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44879:1345603:1208/204522.054480:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44879:1345547:1208/204522.056949:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44879:1345603:1208/204522.057000:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44879:1345547:1208/204522.069751:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[44879:1345603:1208/204522.069827:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+595586 bytes written to file /Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/concurrent-render.pdf
