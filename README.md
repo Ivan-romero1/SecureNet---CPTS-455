@@ -60,3 +60,4 @@ This branch preserves the VirtualBox hardware/network definitions (`.vbox`) and 
 3. Temporarily attach a NAT adapter (or use OPNsense NAT routing) to install baseline test packages:
    ```bash
    sudo apt update && sudo apt install -y openssh-server curl iperf3 tcpdump
+4. Clone this VM in VirtualBox for the other two defined endpoints.
