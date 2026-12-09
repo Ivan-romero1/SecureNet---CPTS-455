@@ -1,0 +1,28 @@
+conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.
+Applied policy: segmented (FORWARD default DROP; conntrack flushed)
+conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.
+Applied policy: block-quic (FORWARD default DROP; conntrack flushed)
+conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.
+Applied policy: segmented (FORWARD default DROP; conntrack flushed)
+Evidence: /Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/demo-20261209T041113363565Z
+Validating config and recording status
+Running lab.test() before packet capture (including its iperf smoke probe)
+PASS baseline   it-client         HTTP/1.1 expected=allow
+PASS baseline   it-client         HTTP/3 expected=allow
+PASS baseline   management-client HTTP/1.1 expected=allow
+PASS baseline   management-client HTTP/3 expected=allow
+PASS baseline   guest-client      HTTP/1.1 expected=deny
+PASS baseline   guest-client      HTTP/3 expected=deny
+PASS segmented  it-client         HTTP/1.1 expected=allow
+PASS segmented  it-client         HTTP/3 expected=allow
+PASS segmented  management-client HTTP/1.1 expected=allow
+PASS segmented  management-client HTTP/3 expected=allow
+PASS segmented  guest-client      HTTP/1.1 expected=deny
+PASS segmented  guest-client      HTTP/3 expected=deny
+PASS block-quic it-client         HTTP/1.1 expected=allow
+PASS block-quic it-client         HTTP/3 expected=deny
+PASS block-quic management-client HTTP/1.1 expected=allow
+PASS block-quic management-client HTTP/3 expected=deny
+PASS block-quic guest-client      HTTP/1.1 expected=deny
+PASS block-quic guest-client      HTTP/3 expected=deny
+PASS: 18 serial probes; segmented restored. Evidence: /Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/demo-20261209T041113363565Z

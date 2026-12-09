@@ -1,0 +1,47 @@
+{
+  "source": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/455 Template.concurrent-044333.pptx",
+  "source_sha256": "9daa8a39d846900b2a34f3402cffbf0c322a27568b202a16f8980ddc7f57379c",
+  "native_preview": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-rofr57by/455 Template.concurrent-044333.pptx.qlpreview/Preview.html",
+  "native_archive": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-rofr57by/455 Template.concurrent-044333.pptx.qlpreview/Preview.native.html",
+  "native_html_sha256": "2156303265f82f0f3f46f1b092d907ce5f66f50d534aea97fcf2a4b0df3081d6",
+  "browser_preview": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-rofr57by/455 Template.concurrent-044333.pptx.qlpreview/BrowserPreview.html",
+  "slides": 14,
+  "pdf_image_conversions": {
+    "Attachment1.pdf": {
+      "png": "Attachment1.browser.png",
+      "width": 336,
+      "height": 336,
+      "alpha": true
+    },
+    "Attachment3.pdf": {
+      "png": "Attachment3.browser.png",
+      "width": 152,
+      "height": 152,
+      "alpha": true
+    }
+  },
+  "verified_preview_only_corrections": [],
+  "selectors": [
+    "#slide-01",
+    "#slide-02",
+    "#slide-03",
+    "#slide-04",
+    "#slide-05",
+    "#slide-06",
+    "#slide-07",
+    "#slide-08",
+    "#slide-09",
+    "#slide-10",
+    "#slide-11",
+    "#slide-12",
+    "#slide-13",
+    "#slide-14"
+  ],
+  "serve_command": "python3 -m http.server 8765 --bind 127.0.0.1 --directory '/Users/warrenchristian/Developer/securenet-2026-12-08/project'",
+  "url": "http://127.0.0.1:8765/artifacts/existing-slides/native-preview-rofr57by/455%20Template.concurrent-044333.pptx.qlpreview/BrowserPreview.html",
+  "limitations": [
+    "Native QuickLook conversion, not a PowerPoint/Keynote export.",
+    "Browser fonts and QuickLook conversion may differ from the authored deck.",
+    "No browser screenshot or print-to-PDF is performed by this helper."
+  ]
+}

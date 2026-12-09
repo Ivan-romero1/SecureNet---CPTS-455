@@ -1,0 +1,59 @@
+exit=0
+SecureNet lab web endpoint. This fixture is intentionally plain static content.
+* Added web.lab:443:10.10.20.10 to DNS cache
+* Hostname web.lab was found in DNS cache
+*   Trying 10.10.20.10:443...
+* ALPN: curl offers http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [122 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [25 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [926 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [79 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [36 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [36 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / x25519 / id-ecPublicKey
+* ALPN: server accepted http/1.1
+* Server certificate:
+*  subject: 
+*  start date: Dec  9 03:32:25 2026 GMT
+*  expire date: Dec  9 15:32:25 2026 GMT
+*  issuer: CN=Caddy Local Authority - ECC Intermediate
+*  SSL certificate verify result: unable to get local issuer certificate (20), continuing anyway.
+*   Certificate level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA256
+*   Certificate level 1: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA256
+* Connected to web.lab (10.10.20.10) port 443
+* using HTTP/1.x
+} [5 bytes data]
+> GET / HTTP/1.1
+> Host: web.lab
+> User-Agent: curl/8.14.1
+> Accept: */*
+> 
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+{ [122 bytes data]
+* Request completely sent off
+{ [5 bytes data]
+< HTTP/1.1 200 OK
+< Accept-Ranges: bytes
+< Alt-Svc: h3=":443"; ma=2592000
+< Content-Length: 80
+< Content-Type: text/html; charset=utf-8
+< Etag: "dnfvrs89hd3h-28"
+< Last-Modified: Wed, 09 Dec 2026 03:27:05 GMT
+< Server: Caddy
+< Vary: Accept-Encoding
+< Date: Wed, 09 Dec 2026 03:54:06 GMT
+< 
+{ [80 bytes data]
+* Connection #0 to host web.lab left intact

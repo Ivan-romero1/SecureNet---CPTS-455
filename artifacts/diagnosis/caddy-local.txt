@@ -1,0 +1,4 @@
+['docker', 'run', '--rm', '--network', 'container:securenet-lab-web-1', '--cap-drop', 'ALL', 'securenet-lab-it-client', 'curl', '-kfsS', '--resolve', 'web.lab:443:127.0.0.1', '--max-time', '3', '-w', 'http_version=%{http_version}\n', 'https://web.lab/']
+exit=0
+SecureNet lab web endpoint. This fixture is intentionally plain static content.
+http_version=2

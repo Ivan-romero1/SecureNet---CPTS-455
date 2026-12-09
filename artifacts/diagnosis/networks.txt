@@ -1,0 +1,215 @@
+['docker', 'network', 'inspect', 'securenet-lab_it', 'securenet-lab_server', 'securenet-lab_management', 'securenet-lab_guest']
+exit=0
+[
+    {
+        "Name": "securenet-lab_it",
+        "Id": "e70a810903ccc9b66f689d6e4ec368fd2b18204db662d629353a9a7eb6e3564b",
+        "Created": "2026-12-09T03:32:24.710418637Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "10.10.10.0/24",
+                    "Gateway": "10.10.10.254"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "44c2972d8468c6f57b6558235f2828513668c434716a68a6194bb9a3c7646b66": {
+                "Name": "securenet-lab-router-1",
+                "EndpointID": "09cb7192e815e781fa4ecaac4eaaa5ba60f2d957156064b1e47cc3d8dc3ba965",
+                "MacAddress": "9e:ec:8d:7e:da:e6",
+                "IPv4Address": "10.10.10.1/24",
+                "IPv6Address": ""
+            },
+            "9e17720647e90c8ec850bb76cc3add02f6c395f9dd186daa0dc1bebd98f9b166": {
+                "Name": "securenet-lab-it-client-1",
+                "EndpointID": "dace16b5a81c48cce70e51375016b7189801a0eb1cf2d2cc1e913ddaa0187064",
+                "MacAddress": "aa:55:c6:3b:56:a2",
+                "IPv4Address": "10.10.10.10/24",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {
+            "com.docker.network.enable_ipv4": "true"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "40df8473ac23339380ee6f216624cfc9f41cfda1c3046ef34c74340c706fbb35",
+            "com.docker.compose.network": "it",
+            "com.docker.compose.project": "securenet-lab",
+            "com.docker.compose.version": "2.40.3"
+        }
+    },
+    {
+        "Name": "securenet-lab_server",
+        "Id": "1f7b882b2690231c2bb3efb3c3e081816a5755ce52cd1277ee0284156e1c2bb6",
+        "Created": "2026-12-09T03:32:24.699372345Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "10.10.20.0/24",
+                    "Gateway": "10.10.20.254"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "1444f889a87c5b82f5174a393375a78213de5419dd3f7bbeffaca38441d8f580": {
+                "Name": "securenet-lab-web-1",
+                "EndpointID": "97a7c64977ae02019527d1c32078f47f17dc04a788cac580e749c79844eae5e7",
+                "MacAddress": "f2:c0:3a:e4:bb:bc",
+                "IPv4Address": "10.10.20.10/24",
+                "IPv6Address": ""
+            },
+            "44c2972d8468c6f57b6558235f2828513668c434716a68a6194bb9a3c7646b66": {
+                "Name": "securenet-lab-router-1",
+                "EndpointID": "3e4a2986770e037076a11234dc97e760467e024016a092ecb276aa16dba8d4d0",
+                "MacAddress": "56:c9:92:c9:67:e9",
+                "IPv4Address": "10.10.20.1/24",
+                "IPv6Address": ""
+            },
+            "7f3321e9be73c328ac9e737ccd1babf08ed1b4f589c2e8e14f4bb9aed3e3f099": {
+                "Name": "securenet-lab-iperf-1",
+                "EndpointID": "b563ee4897528a3a7767c8e22297526606485cf700bdf4db21b9614943979387",
+                "MacAddress": "f2:7a:3e:3d:ea:56",
+                "IPv4Address": "10.10.20.11/24",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {
+            "com.docker.network.enable_ipv4": "true"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "0ac6963c987f80c929fbd74a3bd944baf57359431a34125ebf2f938fda0db981",
+            "com.docker.compose.network": "server",
+            "com.docker.compose.project": "securenet-lab",
+            "com.docker.compose.version": "2.40.3"
+        }
+    },
+    {
+        "Name": "securenet-lab_management",
+        "Id": "8a8c21eab6c294252d674ca93c480f4d49634d8db73cba19b5ddff63084b98b1",
+        "Created": "2026-12-09T03:32:24.718653303Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "10.10.30.0/24",
+                    "Gateway": "10.10.30.254"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "44c2972d8468c6f57b6558235f2828513668c434716a68a6194bb9a3c7646b66": {
+                "Name": "securenet-lab-router-1",
+                "EndpointID": "eb3c303d8985d7a88a52880054f05dc25f39854ca6685fc399ea49803a3e3399",
+                "MacAddress": "c2:d6:68:a8:55:90",
+                "IPv4Address": "10.10.30.1/24",
+                "IPv6Address": ""
+            },
+            "cd680138c9d0df8c25b3e835b585840941010a444f1e76eba0ba356e6b212a2d": {
+                "Name": "securenet-lab-management-client-1",
+                "EndpointID": "5038d33c4cb3e76c7ceaa76cbebd70504fbf275247ddbe6e15a1343ddf923277",
+                "MacAddress": "06:9c:f9:88:55:85",
+                "IPv4Address": "10.10.30.10/24",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {
+            "com.docker.network.enable_ipv4": "true"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "c80e06b6def4a642af22185ba168bed4d2a4c9ae92d221fed79c93108f2f7f31",
+            "com.docker.compose.network": "management",
+            "com.docker.compose.project": "securenet-lab",
+            "com.docker.compose.version": "2.40.3"
+        }
+    },
+    {
+        "Name": "securenet-lab_guest",
+        "Id": "fab9b6fcc0241d153ff8c1dabc34be018752737d47b9f7a46aac2c054c580944",
+        "Created": "2026-12-09T03:32:24.726762928Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "10.10.40.0/24",
+                    "Gateway": "10.10.40.254"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "44c2972d8468c6f57b6558235f2828513668c434716a68a6194bb9a3c7646b66": {
+                "Name": "securenet-lab-router-1",
+                "EndpointID": "7eba9d734cdb048070de0d488fd1a4b8b44e09c22e942a70d622d615c8f59429",
+                "MacAddress": "22:a3:bf:18:db:65",
+                "IPv4Address": "10.10.40.1/24",
+                "IPv6Address": ""
+            },
+            "c5d93e4a61dbbcdd8192e439c8c87702fa3b497035eb3ab8596691d580c9cf81": {
+                "Name": "securenet-lab-guest-client-1",
+                "EndpointID": "b68a246b641f1a93eacd7bfe0a06b5fef5086fe7eb8de3ddd2e0b3203322cdbb",
+                "MacAddress": "c6:d8:45:4e:ed:11",
+                "IPv4Address": "10.10.40.10/24",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {
+            "com.docker.network.enable_ipv4": "true"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "202cc91fa00a7f55a578ff0bb3af446a313c27901f8667dd4f5b069bf909a5a7",
+            "com.docker.compose.network": "guest",
+            "com.docker.compose.project": "securenet-lab",
+            "com.docker.compose.version": "2.40.3"
+        }
+    }
+]

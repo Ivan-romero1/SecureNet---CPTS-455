@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "pdf": 3,
+    "pptx": 2,
+    "svg": 14,
+    "png": 14,
+    "csv": 9,
+    "json": 2
+  },
+  "pdf": {
+    "455 Template.pdf": {
+      "pages": 14,
+      "contact_sheets": [
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-contact-01.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-contact-02.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/455 Template-contact-03.png"
+      ],
+      "outside_page_spans": 0
+    },
+    "final-report.pdf": {
+      "pages": 17,
+      "contact_sheets": [
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-01.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-02.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-03.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-04.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/final-report-contact-05.png"
+      ],
+      "outside_page_spans": 0
+    },
+    "presentation.pdf": {
+      "pages": 23,
+      "contact_sheets": [
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-contact-01.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-contact-02.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-contact-03.png",
+        "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/visual-review/presentation-contact-04.png"
+      ],
+      "outside_page_spans": 0
+    }
+  },
+  "pptx": {
+    "455 Template.pptx": {
+      "slides": 14,
+      "missing_relationship_targets": [],
+      "outside_slide_shapes": 0
+    },
+    "presentation.pptx": {
+      "slides": 23,
+      "missing_relationship_targets": [],
+      "outside_slide_shapes": 0
+    }
+  },
+  "inputs_unchanged": true
+}

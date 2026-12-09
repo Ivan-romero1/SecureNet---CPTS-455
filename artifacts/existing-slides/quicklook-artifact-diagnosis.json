@@ -1,0 +1,143 @@
+{
+  "conclusion": "QuickLook conversion artifact, not PPTX content. Identical cover Attachment1 image incorrectly repeated on slides 10\u201313.",
+  "source_sha256": "13e60b54931a59e1424c7d7f7509b1c654c8d819092eddfdcfd68feb575885a4",
+  "source_unchanged": true,
+  "native_html_unchanged": true,
+  "native_html_sha256": "c817ebfa2aa23c022fb63bebeedc673a058bcb9a7fee588490e162b1ca6e58bf",
+  "attachment1_pdf_sha256": "bb8ff66c38f53f965def397dea0c12c76bf27a2ff064d787b90482e8dea82f9a",
+  "source_xml_evidence": [
+    {
+      "slide": 1,
+      "part": "ppt/slides/slide1.xml",
+      "xml_sha256": "0936c0f688d56f6832fd4ccd7509f5584cb4e56ab56a57eb2bee49af0d7ce288",
+      "picture_count": 1,
+      "round_rect_count": 1,
+      "lime_color_count": 2,
+      "relationships": [
+        {
+          "Id": "rId1",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+          "Target": "../slideLayouts/slideLayout11.xml"
+        },
+        {
+          "Id": "rId2",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide",
+          "Target": "../notesSlides/notesSlide1.xml"
+        },
+        {
+          "Id": "rId3",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image",
+          "Target": "../media/image1.png"
+        }
+      ]
+    },
+    {
+      "slide": 10,
+      "part": "ppt/slides/slide10.xml",
+      "xml_sha256": "105d6d27a7ff988f297d0f6c7874e7fef2349b0dc835457d624d98d3478ffb4c",
+      "picture_count": 0,
+      "round_rect_count": 0,
+      "lime_color_count": 0,
+      "relationships": [
+        {
+          "Id": "rId1",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+          "Target": "../slideLayouts/slideLayout11.xml"
+        },
+        {
+          "Id": "rId2",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide",
+          "Target": "../notesSlides/notesSlide10.xml"
+        }
+      ]
+    },
+    {
+      "slide": 11,
+      "part": "ppt/slides/slide11.xml",
+      "xml_sha256": "36610093b661a87126d5f193d50a0967e07974a234cc9360b309b0d714239697",
+      "picture_count": 0,
+      "round_rect_count": 0,
+      "lime_color_count": 0,
+      "relationships": [
+        {
+          "Id": "rId1",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+          "Target": "../slideLayouts/slideLayout11.xml"
+        },
+        {
+          "Id": "rId2",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide",
+          "Target": "../notesSlides/notesSlide11.xml"
+        }
+      ]
+    },
+    {
+      "slide": 12,
+      "part": "ppt/slides/slide12.xml",
+      "xml_sha256": "e3f9c1f922457e36dc7ba65386ef9b39a07485ee8d8f5c46d4b438bfa20ff0c0",
+      "picture_count": 0,
+      "round_rect_count": 0,
+      "lime_color_count": 0,
+      "relationships": [
+        {
+          "Id": "rId1",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+          "Target": "../slideLayouts/slideLayout11.xml"
+        },
+        {
+          "Id": "rId2",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide",
+          "Target": "../notesSlides/notesSlide12.xml"
+        }
+      ]
+    },
+    {
+      "slide": 13,
+      "part": "ppt/slides/slide13.xml",
+      "xml_sha256": "dd231f8e7857914da808c8485193b9e8fdde7c3a9bcc91d7a99e57d1ae53f92f",
+      "picture_count": 0,
+      "round_rect_count": 0,
+      "lime_color_count": 0,
+      "relationships": [
+        {
+          "Id": "rId1",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout",
+          "Target": "../slideLayouts/slideLayout11.xml"
+        },
+        {
+          "Id": "rId2",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/notesSlide",
+          "Target": "../notesSlides/notesSlide13.xml"
+        }
+      ]
+    }
+  ],
+  "shared_layout_master": "No roundRect or A3E635 in slideLayout11.xml or slideMaster1.xml",
+  "exact_preview_only_removals": [
+    {
+      "slide": 10,
+      "removed_tag": "<img src=\"Attachment1.browser.png\" style=\"position:absolute; top:197; left:752; width:111; height:111;\">",
+      "reason": "QuickLook-only duplicate of cover outline; absent from source PPTX"
+    },
+    {
+      "slide": 11,
+      "removed_tag": "<img src=\"Attachment1.browser.png\" style=\"position:absolute; top:197; left:752; width:111; height:111;\">",
+      "reason": "QuickLook-only duplicate of cover outline; absent from source PPTX"
+    },
+    {
+      "slide": 12,
+      "removed_tag": "<img src=\"Attachment1.browser.png\" style=\"position:absolute; top:197; left:752; width:111; height:111;\">",
+      "reason": "QuickLook-only duplicate of cover outline; absent from source PPTX"
+    },
+    {
+      "slide": 13,
+      "removed_tag": "<img src=\"Attachment1.browser.png\" style=\"position:absolute; top:197; left:752; width:111; height:111;\">",
+      "reason": "QuickLook-only duplicate of cover outline; absent from source PPTX"
+    }
+  ],
+  "corrected_browser_preview": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-huzbky9j/455 Template.pptx.qlpreview/BrowserPreview.corrected.html",
+  "corrected_browser_sha256": "ff7e5054a460e3f04cba547448a122c7c754eb4aaeab38be73150615712cb653",
+  "kept_cover_outline": true,
+  "pdf_render_status": "Not run; primary should print corrected browser HTML",
+  "workaround_scope": "Only exact source SHA; exact tag geometry and slide counts required; other decks untouched"
+}

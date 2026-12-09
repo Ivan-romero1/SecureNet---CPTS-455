@@ -1,0 +1,117 @@
+[
+  {
+    "path": ".env.example",
+    "bytes": 248,
+    "sha256": "a05566c0d052cb3ce3e2595ab3c4e6cf251e240400ad282b11585c1e489322a3"
+  },
+  {
+    "path": ".gitattributes",
+    "bytes": 118,
+    "sha256": "f0c121f8fc6f0ede4fc60ebc809899f37d8e43dc65916d2894f37cbb282792f0"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 65,
+    "sha256": "bc71a356a1405b57dca53aaac77f73632d77fe7e3556085c9181ea8d7bc7f056"
+  },
+  {
+    "path": "README.md",
+    "bytes": 10150,
+    "sha256": "f6abb245092cbf52836509f6980b344deab24bee19ec87114e216a12e409ad6a"
+  },
+  {
+    "path": "artifacts/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "caddy/Caddyfile",
+    "bytes": 78,
+    "sha256": "3bc334ad614c2001ae76d383ab718b3bb3ecdfc000a6999a79d9000804415242"
+  },
+  {
+    "path": "caddy/Dockerfile",
+    "bytes": 116,
+    "sha256": "ad3fa49a165f45706c9605a9fe20c0615d556a56479353ee970c35f2e8f3e10b"
+  },
+  {
+    "path": "caddy/scripts/server-entrypoint.sh",
+    "bytes": 68,
+    "sha256": "633435195733f09403c1bdeb767ee901fc7a239f04a72993ac7c5d3d1336144c"
+  },
+  {
+    "path": "caddy/site/index.html",
+    "bytes": 80,
+    "sha256": "9698f12c3098a770d4b76be3e9ecf528742465777defc2c014bc7d0b0525e257"
+  },
+  {
+    "path": "capture/Dockerfile",
+    "bytes": 48,
+    "sha256": "29aba80f9d8236b856162ebd97d748cea528f4838d39202121d0491f7632c082"
+  },
+  {
+    "path": "client/Dockerfile",
+    "bytes": 120,
+    "sha256": "9b96bb8007d5b323a72f8f4bfebcbe0328c354c61e5e414582c132a2c5b1817a"
+  },
+  {
+    "path": "client/scripts/client-entrypoint.sh",
+    "bytes": 92,
+    "sha256": "54b8726bdbdf8d72ebca8bc9e608dd5c84d876bbb85e905a60d570c393ef91b6"
+  },
+  {
+    "path": "compose.opnsense.yaml",
+    "bytes": 412,
+    "sha256": "6384ab6b4972cafc22809f8fae881639ca83c0e232c5a793c689407d7d098b9a"
+  },
+  {
+    "path": "compose.yaml",
+    "bytes": 3374,
+    "sha256": "02dfe3f8330eaacd00c295c8f2d664298f170c549b4e185f9cc44c1f0eb9225f"
+  },
+  {
+    "path": "docs/project-proposal.pdf",
+    "bytes": 135467,
+    "sha256": "48d9ca5ccee70f3754b168e354d1cd44b579f4b1ebb4f9994b44cb067d00d2d6"
+  },
+  {
+    "path": "lab.py",
+    "bytes": 14376,
+    "sha256": "f252791f22f99d48c3da3bbf04ec13de055d6822fd6a625439985bfe2fa7cde9"
+  },
+  {
+    "path": "router/Dockerfile",
+    "bytes": 98,
+    "sha256": "6f34f7b2f6f3d0eff3ff3a270e5b100b97fda90482f3a9c98415cda8abcb50de"
+  },
+  {
+    "path": "router/scripts/router-entrypoint.sh",
+    "bytes": 566,
+    "sha256": "d46cf58e3d3b0c99c622c1ff64bcb4b2b5b8b990dbfd2d8246490496421f0e92"
+  },
+  {
+    "path": "router/scripts/server-entrypoint.sh",
+    "bytes": 154,
+    "sha256": "b045c8967ddb61cac1404113b25dcc58e85f5b4dc0eb66dbb383cab3951ba4d4"
+  },
+  {
+    "path": "router/scripts/set-policy.sh",
+    "bytes": 2069,
+    "sha256": "8990e8a858063793593ddda61d38c3a48ace886ba498236fa89d613f1c511f93"
+  },
+  {
+    "path": "server/Dockerfile",
+    "bytes": 120,
+    "sha256": "72289dece8910f337524aa46a2e3a4444715184ed70dccf5ed283104cd8a2a47"
+  },
+  {
+    "path": "server/scripts/server-entrypoint.sh",
+    "bytes": 68,
+    "sha256": "633435195733f09403c1bdeb767ee901fc7a239f04a72993ac7c5d3d1336144c"
+  },
+  {
+    "path": "test_lab.py",
+    "bytes": 5798,
+    "sha256": "3e5473edc812b166e48ce9974e75a6294b1d508645aeaea747c0ef48b651915c"
+  }
+]

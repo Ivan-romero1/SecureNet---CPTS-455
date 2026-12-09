@@ -1,0 +1,6 @@
+docker compose exec -T router ip route
+exit=0
+10.10.10.0/24 dev eth0 scope link 
+10.10.20.0/24 dev eth2 scope link 
+10.10.30.0/24 dev eth1 scope link 
+10.10.40.0/24 dev eth3 scope link 

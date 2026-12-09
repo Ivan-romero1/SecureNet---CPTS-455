@@ -1,0 +1,8 @@
+['docker', 'exec', 'securenet-lab-it-client-1', 'curl', '-kvsS', '--resolve', 'web.lab:443:10.10.20.10', '--connect-timeout', '2', '--max-time', '3', '--http1.1', 'https://web.lab/']
+exit=28
+* Added web.lab:443:10.10.20.10 to DNS cache
+* Hostname web.lab was found in DNS cache
+*   Trying 10.10.20.10:443...
+* Connection timed out after 2008 milliseconds
+* closing connection #0
+curl: (28) Connection timed out after 2008 milliseconds

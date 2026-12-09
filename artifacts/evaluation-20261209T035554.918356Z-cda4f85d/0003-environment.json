@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-12-09T03:55:55.294290+00:00",
+  "finished_utc": "2026-12-09T03:55:55.441328+00:00",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "compose.yaml",
+    "images",
+    "--format",
+    "json"
+  ],
+  "exit_code": 0,
+  "stdout": "[{\"ID\":\"sha256:30d89e183dbdff294ea311aed6dffd16b30883b4c84f54953173bdf3ba90df25\",\"ContainerName\":\"securenet-lab-iperf-1\",\"Repository\":\"securenet-lab-iperf\",\"Tag\":\"latest\",\"Platform\":\"linux/arm64\",\"Size\":5295566,\"LastTagTime\":\"2026-12-09T03:32:22.127108177Z\"},{\"ID\":\"sha256:df223572aef7ca6111118901300c7077ae79dfca7c9ae601b810f255e6b2b406\",\"ContainerName\":\"securenet-lab-router-1\",\"Repository\":\"securenet-lab-router\",\"Tag\":\"latest\",\"Platform\":\"linux/arm64\",\"Size\":5994797,\"LastTagTime\":\"2026-12-09T03:53:35.081249294Z\"},{\"ID\":\"sha256:641ec1b7f1bda7ed666a90e7109438a403b9068eec9588c3ee99bc46566dbdc3\",\"ContainerName\":\"securenet-lab-it-client-1\",\"Repository\":\"securenet-lab-it-client\",\"Tag\":\"latest\",\"Platform\":\"linux/arm64\",\"Size\":13469425,\"LastTagTime\":\"2026-12-09T03:55:18.732614509Z\"},{\"ID\":\"sha256:b51cd08155187452d0e2282cefff4dddad680f16812e1c1b6cd59e1b2fe07807\",\"ContainerName\":\"securenet-lab-management-client-1\",\"Repository\":\"securenet-lab-management-client\",\"Tag\":\"latest\",\"Platform\":\"linux/arm64\",\"Size\":13469433,\"LastTagTime\":\"2026-12-09T03:55:18.731454759Z\"},{\"ID\":\"sha256:36c35b2d0cd02d1a54cce83da471d0825086a7913e421ca52f69f932132daf3b\",\"ContainerName\":\"securenet-lab-guest-client-1\",\"Repository\":\"securenet-lab-guest-client\",\"Tag\":\"latest\",\"Platform\":\"linux/arm64\",\"Size\":13469428,\"LastTagTime\":\"2026-12-09T03:55:18.731991842Z\"},{\"ID\":\"sha256:694527e93e5eec61645abb888fcdd9a9b3b155a903dda1eee8c6fd76628ac35c\",\"ContainerName\":\"securenet-lab-web-1\",\"Repository\":\"securenet-lab-web\",\"Tag\":\"latest\",\"Platform\":\"linux/arm64\",\"Size\":24432482,\"LastTagTime\":\"2026-12-09T03:32:22.114855677Z\"}]\n\n",
+  "stderr": "",
+  "host_timeout": false,
+  "wall_time_s": 0.1470587500007241,
+  "raw_log": "0003-environment.json"
+}

@@ -1,0 +1,3 @@
+['docker', 'context', 'show']
+exit=0
+desktop-linux

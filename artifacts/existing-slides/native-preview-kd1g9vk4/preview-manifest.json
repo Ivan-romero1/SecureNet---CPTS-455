@@ -1,0 +1,34 @@
+{
+  "source": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/455 Template.original.pptx",
+  "source_sha256": "7058bff35767a49b17f063885cc106f0c0e145fc7d910b1f2a4d64eedd0e09db",
+  "native_preview": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-kd1g9vk4/455 Template.original.pptx.qlpreview/Preview.html",
+  "native_archive": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-kd1g9vk4/455 Template.original.pptx.qlpreview/Preview.native.html",
+  "native_html_sha256": "514ac7ad5106876cd13fcbd8de0b1be7a4bce77e4b7526e8280a9b088be528ea",
+  "browser_preview": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-kd1g9vk4/455 Template.original.pptx.qlpreview/BrowserPreview.html",
+  "slides": 8,
+  "pdf_image_conversions": {
+    "Attachment1.pdf": {
+      "png": "Attachment1.browser.png",
+      "width": 336,
+      "height": 336,
+      "alpha": true
+    }
+  },
+  "selectors": [
+    "#slide-01",
+    "#slide-02",
+    "#slide-03",
+    "#slide-04",
+    "#slide-05",
+    "#slide-06",
+    "#slide-07",
+    "#slide-08"
+  ],
+  "serve_command": "python3 -m http.server 8765 --bind 127.0.0.1 --directory '/Users/warrenchristian/Developer/securenet-2026-12-08/project'",
+  "url": "http://127.0.0.1:8765/artifacts/existing-slides/native-preview-kd1g9vk4/455 Template.original.pptx.qlpreview/BrowserPreview.html",
+  "limitations": [
+    "Native QuickLook conversion, not a PowerPoint/Keynote export.",
+    "Browser fonts and QuickLook conversion may differ from the authored deck.",
+    "No browser screenshot or print-to-PDF is performed by this helper."
+  ]
+}

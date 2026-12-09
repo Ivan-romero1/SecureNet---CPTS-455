@@ -1,0 +1,7 @@
+policy,source,protocol,expected,n,mean,median,min,max,sample_sd
+baseline,it-client,iperf_udp,allow,5,0.0,0.0,0.0,0.0,0.0
+baseline,management-client,iperf_udp,allow,5,0.0,0.0,0.0,0.0,0.0
+block-quic,it-client,iperf_udp,allow,5,0.0,0.0,0.0,0.0,0.0
+block-quic,management-client,iperf_udp,allow,5,0.0,0.0,0.0,0.0,0.0
+segmented,it-client,iperf_udp,allow,5,0.0,0.0,0.0,0.0,0.0
+segmented,management-client,iperf_udp,allow,5,0.0,0.0,0.0,0.0,0.0

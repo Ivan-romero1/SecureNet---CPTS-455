@@ -1,0 +1,403 @@
+timestamp_utc,finished_utc,policy,source,protocol,trial,trial_count,expected,outcome,passed,endpoint,exit_code,host_timeout,wall_time_s,http_version,http_code,size_download_bytes,ttfb_s,total_s,application_throughput_Bps,tcp_sender_bps,tcp_receiver_bps,tcp_retransmits,udp_receiver_bps,udp_jitter_ms,udp_lost_packets,udp_packets,udp_loss_percent,error,raw_log
+2026-12-09T03:55:57.364200+00:00,2026-12-09T03:55:57.530151+00:00,baseline,it-client,http1.1,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1659765000003972,1.1,200,8388608,0.007696,0.022949,365532615.80025274,,,,,,,,,,0019-baseline-it-client-http1.1-1.json
+2026-12-09T03:55:57.530835+00:00,2026-12-09T03:55:57.660086+00:00,baseline,it-client,http1.1,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12926783400325803,1.1,200,8388608,0.002246,0.015514,540712130.978471,,,,,,,,,,0020-baseline-it-client-http1.1-2.json
+2026-12-09T03:55:57.660583+00:00,2026-12-09T03:55:57.791568+00:00,baseline,it-client,http1.1,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13100133399711922,1.1,200,8388608,0.002152,0.015806,530723016.57598376,,,,,,,,,,0021-baseline-it-client-http1.1-3.json
+2026-12-09T03:55:57.792068+00:00,2026-12-09T03:55:57.912862+00:00,baseline,it-client,http1.1,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12081424999632873,1.1,200,8388608,0.001994,0.0149,562993825.5033557,,,,,,,,,,0022-baseline-it-client-http1.1-4.json
+2026-12-09T03:55:57.913368+00:00,2026-12-09T03:55:58.035822+00:00,baseline,it-client,http1.1,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12247833300352795,1.1,200,8388608,0.001997,0.016374,512312690.8513497,,,,,,,,,,0023-baseline-it-client-http1.1-5.json
+2026-12-09T03:55:58.036365+00:00,2026-12-09T03:55:58.157391+00:00,baseline,it-client,http2,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12105016600253293,2,200,8388608,0.002387,0.016419,510908581.52140814,,,,,,,,,,0024-baseline-it-client-http2-1.json
+2026-12-09T03:55:58.157898+00:00,2026-12-09T03:55:58.278675+00:00,baseline,it-client,http2,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12079558400000678,2,200,8388608,0.002062,0.015364,545991148.1385056,,,,,,,,,,0025-baseline-it-client-http2-2.json
+2026-12-09T03:55:58.279194+00:00,2026-12-09T03:55:58.400814+00:00,baseline,it-client,http2,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12164162500266684,2,200,8388608,0.002022,0.015945,526096456.5694575,,,,,,,,,,0026-baseline-it-client-http2-3.json
+2026-12-09T03:55:58.401555+00:00,2026-12-09T03:55:58.525679+00:00,baseline,it-client,http2,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12414395899395458,2,200,8388608,0.002548,0.0163,514638527.60736203,,,,,,,,,,0027-baseline-it-client-http2-4.json
+2026-12-09T03:55:58.526175+00:00,2026-12-09T03:55:58.647120+00:00,baseline,it-client,http2,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12096841700258665,2,200,8388608,0.002053,0.016512,508031007.75193805,,,,,,,,,,0028-baseline-it-client-http2-5.json
+2026-12-09T03:55:58.647644+00:00,2026-12-09T03:55:58.782007+00:00,baseline,it-client,http3,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13437995799904456,3,200,8388608,0.002747,0.020789,403511857.23219013,,,,,,,,,,0029-baseline-it-client-http3-1.json
+2026-12-09T03:55:58.782481+00:00,2026-12-09T03:55:58.907480+00:00,baseline,it-client,http3,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12501995900674956,3,200,8388608,0.002582,0.019138,438322081.72222805,,,,,,,,,,0030-baseline-it-client-http3-2.json
+2026-12-09T03:55:58.907948+00:00,2026-12-09T03:55:59.034319+00:00,baseline,it-client,http3,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12639258399576647,3,200,8388608,0.002195,0.021947,382221169.180298,,,,,,,,,,0031-baseline-it-client-http3-3.json
+2026-12-09T03:55:59.034919+00:00,2026-12-09T03:55:59.159194+00:00,baseline,it-client,http3,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12429675000021234,3,200,8388608,0.002435,0.018887,444147191.18970716,,,,,,,,,,0032-baseline-it-client-http3-4.json
+2026-12-09T03:55:59.159674+00:00,2026-12-09T03:55:59.285486+00:00,baseline,it-client,http3,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12583649999578483,3,200,8388608,0.002895,0.01927,435319564.08925796,,,,,,,,,,0033-baseline-it-client-http3-5.json
+2026-12-09T03:55:59.286067+00:00,2026-12-09T03:55:59.394531+00:00,baseline,it-client,http80,1,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.10848420799447922,1.1,308,,0.000411,0.000442,,,,,,,,,,,0034-baseline-it-client-http80-1.json
+2026-12-09T03:55:59.394958+00:00,2026-12-09T03:55:59.502889+00:00,baseline,it-client,http80,2,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.10795237500133226,1.1,308,,0.000317,0.000362,,,,,,,,,,,0035-baseline-it-client-http80-2.json
+2026-12-09T03:55:59.503314+00:00,2026-12-09T03:55:59.607514+00:00,baseline,it-client,http80,3,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.10422050000488525,1.1,308,,0.000321,0.00037,,,,,,,,,,,0036-baseline-it-client-http80-3.json
+2026-12-09T03:55:59.607896+00:00,2026-12-09T03:55:59.717024+00:00,baseline,it-client,http80,4,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.1091484999997192,1.1,308,,0.000314,0.000351,,,,,,,,,,,0037-baseline-it-client-http80-4.json
+2026-12-09T03:55:59.717397+00:00,2026-12-09T03:55:59.880015+00:00,baseline,it-client,http80,5,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.16265537499566562,1.1,308,,0.000664,0.000758,,,,,,,,,,,0038-baseline-it-client-http80-5.json
+2026-12-09T03:55:59.880584+00:00,2026-12-09T03:56:05.013766+00:00,baseline,it-client,iperf_tcp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1332095000034315,,,,,,,75734008351.0944,75733582358.4811,1413,,,,,,,0039-baseline-it-client-iperf_tcp-1.json
+2026-12-09T03:56:05.014787+00:00,2026-12-09T03:56:10.169485+00:00,baseline,it-client,iperf_tcp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.154744541003311,,,,,,,78481359281.64406,78480606802.24767,0,,,,,,,0040-baseline-it-client-iperf_tcp-2.json
+2026-12-09T03:56:10.171326+00:00,2026-12-09T03:56:15.307321+00:00,baseline,it-client,iperf_tcp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.136046542000258,,,,,,,79597306353.6913,79596638562.6426,0,,,,,,,0041-baseline-it-client-iperf_tcp-3.json
+2026-12-09T03:56:15.308575+00:00,2026-12-09T03:56:20.426890+00:00,baseline,it-client,iperf_tcp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.118356124999991,,,,,,,77355889855.1733,77355017005.6611,21,,,,,,,0042-baseline-it-client-iperf_tcp-4.json
+2026-12-09T03:56:20.428204+00:00,2026-12-09T03:56:25.548145+00:00,baseline,it-client,iperf_tcp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.119984083998133,,,,,,,80067092461.1663,80066213644.96355,807,,,,,,,0043-baseline-it-client-iperf_tcp-5.json
+2026-12-09T03:56:25.549625+00:00,2026-12-09T03:56:30.718022+00:00,baseline,it-client,iperf_udp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.168443082999147,,,,,,,,,,9999568.18907646,0.04336512789498784,0,4322,0,,0044-baseline-it-client-iperf_udp-1.json
+2026-12-09T03:56:30.719717+00:00,2026-12-09T03:56:35.918576+00:00,baseline,it-client,iperf_udp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.198912625004596,,,,,,,,,,9998502.36186766,0.05065113888732163,0,4319,0,,0045-baseline-it-client-iperf_udp-2.json
+2026-12-09T03:56:35.920141+00:00,2026-12-09T03:56:41.078499+00:00,baseline,it-client,iperf_udp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1583595409974805,,,,,,,,,,9998836.99383095,0.029675956360947275,0,4318,0,,0046-baseline-it-client-iperf_udp-3.json
+2026-12-09T03:56:41.079039+00:00,2026-12-09T03:56:46.239743+00:00,baseline,it-client,iperf_udp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.160737041005632,,,,,,,,,,9999770.495749174,0.35977293161403623,0,4318,0,,0047-baseline-it-client-iperf_udp-4.json
+2026-12-09T03:56:46.240621+00:00,2026-12-09T03:56:51.377669+00:00,baseline,it-client,iperf_udp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.137060042005032,,,,,,,,,,9999192.78342787,0.017649063118702433,0,4318,0,,0048-baseline-it-client-iperf_udp-5.json
+2026-12-09T03:56:51.378230+00:00,2026-12-09T03:56:51.525927+00:00,baseline,management-client,http1.1,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.14771862500492716,1.1,200,8388608,0.001744,0.01229,682555573.6371033,,,,,,,,,,0049-baseline-management-client-http1.1-1.json
+2026-12-09T03:56:51.526336+00:00,2026-12-09T03:56:51.642995+00:00,baseline,management-client,http1.1,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11668291600653902,1.1,200,8388608,0.001657,0.012254,684560796.4746206,,,,,,,,,,0050-baseline-management-client-http1.1-2.json
+2026-12-09T03:56:51.643412+00:00,2026-12-09T03:56:51.761442+00:00,baseline,management-client,http1.1,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11804995899728965,1.1,200,8388608,0.001561,0.012696,660728418.3994958,,,,,,,,,,0051-baseline-management-client-http1.1-3.json
+2026-12-09T03:56:51.761808+00:00,2026-12-09T03:56:51.891608+00:00,baseline,management-client,http1.1,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12982045800163178,1.1,200,8388608,0.003282,0.016429,510597601.8016921,,,,,,,,,,0052-baseline-management-client-http1.1-4.json
+2026-12-09T03:56:51.892030+00:00,2026-12-09T03:56:52.010475+00:00,baseline,management-client,http1.1,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11846808299742406,1.1,200,8388608,0.001584,0.012085,694133884.9813819,,,,,,,,,,0053-baseline-management-client-http1.1-5.json
+2026-12-09T03:56:52.010963+00:00,2026-12-09T03:56:52.142726+00:00,baseline,management-client,http2,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13178520800283877,2,200,8388608,0.001908,0.014169,592039522.9021102,,,,,,,,,,0054-baseline-management-client-http2-1.json
+2026-12-09T03:56:52.143212+00:00,2026-12-09T03:56:52.270707+00:00,baseline,management-client,http2,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12752437499875668,2,200,8388608,0.001784,0.014143,593127907.7989111,,,,,,,,,,0055-baseline-management-client-http2-2.json
+2026-12-09T03:56:52.271145+00:00,2026-12-09T03:56:52.392372+00:00,baseline,management-client,http2,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12125216599815758,2,200,8388608,0.002172,0.013716,611592884.2228055,,,,,,,,,,0056-baseline-management-client-http2-3.json
+2026-12-09T03:56:52.392775+00:00,2026-12-09T03:56:52.510411+00:00,baseline,management-client,http2,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11765716700028861,2,200,8388608,0.00177,0.013018,644385312.6440313,,,,,,,,,,0057-baseline-management-client-http2-4.json
+2026-12-09T03:56:52.510806+00:00,2026-12-09T03:56:52.637990+00:00,baseline,management-client,http2,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12720520899893017,2,200,8388608,0.002122,0.01984,422812903.2258065,,,,,,,,,,0058-baseline-management-client-http2-5.json
+2026-12-09T03:56:52.638376+00:00,2026-12-09T03:56:52.768385+00:00,baseline,management-client,http3,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13003366599878063,3,200,8388608,0.00223,0.018059,464511213.2454732,,,,,,,,,,0059-baseline-management-client-http3-1.json
+2026-12-09T03:56:52.768876+00:00,2026-12-09T03:56:52.884674+00:00,baseline,management-client,http3,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11581799999839859,3,200,8388608,0.001938,0.017991,466266911.23339444,,,,,,,,,,0060-baseline-management-client-http3-2.json
+2026-12-09T03:56:52.885284+00:00,2026-12-09T03:56:53.017116+00:00,baseline,management-client,http3,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13186245800170582,3,200,8388608,0.001942,0.017661,474979219.74973106,,,,,,,,,,0061-baseline-management-client-http3-3.json
+2026-12-09T03:56:53.017513+00:00,2026-12-09T03:56:53.148290+00:00,baseline,management-client,http3,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13079600000492064,3,200,8388608,0.002028,0.017328,484107109.8799631,,,,,,,,,,0062-baseline-management-client-http3-4.json
+2026-12-09T03:56:53.148610+00:00,2026-12-09T03:56:53.282837+00:00,baseline,management-client,http3,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13424637500429526,3,200,8388608,0.002043,0.021334,393203712.383988,,,,,,,,,,0063-baseline-management-client-http3-5.json
+2026-12-09T03:56:53.283162+00:00,2026-12-09T03:56:53.377912+00:00,baseline,management-client,http80,1,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.09477212499768939,1.1,308,,0.000357,0.000409,,,,,,,,,,,0064-baseline-management-client-http80-1.json
+2026-12-09T03:56:53.378242+00:00,2026-12-09T03:56:53.488173+00:00,baseline,management-client,http80,2,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.10995262500364333,1.1,308,,0.000317,0.000346,,,,,,,,,,,0065-baseline-management-client-http80-2.json
+2026-12-09T03:56:53.488473+00:00,2026-12-09T03:56:53.613692+00:00,baseline,management-client,http80,3,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.12524325000413228,1.1,308,,0.000304,0.000341,,,,,,,,,,,0066-baseline-management-client-http80-3.json
+2026-12-09T03:56:53.614009+00:00,2026-12-09T03:56:53.733101+00:00,baseline,management-client,http80,4,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.11911704199883388,1.1,308,,0.000484,0.000558,,,,,,,,,,,0067-baseline-management-client-http80-4.json
+2026-12-09T03:56:53.733446+00:00,2026-12-09T03:56:53.836057+00:00,baseline,management-client,http80,5,5,allow,allowed,True,http://web.lab/payload.bin,0,False,0.10263358299562242,1.1,308,,0.000255,0.00029,,,,,,,,,,,0068-baseline-management-client-http80-5.json
+2026-12-09T03:56:53.836483+00:00,2026-12-09T03:56:58.959531+00:00,baseline,management-client,iperf_tcp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.123097167001106,,,,,,,77769543055.83965,77753739975.52007,361,,,,,,,0069-baseline-management-client-iperf_tcp-1.json
+2026-12-09T03:56:58.960865+00:00,2026-12-09T03:57:04.088178+00:00,baseline,management-client,iperf_tcp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.127351375005674,,,,,,,78854856526.42676,78854325231.03214,1839,,,,,,,0070-baseline-management-client-iperf_tcp-2.json
+2026-12-09T03:57:04.089442+00:00,2026-12-09T03:57:09.219815+00:00,baseline,management-client,iperf_tcp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.130386000004364,,,,,,,78881379168.8603,78880170263.19917,542,,,,,,,0071-baseline-management-client-iperf_tcp-3.json
+2026-12-09T03:57:09.220311+00:00,2026-12-09T03:57:14.344837+00:00,baseline,management-client,iperf_tcp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.124543416000961,,,,,,,77136667675.65633,77135773677.74464,90,,,,,,,0072-baseline-management-client-iperf_tcp-4.json
+2026-12-09T03:57:14.345498+00:00,2026-12-09T03:57:19.507917+00:00,baseline,management-client,iperf_tcp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.16244083300262,,,,,,,77556621565.7834,77555637012.58627,3164,,,,,,,0073-baseline-management-client-iperf_tcp-5.json
+2026-12-09T03:57:19.508757+00:00,2026-12-09T03:57:24.655883+00:00,baseline,management-client,iperf_udp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.147188584000105,,,,,,,,,,9999085.855807045,0.06571850778626705,0,4319,0,,0074-baseline-management-client-iperf_udp-1.json
+2026-12-09T03:57:24.657344+00:00,2026-12-09T03:57:29.853702+00:00,baseline,management-client,iperf_udp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.196472333002021,,,,,,,,,,9998956.92007965,0.03525614106459007,0,4318,0,,0075-baseline-management-client-iperf_udp-2.json
+2026-12-09T03:57:29.855375+00:00,2026-12-09T03:57:35.029136+00:00,baseline,management-client,iperf_udp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.173799542004417,,,,,,,,,,9998620.014823545,0.02509748144635415,0,4317,0,,0076-baseline-management-client-iperf_udp-3.json
+2026-12-09T03:57:35.030521+00:00,2026-12-09T03:57:40.208052+00:00,baseline,management-client,iperf_udp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.177542874997016,,,,,,,,,,9999771.64233751,0.0647380089889968,0,4317,0,,0077-baseline-management-client-iperf_udp-4.json
+2026-12-09T03:57:40.208578+00:00,2026-12-09T03:57:45.367562+00:00,baseline,management-client,iperf_udp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.159019292004814,,,,,,,,,,9999413.473332614,0.10884364072278087,0,4321,0,,0078-baseline-management-client-iperf_udp-5.json
+2026-12-09T03:57:45.369147+00:00,2026-12-09T03:57:48.527164+00:00,baseline,guest-client,http1.1,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1580350840013125,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3004 milliseconds,0079-baseline-guest-client-http1.1-1.json
+2026-12-09T03:57:48.528037+00:00,2026-12-09T03:57:51.667304+00:00,baseline,guest-client,http1.1,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1393190000017057,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0080-baseline-guest-client-http1.1-2.json
+2026-12-09T03:57:51.669056+00:00,2026-12-09T03:57:54.837691+00:00,baseline,guest-client,http1.1,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.168664582997735,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3008 milliseconds,0081-baseline-guest-client-http1.1-3.json
+2026-12-09T03:57:54.838544+00:00,2026-12-09T03:57:57.993854+00:00,baseline,guest-client,http2,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.155355667004187,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0082-baseline-guest-client-http2-1.json
+2026-12-09T03:57:57.995628+00:00,2026-12-09T03:58:01.147188+00:00,baseline,guest-client,http2,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1516119580046507,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0083-baseline-guest-client-http2-2.json
+2026-12-09T03:58:01.148499+00:00,2026-12-09T03:58:04.317302+00:00,baseline,guest-client,http2,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.168827916997543,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3005 milliseconds,0084-baseline-guest-client-http2-3.json
+2026-12-09T03:58:04.318363+00:00,2026-12-09T03:58:07.468670+00:00,baseline,guest-client,http3,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.150351000003866,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0085-baseline-guest-client-http3-1.json
+2026-12-09T03:58:07.469788+00:00,2026-12-09T03:58:10.653647+00:00,baseline,guest-client,http3,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.183884208003292,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0086-baseline-guest-client-http3-2.json
+2026-12-09T03:58:10.654658+00:00,2026-12-09T03:58:13.814997+00:00,baseline,guest-client,http3,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.160386709001614,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0087-baseline-guest-client-http3-3.json
+2026-12-09T03:58:13.816002+00:00,2026-12-09T03:58:16.979302+00:00,baseline,guest-client,http80,1,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1633621670043794,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0088-baseline-guest-client-http80-1.json
+2026-12-09T03:58:16.980513+00:00,2026-12-09T03:58:20.154495+00:00,baseline,guest-client,http80,2,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1740365410005325,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0089-baseline-guest-client-http80-2.json
+2026-12-09T03:58:20.155533+00:00,2026-12-09T03:58:23.325822+00:00,baseline,guest-client,http80,3,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.170315875002416,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3005 milliseconds,0090-baseline-guest-client-http80-3.json
+2026-12-09T03:58:23.326679+00:00,2026-12-09T03:58:26.491382+00:00,baseline,guest-client,iperf_tcp,1,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.164733999998134,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0091-baseline-guest-client-iperf_tcp-1.json
+2026-12-09T03:58:26.492094+00:00,2026-12-09T03:58:29.645525+00:00,baseline,guest-client,iperf_tcp,2,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1534792079983163,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0092-baseline-guest-client-iperf_tcp-2.json
+2026-12-09T03:58:29.646661+00:00,2026-12-09T03:58:32.805004+00:00,baseline,guest-client,iperf_tcp,3,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.158393208999769,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0093-baseline-guest-client-iperf_tcp-3.json
+2026-12-09T03:58:32.806255+00:00,2026-12-09T03:58:35.954756+00:00,baseline,guest-client,iperf_udp,1,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1485227919984027,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0094-baseline-guest-client-iperf_udp-1.json
+2026-12-09T03:58:35.955462+00:00,2026-12-09T03:58:39.122683+00:00,baseline,guest-client,iperf_udp,2,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.167277542001102,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0095-baseline-guest-client-iperf_udp-2.json
+2026-12-09T03:58:39.123842+00:00,2026-12-09T03:58:42.284114+00:00,baseline,guest-client,iperf_udp,3,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.160285833000671,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0096-baseline-guest-client-iperf_udp-3.json
+2026-12-09T03:58:42.803027+00:00,2026-12-09T03:58:42.970639+00:00,segmented,it-client,http1.1,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1676240409942693,1.1,200,8388608,0.003924,0.016865,497397450.34094274,,,,,,,,,,0100-segmented-it-client-http1.1-1.json
+2026-12-09T03:58:42.971102+00:00,2026-12-09T03:58:43.104428+00:00,segmented,it-client,http1.1,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13335362500220072,1.1,200,8388608,0.001774,0.016791,499589542.0165565,,,,,,,,,,0101-segmented-it-client-http1.1-2.json
+2026-12-09T03:58:43.105389+00:00,2026-12-09T03:58:43.238140+00:00,segmented,it-client,http1.1,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1327655000059167,1.1,200,8388608,0.002064,0.013691,612709663.2824483,,,,,,,,,,0102-segmented-it-client-http1.1-3.json
+2026-12-09T03:58:43.251548+00:00,2026-12-09T03:58:43.364966+00:00,segmented,it-client,http1.1,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11337266599730356,1.1,200,8388608,0.001971,0.01502,558495872.1704394,,,,,,,,,,0103-segmented-it-client-http1.1-4.json
+2026-12-09T03:58:43.365388+00:00,2026-12-09T03:58:43.489655+00:00,segmented,it-client,http1.1,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12428983399877325,1.1,200,8388608,0.002012,0.014216,590082160.9454136,,,,,,,,,,0104-segmented-it-client-http1.1-5.json
+2026-12-09T03:58:43.490141+00:00,2026-12-09T03:58:43.613502+00:00,segmented,it-client,http2,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12337583299813559,2,200,8388608,0.002199,0.018148,462233193.74035704,,,,,,,,,,0105-segmented-it-client-http2-1.json
+2026-12-09T03:58:43.613940+00:00,2026-12-09T03:58:43.724698+00:00,segmented,it-client,http2,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11077820799982874,2,200,8388608,0.003749,0.016864,497426944.971537,,,,,,,,,,0106-segmented-it-client-http2-2.json
+2026-12-09T03:58:43.725157+00:00,2026-12-09T03:58:43.843159+00:00,segmented,it-client,http2,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1180218329973286,2,200,8388608,0.001715,0.013924,602456765.2973284,,,,,,,,,,0107-segmented-it-client-http2-3.json
+2026-12-09T03:58:43.844262+00:00,2026-12-09T03:58:43.957589+00:00,segmented,it-client,http2,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11334224999882281,2,200,8388608,0.002146,0.013911,603019768.5285026,,,,,,,,,,0108-segmented-it-client-http2-4.json
+2026-12-09T03:58:43.958030+00:00,2026-12-09T03:58:44.081956+00:00,segmented,it-client,http2,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12394433400186244,2,200,8388608,0.001936,0.015646,536150325.9619072,,,,,,,,,,0109-segmented-it-client-http2-5.json
+2026-12-09T03:58:44.082351+00:00,2026-12-09T03:58:44.194969+00:00,segmented,it-client,http3,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11263691700150957,3,200,8388608,0.002323,0.019737,425019405.1780919,,,,,,,,,,0110-segmented-it-client-http3-1.json
+2026-12-09T03:58:44.195400+00:00,2026-12-09T03:58:44.350940+00:00,segmented,it-client,http3,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.15556074999767588,3,200,8388608,0.002481,0.048204,174023068.62501037,,,,,,,,,,0111-segmented-it-client-http3-2.json
+2026-12-09T03:58:44.351534+00:00,2026-12-09T03:58:44.480113+00:00,segmented,it-client,http3,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12859808299981523,3,200,8388608,0.002352,0.021314,393572675.23693347,,,,,,,,,,0112-segmented-it-client-http3-3.json
+2026-12-09T03:58:44.480584+00:00,2026-12-09T03:58:44.610013+00:00,segmented,it-client,http3,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12944754100317368,3,200,8388608,0.002517,0.021806,384692653.39814734,,,,,,,,,,0113-segmented-it-client-http3-4.json
+2026-12-09T03:58:44.610461+00:00,2026-12-09T03:58:44.735387+00:00,segmented,it-client,http3,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1249454590069945,3,200,8388608,0.002167,0.018628,450322525.2308353,,,,,,,,,,0114-segmented-it-client-http3-5.json
+2026-12-09T03:58:44.735812+00:00,2026-12-09T03:58:47.847100+00:00,segmented,it-client,http80,1,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1113205410001683,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3005 milliseconds,0115-segmented-it-client-http80-1.json
+2026-12-09T03:58:47.847902+00:00,2026-12-09T03:58:50.980238+00:00,segmented,it-client,http80,2,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.132377207999525,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0116-segmented-it-client-http80-2.json
+2026-12-09T03:58:50.981272+00:00,2026-12-09T03:58:54.146140+00:00,segmented,it-client,http80,3,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1649129169964,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0117-segmented-it-client-http80-3.json
+2026-12-09T03:58:54.147246+00:00,2026-12-09T03:58:59.291108+00:00,segmented,it-client,iperf_tcp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.143896458997915,,,,,,,79696144932.2498,79685749603.6452,92,,,,,,,0118-segmented-it-client-iperf_tcp-1.json
+2026-12-09T03:58:59.292377+00:00,2026-12-09T03:59:04.425828+00:00,segmented,it-client,iperf_tcp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1334747090004385,,,,,,,79816690553.40497,79815672360.23914,135,,,,,,,0119-segmented-it-client-iperf_tcp-2.json
+2026-12-09T03:59:04.427017+00:00,2026-12-09T03:59:09.558637+00:00,segmented,it-client,iperf_tcp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.131651208997937,,,,,,,79395639146.14098,79395039260.2571,136,,,,,,,0120-segmented-it-client-iperf_tcp-3.json
+2026-12-09T03:59:09.559768+00:00,2026-12-09T03:59:14.693426+00:00,segmented,it-client,iperf_tcp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.133726917003514,,,,,,,71715286307.37222,71714664909.9517,387,,,,,,,0121-segmented-it-client-iperf_tcp-4.json
+2026-12-09T03:59:14.694759+00:00,2026-12-09T03:59:19.829055+00:00,segmented,it-client,iperf_tcp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.134318249998614,,,,,,,76543808164.995,76543180548.19495,1845,,,,,,,0122-segmented-it-client-iperf_tcp-5.json
+2026-12-09T03:59:19.830031+00:00,2026-12-09T03:59:24.976472+00:00,segmented,it-client,iperf_udp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.146459415998834,,,,,,,,,,9997825.73021825,0.03369735240790432,0,4318,0,,0123-segmented-it-client-iperf_udp-1.json
+2026-12-09T03:59:24.977180+00:00,2026-12-09T03:59:30.135160+00:00,segmented,it-client,iperf_udp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1580430419999175,,,,,,,,,,10000510.224890817,0.03843554653930334,0,4318,0,,0124-segmented-it-client-iperf_udp-2.json
+2026-12-09T03:59:30.136503+00:00,2026-12-09T03:59:35.296640+00:00,segmented,it-client,iperf_udp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.160180042003049,,,,,,,,,,10000282.296679415,0.038886616270268036,0,4318,0,,0125-segmented-it-client-iperf_udp-3.json
+2026-12-09T03:59:35.297938+00:00,2026-12-09T03:59:40.497342+00:00,segmented,it-client,iperf_udp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1994530000010855,,,,,,,,,,10000052.379624326,0.03047581667323757,0,4318,0,,0126-segmented-it-client-iperf_udp-4.json
+2026-12-09T03:59:40.500328+00:00,2026-12-09T03:59:45.663951+00:00,segmented,it-client,iperf_udp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1636607500040554,,,,,,,,,,10000760.158117685,0.02872415407561979,0,4318,0,,0127-segmented-it-client-iperf_udp-5.json
+2026-12-09T03:59:45.664912+00:00,2026-12-09T03:59:45.818941+00:00,segmented,management-client,http1.1,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.15405566599656595,1.1,200,8388608,0.003069,0.018789,446463782.00010645,,,,,,,,,,0128-segmented-management-client-http1.1-1.json
+2026-12-09T03:59:45.819492+00:00,2026-12-09T03:59:45.945620+00:00,segmented,management-client,http1.1,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12614787499478552,1.1,200,8388608,0.003282,0.017581,477140549.4568,,,,,,,,,,0129-segmented-management-client-http1.1-2.json
+2026-12-09T03:59:45.946077+00:00,2026-12-09T03:59:46.077129+00:00,segmented,management-client,http1.1,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13107158299681032,1.1,200,8388608,0.002029,0.015011,558830724.1356338,,,,,,,,,,0130-segmented-management-client-http1.1-3.json
+2026-12-09T03:59:46.077659+00:00,2026-12-09T03:59:46.220495+00:00,segmented,management-client,http1.1,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.14285229200322647,1.1,200,8388608,0.002028,0.016724,501591006.9361397,,,,,,,,,,0131-segmented-management-client-http1.1-4.json
+2026-12-09T03:59:46.220919+00:00,2026-12-09T03:59:46.377114+00:00,segmented,management-client,http1.1,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1562207919996581,1.1,200,8388608,0.002036,0.015262,549640152.011532,,,,,,,,,,0132-segmented-management-client-http1.1-5.json
+2026-12-09T03:59:46.377651+00:00,2026-12-09T03:59:46.505599+00:00,segmented,management-client,http2,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1279675830010092,2,200,8388608,0.003499,0.018435,455037049.09140223,,,,,,,,,,0133-segmented-management-client-http2-1.json
+2026-12-09T03:59:46.506053+00:00,2026-12-09T03:59:46.655598+00:00,segmented,management-client,http2,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.14956483299465617,2,200,8388608,0.002352,0.019502,430140908.62475646,,,,,,,,,,0134-segmented-management-client-http2-2.json
+2026-12-09T03:59:46.656040+00:00,2026-12-09T03:59:46.801548+00:00,segmented,management-client,http2,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.14553916699514957,2,200,8388608,0.00218,0.018396,456001739.50858885,,,,,,,,,,0135-segmented-management-client-http2-3.json
+2026-12-09T03:59:46.802113+00:00,2026-12-09T03:59:46.947243+00:00,segmented,management-client,http2,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.14515016700170236,2,200,8388608,0.002491,0.017648,475329102.4478694,,,,,,,,,,0136-segmented-management-client-http2-4.json
+2026-12-09T03:59:46.947686+00:00,2026-12-09T03:59:47.063947+00:00,segmented,management-client,http2,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11628037500486244,2,200,8388608,0.002199,0.016351,513033331.294722,,,,,,,,,,0137-segmented-management-client-http2-5.json
+2026-12-09T03:59:47.064382+00:00,2026-12-09T03:59:47.198477+00:00,segmented,management-client,http3,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1341203330011922,3,200,8388608,0.003196,0.024272,345608437.7059987,,,,,,,,,,0138-segmented-management-client-http3-1.json
+2026-12-09T03:59:47.198953+00:00,2026-12-09T03:59:47.327375+00:00,segmented,management-client,http3,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1284420419979142,3,200,8388608,0.002235,0.021006,399343425.6878987,,,,,,,,,,0139-segmented-management-client-http3-2.json
+2026-12-09T03:59:47.327821+00:00,2026-12-09T03:59:47.480302+00:00,segmented,management-client,http3,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.15249887500249315,3,200,8388608,0.002394,0.02577,325518354.6759798,,,,,,,,,,0140-segmented-management-client-http3-3.json
+2026-12-09T03:59:47.480846+00:00,2026-12-09T03:59:47.682433+00:00,segmented,management-client,http3,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.20160662499984028,3,200,8388608,0.008388,0.037883,221434627.66940317,,,,,,,,,,0141-segmented-management-client-http3-4.json
+2026-12-09T03:59:47.682846+00:00,2026-12-09T03:59:47.839839+00:00,segmented,management-client,http3,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.15701187500235392,3,200,8388608,0.003965,0.022261,376829792.0129374,,,,,,,,,,0142-segmented-management-client-http3-5.json
+2026-12-09T03:59:47.840260+00:00,2026-12-09T03:59:50.967377+00:00,segmented,management-client,http80,1,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.12717416700616,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0143-segmented-management-client-http80-1.json
+2026-12-09T03:59:50.968602+00:00,2026-12-09T03:59:54.123810+00:00,segmented,management-client,http80,2,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1552443750042585,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0144-segmented-management-client-http80-2.json
+2026-12-09T03:59:54.124877+00:00,2026-12-09T03:59:57.290648+00:00,segmented,management-client,http80,3,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1657899159981753,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0145-segmented-management-client-http80-3.json
+2026-12-09T03:59:57.291257+00:00,2026-12-09T04:00:02.459666+00:00,segmented,management-client,iperf_tcp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.168428875003883,,,,,,,79784298083.55048,79783676267.45793,0,,,,,,,0146-segmented-management-client-iperf_tcp-1.json
+2026-12-09T04:00:02.460464+00:00,2026-12-09T04:00:07.590607+00:00,segmented,management-client,iperf_tcp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.130169500000193,,,,,,,78361434174.7436,78360939317.66248,1592,,,,,,,0147-segmented-management-client-iperf_tcp-2.json
+2026-12-09T04:00:07.591765+00:00,2026-12-09T04:00:12.714310+00:00,segmented,management-client,iperf_tcp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.122565542005759,,,,,,,80013915337.4012,80013436949.48155,0,,,,,,,0148-segmented-management-client-iperf_tcp-3.json
+2026-12-09T04:00:12.715482+00:00,2026-12-09T04:00:17.843556+00:00,segmented,management-client,iperf_tcp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.128098291999777,,,,,,,79267914646.35536,79267138649.8665,271,,,,,,,0149-segmented-management-client-iperf_tcp-4.json
+2026-12-09T04:00:17.844370+00:00,2026-12-09T04:00:22.967104+00:00,segmented,management-client,iperf_tcp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.122773292001511,,,,,,,77052604479.10106,77051997619.1157,8852,,,,,,,0150-segmented-management-client-iperf_tcp-5.json
+2026-12-09T04:00:22.968525+00:00,2026-12-09T04:00:28.117226+00:00,segmented,management-client,iperf_udp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.148717959003989,,,,,,,,,,9997706.49905237,0.039051240951249476,0,4317,0,,0151-segmented-management-client-iperf_udp-1.json
+2026-12-09T04:00:28.118331+00:00,2026-12-09T04:00:33.281770+00:00,segmented,management-client,iperf_udp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.163491250001243,,,,,,,,,,10000251.04916966,0.0417609962789318,0,4319,0,,0152-segmented-management-client-iperf_udp-2.json
+2026-12-09T04:00:33.282989+00:00,2026-12-09T04:00:38.411722+00:00,segmented,management-client,iperf_udp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.128734584002814,,,,,,,,,,9999787.33763508,0.0409889698718184,0,4319,0,,0153-segmented-management-client-iperf_udp-3.json
+2026-12-09T04:00:38.412259+00:00,2026-12-09T04:00:43.545921+00:00,segmented,management-client,iperf_udp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.133704207997653,,,,,,,,,,9999335.56795056,0.03256539379424514,0,4321,0,,0154-segmented-management-client-iperf_udp-4.json
+2026-12-09T04:00:43.547288+00:00,2026-12-09T04:00:48.695263+00:00,segmented,management-client,iperf_udp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1480247500003316,,,,,,,,,,9998572.036100175,0.02336797231811175,0,4317,0,,0155-segmented-management-client-iperf_udp-5.json
+2026-12-09T04:00:48.696538+00:00,2026-12-09T04:00:51.853669+00:00,segmented,guest-client,http1.1,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.157187917000556,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0156-segmented-guest-client-http1.1-1.json
+2026-12-09T04:00:51.854554+00:00,2026-12-09T04:00:55.006354+00:00,segmented,guest-client,http1.1,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.151864250001381,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0157-segmented-guest-client-http1.1-2.json
+2026-12-09T04:00:55.008020+00:00,2026-12-09T04:00:58.171713+00:00,segmented,guest-client,http1.1,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.16373058300087,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0158-segmented-guest-client-http1.1-3.json
+2026-12-09T04:00:58.173067+00:00,2026-12-09T04:01:01.367024+00:00,segmented,guest-client,http2,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1939845419983612,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0159-segmented-guest-client-http2-1.json
+2026-12-09T04:01:01.368051+00:00,2026-12-09T04:01:04.534364+00:00,segmented,guest-client,http2,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1663587500006543,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0160-segmented-guest-client-http2-2.json
+2026-12-09T04:01:04.535561+00:00,2026-12-09T04:01:07.687665+00:00,segmented,guest-client,http2,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.152160958001332,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3004 milliseconds,0161-segmented-guest-client-http2-3.json
+2026-12-09T04:01:07.688924+00:00,2026-12-09T04:01:10.838618+00:00,segmented,guest-client,http3,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.149741291999817,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0162-segmented-guest-client-http3-1.json
+2026-12-09T04:01:10.839645+00:00,2026-12-09T04:01:14.019163+00:00,segmented,guest-client,http3,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.17959300000075,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0163-segmented-guest-client-http3-2.json
+2026-12-09T04:01:14.020649+00:00,2026-12-09T04:01:17.195774+00:00,segmented,guest-client,http3,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1751479160011513,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0164-segmented-guest-client-http3-3.json
+2026-12-09T04:01:17.197270+00:00,2026-12-09T04:01:20.381084+00:00,segmented,guest-client,http80,1,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1838583330027177,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0165-segmented-guest-client-http80-1.json
+2026-12-09T04:01:20.382246+00:00,2026-12-09T04:01:23.544136+00:00,segmented,guest-client,http80,2,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1619370000044,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3004 milliseconds,0166-segmented-guest-client-http80-2.json
+2026-12-09T04:01:23.545194+00:00,2026-12-09T04:01:26.715757+00:00,segmented,guest-client,http80,3,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1706147080039955,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0167-segmented-guest-client-http80-3.json
+2026-12-09T04:01:26.716873+00:00,2026-12-09T04:01:29.880202+00:00,segmented,guest-client,iperf_tcp,1,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.163378625002224,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0168-segmented-guest-client-iperf_tcp-1.json
+2026-12-09T04:01:29.881475+00:00,2026-12-09T04:01:33.037882+00:00,segmented,guest-client,iperf_tcp,2,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.156496249997872,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0169-segmented-guest-client-iperf_tcp-2.json
+2026-12-09T04:01:33.039578+00:00,2026-12-09T04:01:36.194846+00:00,segmented,guest-client,iperf_tcp,3,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.155267999994976,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0170-segmented-guest-client-iperf_tcp-3.json
+2026-12-09T04:01:36.195938+00:00,2026-12-09T04:01:39.354922+00:00,segmented,guest-client,iperf_udp,1,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1590104999995674,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0171-segmented-guest-client-iperf_udp-1.json
+2026-12-09T04:01:39.355812+00:00,2026-12-09T04:01:42.513260+00:00,segmented,guest-client,iperf_udp,2,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1574791250022827,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0172-segmented-guest-client-iperf_udp-2.json
+2026-12-09T04:01:42.514181+00:00,2026-12-09T04:01:45.681827+00:00,segmented,guest-client,iperf_udp,3,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1676874999975553,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0173-segmented-guest-client-iperf_udp-3.json
+2026-12-09T04:01:46.134399+00:00,2026-12-09T04:01:46.260312+00:00,block-quic,it-client,http1.1,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12592774999939138,1.1,200,8388608,0.002693,0.017211,487398059.38062865,,,,,,,,,,0177-block-quic-it-client-http1.1-1.json
+2026-12-09T04:01:46.260767+00:00,2026-12-09T04:01:46.380986+00:00,block-quic,it-client,http1.1,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1202302499950747,1.1,200,8388608,0.001755,0.012525,669749141.7165669,,,,,,,,,,0178-block-quic-it-client-http1.1-2.json
+2026-12-09T04:01:46.381382+00:00,2026-12-09T04:01:46.494684+00:00,block-quic,it-client,http1.1,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11331620800046949,1.1,200,8388608,0.00164,0.012264,684002609.2628832,,,,,,,,,,0179-block-quic-it-client-http1.1-3.json
+2026-12-09T04:01:46.495087+00:00,2026-12-09T04:01:46.607819+00:00,block-quic,it-client,http1.1,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11274787499860395,1.1,200,8388608,0.001762,0.013609,616401499.0080094,,,,,,,,,,0180-block-quic-it-client-http1.1-4.json
+2026-12-09T04:01:46.608237+00:00,2026-12-09T04:01:46.724899+00:00,block-quic,it-client,http1.1,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11667779100389453,1.1,200,8388608,0.001755,0.013974,600301130.6712465,,,,,,,,,,0181-block-quic-it-client-http1.1-5.json
+2026-12-09T04:01:46.725339+00:00,2026-12-09T04:01:46.845866+00:00,block-quic,it-client,http2,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12054691600496881,2,200,8388608,0.00213,0.016071,521971750.3577874,,,,,,,,,,0182-block-quic-it-client-http2-1.json
+2026-12-09T04:01:46.847065+00:00,2026-12-09T04:01:46.970882+00:00,block-quic,it-client,http2,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12383549999503884,2,200,8388608,0.002094,0.016413,511095351.2459636,,,,,,,,,,0183-block-quic-it-client-http2-2.json
+2026-12-09T04:01:46.971288+00:00,2026-12-09T04:01:47.091537+00:00,block-quic,it-client,http2,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12026520800282015,2,200,8388608,0.002627,0.01572,533626463.10432565,,,,,,,,,,0184-block-quic-it-client-http2-3.json
+2026-12-09T04:01:47.091945+00:00,2026-12-09T04:01:47.221723+00:00,block-quic,it-client,http2,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1298076660023071,2,200,8388608,0.00261,0.017367,483019980.4226406,,,,,,,,,,0185-block-quic-it-client-http2-4.json
+2026-12-09T04:01:47.222177+00:00,2026-12-09T04:01:47.346989+00:00,block-quic,it-client,http2,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12483204200543696,2,200,8388608,0.002018,0.016045,522817575.568713,,,,,,,,,,0186-block-quic-it-client-http2-5.json
+2026-12-09T04:01:47.347474+00:00,2026-12-09T04:01:50.468084+00:00,block-quic,it-client,http3,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1206707500023185,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0187-block-quic-it-client-http3-1.json
+2026-12-09T04:01:50.469438+00:00,2026-12-09T04:01:53.623405+00:00,block-quic,it-client,http3,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1539852499990957,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0188-block-quic-it-client-http3-2.json
+2026-12-09T04:01:53.624459+00:00,2026-12-09T04:01:56.780976+00:00,block-quic,it-client,http3,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1565366669965442,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0189-block-quic-it-client-http3-3.json
+2026-12-09T04:01:56.781567+00:00,2026-12-09T04:01:59.967395+00:00,block-quic,it-client,http80,1,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.185867625004903,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0190-block-quic-it-client-http80-1.json
+2026-12-09T04:01:59.968834+00:00,2026-12-09T04:02:03.127430+00:00,block-quic,it-client,http80,2,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.158636457999819,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0191-block-quic-it-client-http80-2.json
+2026-12-09T04:02:03.128552+00:00,2026-12-09T04:02:06.304963+00:00,block-quic,it-client,http80,3,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1764401660038857,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0192-block-quic-it-client-http80-3.json
+2026-12-09T04:02:06.306277+00:00,2026-12-09T04:02:11.467402+00:00,block-quic,it-client,iperf_tcp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1612587500058,,,,,,,78657918710.2751,78657038888.6969,2689,,,,,,,0193-block-quic-it-client-iperf_tcp-1.json
+2026-12-09T04:02:11.469457+00:00,2026-12-09T04:02:16.609867+00:00,block-quic,it-client,iperf_tcp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.140414041998156,,,,,,,80487456353.7483,80487006635.4831,79,,,,,,,0194-block-quic-it-client-iperf_tcp-2.json
+2026-12-09T04:02:16.610799+00:00,2026-12-09T04:02:21.734721+00:00,block-quic,it-client,iperf_tcp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.123936832998879,,,,,,,79598717488.73904,79598179221.76733,132,,,,,,,0195-block-quic-it-client-iperf_tcp-3.json
+2026-12-09T04:02:21.735737+00:00,2026-12-09T04:02:26.845249+00:00,block-quic,it-client,iperf_tcp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.109528291002789,,,,,,,77939208308.9017,77938529803.99887,595,,,,,,,0196-block-quic-it-client-iperf_tcp-4.json
+2026-12-09T04:02:26.846286+00:00,2026-12-09T04:02:32.010774+00:00,block-quic,it-client,iperf_tcp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.164505833003204,,,,,,,78421908194.6657,78420700971.7181,2,,,,,,,0197-block-quic-it-client-iperf_tcp-5.json
+2026-12-09T04:02:32.011596+00:00,2026-12-09T04:02:37.150242+00:00,block-quic,it-client,iperf_udp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.138674500005436,,,,,,,,,,9997457.43847117,0.045232189534058616,0,4319,0,,0198-block-quic-it-client-iperf_udp-1.json
+2026-12-09T04:02:37.151670+00:00,2026-12-09T04:02:42.338970+00:00,block-quic,it-client,iperf_udp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.187342999997782,,,,,,,,,,9999567.68896961,0.03684118225265719,0,4317,0,,0199-block-quic-it-client-iperf_udp-2.json
+2026-12-09T04:02:42.340186+00:00,2026-12-09T04:02:47.508792+00:00,block-quic,it-client,iperf_udp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.168636207999953,,,,,,,,,,9998266.5856914,0.0345951542327053,0,4319,0,,0200-block-quic-it-client-iperf_udp-3.json
+2026-12-09T04:02:47.509976+00:00,2026-12-09T04:02:52.651598+00:00,block-quic,it-client,iperf_udp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.141646709002089,,,,,,,,,,9999866.454433173,0.033633559019471244,0,4318,0,,0201-block-quic-it-client-iperf_udp-4.json
+2026-12-09T04:02:52.652555+00:00,2026-12-09T04:02:57.788116+00:00,block-quic,it-client,iperf_udp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.135598000000755,,,,,,,,,,9998459.87199683,0.03619774659463119,0,4322,0,,0202-block-quic-it-client-iperf_udp-5.json
+2026-12-09T04:02:57.790026+00:00,2026-12-09T04:02:57.960112+00:00,block-quic,management-client,http1.1,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1700922919990262,1.1,200,8388608,0.002916,0.017885,469030360.63740563,,,,,,,,,,0203-block-quic-management-client-http1.1-1.json
+2026-12-09T04:02:57.960678+00:00,2026-12-09T04:02:58.087872+00:00,block-quic,management-client,http1.1,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1272147080017021,1.1,200,8388608,0.002225,0.01557,538767373.1535003,,,,,,,,,,0204-block-quic-management-client-http1.1-2.json
+2026-12-09T04:02:58.088403+00:00,2026-12-09T04:02:58.209867+00:00,block-quic,management-client,http1.1,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12148458400042728,1.1,200,8388608,0.001863,0.014762,568256875.7620919,,,,,,,,,,0205-block-quic-management-client-http1.1-3.json
+2026-12-09T04:02:58.210318+00:00,2026-12-09T04:02:58.330226+00:00,block-quic,management-client,http1.1,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.11992429100064328,1.1,200,8388608,0.001983,0.014946,561261073.196842,,,,,,,,,,0206-block-quic-management-client-http1.1-4.json
+2026-12-09T04:02:58.330661+00:00,2026-12-09T04:02:58.454063+00:00,block-quic,management-client,http1.1,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12342058300419012,1.1,200,8388608,0.002098,0.015553,539356265.6722176,,,,,,,,,,0207-block-quic-management-client-http1.1-5.json
+2026-12-09T04:02:58.454503+00:00,2026-12-09T04:02:58.584936+00:00,block-quic,management-client,http2,1,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.13044970799819566,2,200,8388608,0.002046,0.017343,483688404.5436199,,,,,,,,,,0208-block-quic-management-client-http2-1.json
+2026-12-09T04:02:58.586145+00:00,2026-12-09T04:02:58.702539+00:00,block-quic,management-client,http2,2,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.1164159159961855,2,200,8388608,0.002234,0.01593,526591839.29692405,,,,,,,,,,0209-block-quic-management-client-http2-2.json
+2026-12-09T04:02:58.703047+00:00,2026-12-09T04:02:58.824304+00:00,block-quic,management-client,http2,3,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12127358299767366,2,200,8388608,0.002248,0.016138,519804684.595365,,,,,,,,,,0210-block-quic-management-client-http2-3.json
+2026-12-09T04:02:58.824688+00:00,2026-12-09T04:02:58.946226+00:00,block-quic,management-client,http2,4,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12155837500176858,2,200,8388608,0.002076,0.016972,494261607.35328776,,,,,,,,,,0211-block-quic-management-client-http2-4.json
+2026-12-09T04:02:58.946632+00:00,2026-12-09T04:02:59.068038+00:00,block-quic,management-client,http2,5,5,allow,allowed,True,https://web.lab/payload.bin,0,False,0.12142208300065249,2,200,8388608,0.002074,0.017441,480970586.54893637,,,,,,,,,,0212-block-quic-management-client-http2-5.json
+2026-12-09T04:02:59.068519+00:00,2026-12-09T04:03:02.171746+00:00,block-quic,management-client,http3,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.103247041995928,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0213-block-quic-management-client-http3-1.json
+2026-12-09T04:03:02.172250+00:00,2026-12-09T04:03:05.302299+00:00,block-quic,management-client,http3,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1301124169985997,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0214-block-quic-management-client-http3-2.json
+2026-12-09T04:03:05.303627+00:00,2026-12-09T04:03:08.460027+00:00,block-quic,management-client,http3,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1564326670049923,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0215-block-quic-management-client-http3-3.json
+2026-12-09T04:03:08.461156+00:00,2026-12-09T04:03:11.627953+00:00,block-quic,management-client,http80,1,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.166846041996905,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3006 milliseconds,0216-block-quic-management-client-http80-1.json
+2026-12-09T04:03:11.629127+00:00,2026-12-09T04:03:14.782337+00:00,block-quic,management-client,http80,2,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1532531669945456,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0217-block-quic-management-client-http80-2.json
+2026-12-09T04:03:14.783529+00:00,2026-12-09T04:03:17.941135+00:00,block-quic,management-client,http80,3,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1576354170028935,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0218-block-quic-management-client-http80-3.json
+2026-12-09T04:03:17.942333+00:00,2026-12-09T04:03:23.108532+00:00,block-quic,management-client,iperf_tcp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.167397917000926,,,,,,,77601832900.854,77598648703.68994,427,,,,,,,0219-block-quic-management-client-iperf_tcp-1.json
+2026-12-09T04:03:23.110913+00:00,2026-12-09T04:03:28.272658+00:00,block-quic,management-client,iperf_tcp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.16177633299958,,,,,,,79516045484.97124,79514598822.7111,1,,,,,,,0220-block-quic-management-client-iperf_tcp-2.json
+2026-12-09T04:03:28.273821+00:00,2026-12-09T04:03:33.425842+00:00,block-quic,management-client,iperf_tcp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.152051208999183,,,,,,,79042463492.65755,79042025233.20766,21,,,,,,,0221-block-quic-management-client-iperf_tcp-3.json
+2026-12-09T04:03:33.427032+00:00,2026-12-09T04:03:38.557365+00:00,block-quic,management-client,iperf_tcp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1303525420007645,,,,,,,78565222464.69827,78564615473.79147,226,,,,,,,0222-block-quic-management-client-iperf_tcp-4.json
+2026-12-09T04:03:38.559184+00:00,2026-12-09T04:03:43.711021+00:00,block-quic,management-client,iperf_tcp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.151873000002524,,,,,,,79931386706.36577,79930973538.24226,0,,,,,,,0223-block-quic-management-client-iperf_tcp-5.json
+2026-12-09T04:03:43.712366+00:00,2026-12-09T04:03:48.838392+00:00,block-quic,management-client,iperf_udp,1,5,allow,allowed,True,10.10.20.11:5201,0,False,5.126042832998792,,,,,,,,,,10001370.530084895,0.32044806044769775,0,4319,0,,0224-block-quic-management-client-iperf_udp-1.json
+2026-12-09T04:03:48.839203+00:00,2026-12-09T04:03:53.965226+00:00,block-quic,management-client,iperf_udp,2,5,allow,allowed,True,10.10.20.11:5201,0,False,5.1260414170028525,,,,,,,,,,9998882.9652196,0.027308386467832763,0,4318,0,,0225-block-quic-management-client-iperf_udp-2.json
+2026-12-09T04:03:53.965916+00:00,2026-12-09T04:03:59.111132+00:00,block-quic,management-client,iperf_udp,3,5,allow,allowed,True,10.10.20.11:5201,0,False,5.145036125002662,,,,,,,,,,9998667.994007373,0.0317293575330635,0,4317,0,,0226-block-quic-management-client-iperf_udp-3.json
+2026-12-09T04:03:59.112777+00:00,2026-12-09T04:04:04.293073+00:00,block-quic,management-client,iperf_udp,4,5,allow,allowed,True,10.10.20.11:5201,0,False,5.179966916999547,,,,,,,,,,9999089.830818905,0.060137504059677986,0,4317,0,,0227-block-quic-management-client-iperf_udp-4.json
+2026-12-09T04:04:04.293653+00:00,2026-12-09T04:04:09.443591+00:00,block-quic,management-client,iperf_udp,5,5,allow,allowed,True,10.10.20.11:5201,0,False,5.149749625001277,,,,,,,,,,10000572.207166186,0.041166990434659746,0,4318,0,,0228-block-quic-management-client-iperf_udp-5.json
+2026-12-09T04:04:09.445145+00:00,2026-12-09T04:04:12.626668+00:00,block-quic,guest-client,http1.1,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1814360420030425,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0229-block-quic-guest-client-http1.1-1.json
+2026-12-09T04:04:12.627908+00:00,2026-12-09T04:04:15.777968+00:00,block-quic,guest-client,http1.1,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1499850420004805,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3002 milliseconds,0230-block-quic-guest-client-http1.1-2.json
+2026-12-09T04:04:15.778665+00:00,2026-12-09T04:04:18.939053+00:00,block-quic,guest-client,http1.1,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1603282910000416,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3001 milliseconds,0231-block-quic-guest-client-http1.1-3.json
+2026-12-09T04:04:18.939703+00:00,2026-12-09T04:04:22.168969+00:00,block-quic,guest-client,http2,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.2292622919994756,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0232-block-quic-guest-client-http2-1.json
+2026-12-09T04:04:22.170322+00:00,2026-12-09T04:04:25.329958+00:00,block-quic,guest-client,http2,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.159625665997737,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3002 milliseconds,0233-block-quic-guest-client-http2-2.json
+2026-12-09T04:04:25.331265+00:00,2026-12-09T04:04:28.503279+00:00,block-quic,guest-client,http2,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1720067910064245,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0234-block-quic-guest-client-http2-3.json
+2026-12-09T04:04:28.504906+00:00,2026-12-09T04:04:31.693711+00:00,block-quic,guest-client,http3,1,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.188818333001109,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3007 milliseconds,0235-block-quic-guest-client-http3-1.json
+2026-12-09T04:04:31.695004+00:00,2026-12-09T04:04:34.861288+00:00,block-quic,guest-client,http3,2,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.166284500002803,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3003 milliseconds,0236-block-quic-guest-client-http3-2.json
+2026-12-09T04:04:34.862545+00:00,2026-12-09T04:04:38.048505+00:00,block-quic,guest-client,http3,3,3,deny,network_nonresponse,True,https://web.lab/payload.bin,28,False,3.1859851670014905,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3004 milliseconds,0237-block-quic-guest-client-http3-3.json
+2026-12-09T04:04:38.049825+00:00,2026-12-09T04:04:41.213342+00:00,block-quic,guest-client,http80,1,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1635388330032583,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3002 milliseconds,0238-block-quic-guest-client-http80-1.json
+2026-12-09T04:04:41.214505+00:00,2026-12-09T04:04:44.378542+00:00,block-quic,guest-client,http80,2,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1640645420047804,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3002 milliseconds,0239-block-quic-guest-client-http80-2.json
+2026-12-09T04:04:44.379901+00:00,2026-12-09T04:04:47.545947+00:00,block-quic,guest-client,http80,3,3,deny,network_nonresponse,True,http://web.lab/payload.bin,28,False,3.1660765420019743,,,,,,,,,,,,,,,curl: (28) Connection timed out after 3002 milliseconds,0240-block-quic-guest-client-http80-3.json
+2026-12-09T04:04:47.547382+00:00,2026-12-09T04:04:50.711192+00:00,block-quic,guest-client,iperf_tcp,1,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1638371250010096,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0241-block-quic-guest-client-iperf_tcp-1.json
+2026-12-09T04:04:50.712413+00:00,2026-12-09T04:04:53.860388+00:00,block-quic,guest-client,iperf_tcp,2,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1479962919984246,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0242-block-quic-guest-client-iperf_tcp-2.json
+2026-12-09T04:04:53.861403+00:00,2026-12-09T04:04:56.999488+00:00,block-quic,guest-client,iperf_tcp,3,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1381315830003587,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0243-block-quic-guest-client-iperf_tcp-3.json
+2026-12-09T04:04:57.000861+00:00,2026-12-09T04:05:00.159846+00:00,block-quic,guest-client,iperf_udp,1,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1590060829985305,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0244-block-quic-guest-client-iperf_udp-1.json
+2026-12-09T04:05:00.160726+00:00,2026-12-09T04:05:03.319575+00:00,block-quic,guest-client,iperf_udp,2,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1588974999976926,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0245-block-quic-guest-client-iperf_udp-2.json
+2026-12-09T04:05:03.321466+00:00,2026-12-09T04:05:06.500776+00:00,block-quic,guest-client,iperf_udp,3,3,deny,network_nonresponse,True,10.10.20.11:5201,1,False,3.1793417080043582,,,,,,,,,,,,,,,"{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.19.1"",
+		""system_info"":	""Linux guest-client 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""unable to connect to server - server may have stopped running or use a different port, firewall issue, etc.: Operation timed out""
+}",0246-block-quic-guest-client-iperf_udp-3.json

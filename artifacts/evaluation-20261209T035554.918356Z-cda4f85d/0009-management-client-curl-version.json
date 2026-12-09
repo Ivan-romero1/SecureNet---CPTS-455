@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-09T03:55:56.096967+00:00",
+  "finished_utc": "2026-12-09T03:55:56.228307+00:00",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "compose.yaml",
+    "exec",
+    "-T",
+    "management-client",
+    "curl",
+    "--version"
+  ],
+  "exit_code": 0,
+  "stdout": "curl 8.23.0 (aarch64-unknown-linux-musl) libcurl/8.23.0 GnuTLS/3.8.14 zlib/1.3.2 brotli/1.2.1 zstd/1.6.0 libidn2/2.3.8 nghttp2/1.69.0 ngtcp2/1.22.1 nghttp3/1.13.1\nRelease-Date: 2026-10-14\nProtocols: dict file ftp ftps gopher gophers http https imap imaps ipfs ipns mqtt mqtts pop3 pop3s rtsp smtp smtps telnet tftp ws wss\nFeatures: alt-svc AsynchDNS brotli HSTS HTTP2 HTTP3 HTTPS-proxy IDN IPv6 Largefile libz SSL threadsafe UnixSockets zstd\n",
+  "stderr": "",
+  "host_timeout": false,
+  "wall_time_s": 0.13136924999707844,
+  "raw_log": "0009-management-client-curl-version.json"
+}

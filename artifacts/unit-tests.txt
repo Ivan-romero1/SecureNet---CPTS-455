@@ -1,0 +1,51 @@
+test_allow_counter_selection (test_demo.DemoTests.test_allow_counter_selection) ... ok
+test_allowed_requires_counter_increment_and_assigns_port (test_demo.DemoTests.test_allowed_requires_counter_increment_and_assigns_port) ... ok
+test_capture_requires_zero_kernel_drops_and_packets (test_demo.DemoTests.test_capture_requires_zero_kernel_drops_and_packets) ... ok
+test_denial_requires_no_connection_or_partial_response (test_demo.DemoTests.test_denial_requires_no_connection_or_partial_response) ... ok
+test_exact_allowed_version (test_demo.DemoTests.test_exact_allowed_version) ... ok
+test_per_flow_direction_protocol_and_tuple (test_demo.DemoTests.test_per_flow_direction_protocol_and_tuple) ... ok
+test_connected_application_stall_is_not_firewall_denial (test_evaluation.ClassificationTests.test_connected_application_stall_is_not_firewall_denial) ... ok
+test_exec_errors_host_deadline_and_unexpected_success_fail (test_evaluation.ClassificationTests.test_exec_errors_host_deadline_and_unexpected_success_fail) ... ok
+test_finally_restores_after_preflight_failure (test_evaluation.ClassificationTests.test_finally_restores_after_preflight_failure) ... FAIL segmented  it-client         HTTP/1.1 expected=allow
+PASS segmented  it-client         HTTP/1.1 expected=allow
+Evidence: /var/folders/83/v3yzlx1513538xhx901rkdh40000gn/T/tmpe68omaj4/evaluation-20261209T040734.594042Z-5755aa3d
+ok
+test_full_policy_matrix (test_evaluation.ClassificationTests.test_full_policy_matrix) ... ok
+test_http2_fallback_and_fixture_error (test_evaluation.ClassificationTests.test_http2_fallback_and_fixture_error) ... ok
+test_http3_success_and_fallback (test_evaluation.ClassificationTests.test_http3_success_and_fallback) ... ok
+test_iperf_denial_requires_connect_error (test_evaluation.ClassificationTests.test_iperf_denial_requires_connect_error) ... ok
+test_network_nonresponse_is_not_allowed_success (test_evaluation.ClassificationTests.test_network_nonresponse_is_not_allowed_success) ... ok
+test_partial_download_timeout_not_denial (test_evaluation.ClassificationTests.test_partial_download_timeout_not_denial) ... ok
+test_redirect_control (test_evaluation.ClassificationTests.test_redirect_control) ... ok
+test_tcp_separate_sender_receiver (test_evaluation.ClassificationTests.test_tcp_separate_sender_receiver) ... ok
+test_udp_receiver_not_sender (test_evaluation.ClassificationTests.test_udp_receiver_not_sender) ... ok
+test_functional_test_sets_segmented_before_probes (test_lab.CliTests.test_functional_test_sets_segmented_before_probes) ... ok
+test_test_subcommand_dispatches (test_lab.CliTests.test_test_subcommand_dispatches) ... ok
+test_curl_connect_failure_and_timeout_are_expected_denials (test_lab.ProbeTests.test_curl_connect_failure_and_timeout_are_expected_denials) ... ok
+test_firewall_rejects_drop_action (test_lab.ProbeTests.test_firewall_rejects_drop_action) ... ok
+test_firewall_rejects_wrong_destination (test_lab.ProbeTests.test_firewall_rejects_wrong_destination) ... ok
+test_forward_rule_match_ignores_option_order (test_lab.ProbeTests.test_forward_rule_match_ignores_option_order) ... ok
+test_http3_requires_negotiated_version_three (test_lab.ProbeTests.test_http3_requires_negotiated_version_three) ... ok
+test_iperf_connection_refusal_or_timeout_is_expected_denial (test_lab.ProbeTests.test_iperf_connection_refusal_or_timeout_is_expected_denial) ... ok
+test_negated_anti_spoof_rule_is_not_a_positive_permit (test_lab.ProbeTests.test_negated_anti_spoof_rule_is_not_a_positive_permit) ... ok
+test_positive_probe_succeeds (test_lab.ProbeTests.test_positive_probe_succeeds) ... ok
+test_readiness_retries_network_timeout_but_rejects_exec_failure (test_lab.ProbeTests.test_readiness_retries_network_timeout_but_rejects_exec_failure) ... ok
+test_successful_negative_probe_fails (test_lab.ProbeTests.test_successful_negative_probe_fails) ... ok
+test_unavailable_container_and_unrelated_errors_do_not_pass_negative_probe (test_lab.ProbeTests.test_unavailable_container_and_unrelated_errors_do_not_pass_negative_probe) ... ok
+test_run_execution_error_is_reported (test_lab.RunTests.test_run_execution_error_is_reported) ... ok
+test_run_uses_repo_cwd_and_utf8 (test_lab.RunTests.test_run_uses_repo_cwd_and_utf8) ... ok
+test_allowed_http3_fallback_rejected (test_validate_results.ValidationTests.test_allowed_http3_fallback_rejected) ... ok
+test_complete_matrix_passes_and_bytes_preserved (test_validate_results.ValidationTests.test_complete_matrix_passes_and_bytes_preserved) ... ok
+test_connected_stall_rejected_by_current_classifier (test_validate_results.ValidationTests.test_connected_stall_rejected_by_current_classifier) ... ok
+test_csv_disagreement (test_validate_results.ValidationTests.test_csv_disagreement) ... ok
+test_duplicate_trial_not_masked_by_total_count (test_validate_results.ValidationTests.test_duplicate_trial_not_masked_by_total_count) ... ok
+test_missing_trial_even_when_json_and_csv_agree (test_validate_results.ValidationTests.test_missing_trial_even_when_json_and_csv_agree) ... ok
+test_numerical_metric_tolerance_and_corruption (test_validate_results.ValidationTests.test_numerical_metric_tolerance_and_corruption) ... ok
+test_partial_run_writes_failed_validation (test_validate_results.ValidationTests.test_partial_run_writes_failed_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.095s
+
+OK
+Client curl 8.0.0
+Starting from segmented policy; test always leaves segmented policy applied.

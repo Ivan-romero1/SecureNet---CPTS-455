@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-09T04:05:06.639847+00:00",
+  "finished_utc": "2026-12-09T04:05:06.828774+00:00",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "compose.yaml",
+    "exec",
+    "-T",
+    "router",
+    "/bin/sh",
+    "/scripts/set-policy.sh",
+    "segmented"
+  ],
+  "exit_code": 0,
+  "stdout": "Applied policy: segmented (FORWARD default DROP; conntrack flushed)\n",
+  "stderr": "conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.\n",
+  "host_timeout": false,
+  "wall_time_s": 0.18895708299532998,
+  "raw_log": "0248-policy-segmented.json"
+}

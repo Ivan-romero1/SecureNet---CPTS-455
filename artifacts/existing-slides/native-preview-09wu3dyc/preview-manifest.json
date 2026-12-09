@@ -1,0 +1,46 @@
+{
+  "source": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/deliverables/455 Template.pptx",
+  "source_sha256": "8c8816e9aef9f3e0844c978cf3bef18b58ad61b23c0a18d59175962cad326f83",
+  "native_preview": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-09wu3dyc/455 Template.pptx.qlpreview/Preview.html",
+  "native_archive": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-09wu3dyc/455 Template.pptx.qlpreview/Preview.native.html",
+  "native_html_sha256": "a7d249966a02433fcf89b4f2b3aacd4e2b018172d4209aca1ee65c4e28a006b5",
+  "browser_preview": "/Users/warrenchristian/Developer/securenet-2026-12-08/project/artifacts/existing-slides/native-preview-09wu3dyc/455 Template.pptx.qlpreview/BrowserPreview.html",
+  "slides": 14,
+  "pdf_image_conversions": {
+    "Attachment1.pdf": {
+      "png": "Attachment1.browser.png",
+      "width": 336,
+      "height": 336,
+      "alpha": true
+    },
+    "Attachment2.pdf": {
+      "png": "Attachment2.browser.png",
+      "width": 152,
+      "height": 152,
+      "alpha": true
+    }
+  },
+  "selectors": [
+    "#slide-01",
+    "#slide-02",
+    "#slide-03",
+    "#slide-04",
+    "#slide-05",
+    "#slide-06",
+    "#slide-07",
+    "#slide-08",
+    "#slide-09",
+    "#slide-10",
+    "#slide-11",
+    "#slide-12",
+    "#slide-13",
+    "#slide-14"
+  ],
+  "serve_command": "python3 -m http.server 8765 --bind 127.0.0.1 --directory '/Users/warrenchristian/Developer/securenet-2026-12-08/project'",
+  "url": "http://127.0.0.1:8765/artifacts/existing-slides/native-preview-09wu3dyc/455%20Template.pptx.qlpreview/BrowserPreview.html",
+  "limitations": [
+    "Native QuickLook conversion, not a PowerPoint/Keynote export.",
+    "Browser fonts and QuickLook conversion may differ from the authored deck.",
+    "No browser screenshot or print-to-PDF is performed by this helper."
+  ]
+}

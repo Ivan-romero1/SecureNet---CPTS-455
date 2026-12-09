@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>SecureNet measured experiment evidence</title>
+<style>body{font:17px system-ui;margin:32px;color:#16324f;max-width:960px}
+table{border-collapse:collapse;width:100%}td,th{padding:9px;border:1px solid #b7c8d3;text-align:left}
+th{background:#e8f3f4}code{font-size:13px;overflow-wrap:anywhere}p{line-height:1.5}
+</style><h1>SecureNet: measured Docker results</h1>
+<p>WSU CPTS 455 · Warren Christian · Performance and monitoring</p>
+<p>Five authorized trials and three expected-denial trials per combination.
+HTTP/1.1, HTTP/2, HTTP/3, TCP/80 control, TCP iperf and UDP iperf.
+Policy matches and successful connections are different quantities.</p>
+<table><tr><th>Policy</th><th>Client</th><th>Policy matches</th><th>Connections succeeded</th></tr>
+<tr><td>baseline</td><td>it-client</td><td>30/30</td><td>30/30</td></tr>
+<tr><td>baseline</td><td>management-client</td><td>30/30</td><td>30/30</td></tr>
+<tr><td>baseline</td><td>guest-client</td><td>18/18</td><td>0/18</td></tr>
+<tr><td>segmented</td><td>it-client</td><td>28/28</td><td>25/28</td></tr>
+<tr><td>segmented</td><td>management-client</td><td>28/28</td><td>25/28</td></tr>
+<tr><td>segmented</td><td>guest-client</td><td>18/18</td><td>0/18</td></tr>
+<tr><td>block-quic</td><td>it-client</td><td>26/26</td><td>20/26</td></tr>
+<tr><td>block-quic</td><td>management-client</td><td>26/26</td><td>20/26</td></tr>
+<tr><td>block-quic</td><td>guest-client</td><td>18/18</td><td>0/18</td></tr></table><p>Live packet demo: {'passed': True, 'probe_count': 18, 'errors': []}</p><p>Original failure: client SYNs never reached the router; Docker bridge isolation dropped them. Repaired routed path retains default-DROP and guest denial. Actual HTTP/3 is required; fallback is rejected.</p><p>These are Docker results, not VirtualBox/OPNsense/VLAN results. VM disks and instructor acceptance of the substitution remain outstanding.</p><p>CSV source: <code>artifacts/evaluation-20261209T035554.918356Z-cda4f85d/results.csv</code><br>Packet evidence: <code>artifacts/demo-20261209T040540367414Z</code></p></html>

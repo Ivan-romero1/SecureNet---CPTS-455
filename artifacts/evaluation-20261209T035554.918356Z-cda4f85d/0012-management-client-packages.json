@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-09T03:55:56.463070+00:00",
+  "finished_utc": "2026-12-09T03:55:56.585599+00:00",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "compose.yaml",
+    "exec",
+    "-T",
+    "management-client",
+    "apk",
+    "info",
+    "-v"
+  ],
+  "exit_code": 0,
+  "stdout": "alpine-baselayout-3.7.2-r0\nalpine-baselayout-data-3.7.2-r0\nalpine-keys-2.6-r0\nalpine-release-3.23.8-r0\napk-tools-3.0.9-r0\nbind-libs-9.20.30-r0\nbind-tools-9.20.30-r0\nbrotli-libs-1.2.1-r0\nbusybox-1.37.0-r30\nbusybox-binsh-1.37.0-r30\nca-certificates-20261020-r0\nca-certificates-bundle-20261020-r0\nfstrm-0.6.1-r4\ngmp-6.3.0-r4\ngnutls-3.8.14-r0\niperf3-3.19.1-r1\niproute2-6.17.0-r0\niproute2-minimal-6.17.0-r0\niproute2-ss-6.17.0-r0\niproute2-tc-6.17.0-r0\niputils-20250605-r0\niputils-arping-20250605-r0\niputils-clockdiff-20250605-r0\niputils-ping-20250605-r0\niputils-tracepath-20250605-r0\njson-c-0.18-r1\nkeyutils-libs-1.6.3-r4\nkrb5-conf-1.0-r2\nkrb5-libs-1.22.3-r0\nlibapk-3.0.9-r0\nlibcap2-2.78-r0\nlibcom_err-1.47.3-r0\nlibcrypto3-3.5.9-r0\nlibelf-0.194-r0\nlibffi-3.8.2-r0\nlibidn2-2.3.8-r0\nlibmnl-1.0.5-r2\nlibssl3-3.5.9-r0\nlibtasn1-4.21.0-r0\nlibunistring-1.4.1-r0\nlibuv-1.52.1-r0\nlibverto-0.3.2-r2\nlibxml2-2.13.9-r2\nlibxtables-1.8.11-r1\nmusl-1.2.5-r24\nmusl-utils-1.2.5-r24\nnettle-3.10.2-r0\nnghttp2-libs-1.69.0-r0\nnghttp3-1.13.1-r0\nngtcp2-1.22.1-r0\nngtcp2-gnutls-1.22.1-r0\np11-kit-0.26.2-r0\nprotobuf-c-1.5.2-r2\nscanelf-1.3.8-r2\nssl_client-1.37.0-r30\nuserspace-rcu-0.15.3-r0\nxz-libs-5.8.5-r0\nzlib-1.3.2-r1\nzstd-libs-1.6.0-r1\n",
+  "stderr": "WARNING: updating and opening https://dl-cdn.alpinelinux.org/alpine/v3.23/main/aarch64/APKINDEX.tar.gz: I/O error\nWARNING: updating and opening https://dl-cdn.alpinelinux.org/alpine/v3.23/community/aarch64/APKINDEX.tar.gz: I/O error\n",
+  "host_timeout": false,
+  "wall_time_s": 0.1225485410031979,
+  "raw_log": "0012-management-client-packages.json"
+}

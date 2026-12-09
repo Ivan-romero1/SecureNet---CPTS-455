@@ -1,0 +1,17 @@
+03:54:06.871870 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [S], seq 1295078120, win 64240, options [mss 1460,sackOK,TS val 4288189207 ecr 0,nop,wscale 7], length 0
+03:54:06.871920 ?     In  IP 10.10.20.10.443 > 10.10.10.10.43470: Flags [S.], seq 1629782393, ack 1295078121, win 65160, options [mss 1460,sackOK,TS val 3777560116 ecr 4288189207,nop,wscale 7], length 0
+03:54:06.871926 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [.], ack 1, win 502, options [nop,nop,TS val 4288189207 ecr 3777560116], length 0
+03:54:06.873012 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [P.], seq 1:518, ack 1, win 502, options [nop,nop,TS val 4288189208 ecr 3777560116], length 517
+03:54:06.873030 ?     In  IP 10.10.20.10.443 > 10.10.10.10.43470: Flags [.], ack 518, win 506, options [nop,nop,TS val 3777560117 ecr 4288189208], length 0
+03:54:06.873261 ?     In  IP 10.10.20.10.443 > 10.10.10.10.43470: Flags [P.], seq 1:1432, ack 518, win 506, options [nop,nop,TS val 3777560117 ecr 4288189208], length 1431
+03:54:06.873267 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [.], ack 1432, win 525, options [nop,nop,TS val 4288189208 ecr 3777560117], length 0
+03:54:06.874432 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [P.], seq 518:582, ack 1432, win 525, options [nop,nop,TS val 4288189210 ecr 3777560117], length 64
+03:54:06.874573 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [P.], seq 582:675, ack 1432, win 525, options [nop,nop,TS val 4288189210 ecr 3777560117], length 93
+03:54:06.874605 ?     In  IP 10.10.20.10.443 > 10.10.10.10.43470: Flags [.], ack 675, win 505, options [nop,nop,TS val 3777560119 ecr 4288189210], length 0
+03:54:06.875707 ?     In  IP 10.10.20.10.443 > 10.10.10.10.43470: Flags [P.], seq 1432:1813, ack 675, win 505, options [nop,nop,TS val 3777560120 ecr 4288189210], length 381
+03:54:06.875916 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [P.], seq 675:699, ack 1813, win 548, options [nop,nop,TS val 4288189211 ecr 3777560120], length 24
+03:54:06.876019 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [F.], seq 699, ack 1813, win 548, options [nop,nop,TS val 4288189211 ecr 3777560120], length 0
+03:54:06.876458 ?     In  IP 10.10.20.10.443 > 10.10.10.10.43470: Flags [P.], seq 1813:1837, ack 700, win 505, options [nop,nop,TS val 3777560121 ecr 4288189211], length 24
+03:54:06.876472 ?     Out IP 10.10.10.10.43470 > 10.10.20.10.443: Flags [R], seq 1295078820, win 0, length 0
+reading from file /evidence/it-client.pcap, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144
+Warning: interface names might be incorrect

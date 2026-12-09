@@ -1,0 +1,4 @@
+03:49:56.242151 ?     Out IP 10.10.10.10.39710 > 10.10.20.10.443: Flags [S], seq 2575189152, win 64240, options [mss 1460,sackOK,TS val 4287938578 ecr 0,nop,wscale 7], length 0
+03:49:57.254870 ?     Out IP 10.10.10.10.39710 > 10.10.20.10.443: Flags [S], seq 2575189152, win 64240, options [mss 1460,sackOK,TS val 4287939591 ecr 0,nop,wscale 7], length 0
+reading from file /evidence/before-it-client.pcap, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144
+Warning: interface names might be incorrect
